@@ -12,6 +12,7 @@ Performance-first Roblox action RPG inspired by hunter-and-dungeon fantasy.
 - `assets/materials/city/` — 256×256 shared urban PBR materials
 - [`assets/materials/props/`](assets/materials/props/) — 32 Seoul building-prop PBR materials and Roblox import settings
 - `assets/models/city/` — modular buildings and props
+- [Street Pack V1](assets/models/city/street-v1/) — 45 modular roads, sidewalks, markings and Seoul street props
 - `assets/models/dungeons/` — dungeon and gate meshes
 - `assets/models/bosses/` — creature and humanoid bosses
 - `assets/models/equipment/` — weapons and hunter gear

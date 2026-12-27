@@ -1,0 +1,1785 @@
+{
+  "pack": "REAWAKENED / Street Pack V1",
+  "metersPerStud": 0.28,
+  "units": "meters",
+  "bounds": "Blender XYZ",
+  "atlas": "textures/atlas.json",
+  "materialChannels": "baseColor sRGB; normal +Y, roughness, metalness linear. ORM red AO, green roughness, blue metalness.",
+  "materials": {
+    "street-asphalt": {
+      "slug": "street-asphalt",
+      "source": "source/textures.py",
+      "maps": {
+        "baseColor": "textures/street-asphalt/basecolor.png",
+        "normal": "textures/street-asphalt/normal.png",
+        "roughness": "textures/street-asphalt/roughness.png",
+        "orm": "textures/street-asphalt/orm.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Asphalt",
+      "resolution": 256,
+      "repeat_m": 1.6,
+      "texelsPerMeter": 160.0,
+      "studsPerTile": 5.71429,
+      "models": [
+        "RD01",
+        "RD02",
+        "RD03",
+        "RD04",
+        "RD05",
+        "RD06",
+        "RD07",
+        "RD08"
+      ]
+    },
+    "weathered-gray-concrete": {
+      "slug": "weathered-gray-concrete",
+      "source": "assets/materials/city/weathered-gray-concrete",
+      "maps": {
+        "baseColor": "../../../materials/city/weathered-gray-concrete/basecolor.png",
+        "normal": "../../../materials/city/weathered-gray-concrete/normal.png",
+        "orm": "../../../materials/city/weathered-gray-concrete/orm.png",
+        "roughness": "../../../materials/city/roblox/weathered-gray-concrete-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Concrete",
+      "resolution": 256,
+      "repeat_m": 1.68,
+      "texelsPerMeter": 152.381,
+      "studsPerTile": 6.0,
+      "models": [
+        "SW01",
+        "SW02",
+        "SW03",
+        "SW04",
+        "SW05",
+        "SW06",
+        "SW07",
+        "PR12",
+        "PR14",
+        "PR15",
+        "PR17"
+      ]
+    },
+    "tactile-warning-tile": {
+      "slug": "tactile-warning-tile",
+      "source": "assets/materials/props/tactile-warning-tile",
+      "maps": {
+        "baseColor": "../../../materials/props/tactile-warning-tile/basecolor.png",
+        "normal": "../../../materials/props/tactile-warning-tile/normal.png",
+        "orm": "../../../materials/props/tactile-warning-tile/orm.png",
+        "roughness": "../../../materials/props/roblox/tactile-warning-tile-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Concrete",
+      "resolution": 256,
+      "repeat_m": 0.3,
+      "texelsPerMeter": 853.333,
+      "studsPerTile": 1.07143,
+      "models": [
+        "SW03",
+        "SW04"
+      ]
+    },
+    "dark-stained-concrete": {
+      "slug": "dark-stained-concrete",
+      "source": "assets/materials/city/dark-stained-concrete",
+      "maps": {
+        "baseColor": "../../../materials/city/dark-stained-concrete/basecolor.png",
+        "normal": "../../../materials/city/dark-stained-concrete/normal.png",
+        "orm": "../../../materials/city/dark-stained-concrete/orm.png",
+        "roughness": "../../../materials/city/roblox/dark-stained-concrete-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Concrete",
+      "resolution": 256,
+      "repeat_m": 1.68,
+      "texelsPerMeter": 152.381,
+      "studsPerTile": 6.0,
+      "models": [
+        "SW05",
+        "SW06",
+        "SW07",
+        "PR17"
+      ]
+    },
+    "worn-white-painted-concrete_FFCA29": {
+      "slug": "worn-white-painted-concrete",
+      "source": "assets/materials/city/worn-white-painted-concrete",
+      "maps": {
+        "baseColor": "../../../materials/city/worn-white-painted-concrete/basecolor.png",
+        "normal": "../../../materials/city/worn-white-painted-concrete/normal.png",
+        "orm": "../../../materials/city/worn-white-painted-concrete/orm.png",
+        "roughness": "../../../materials/city/roblox/worn-white-painted-concrete-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFCA29",
+      "baseMaterial": "Concrete",
+      "resolution": 256,
+      "repeat_m": 1.68,
+      "texelsPerMeter": 152.381,
+      "studsPerTile": 6.0,
+      "models": [
+        "MK01",
+        "MK09"
+      ]
+    },
+    "worn-white-painted-concrete": {
+      "slug": "worn-white-painted-concrete",
+      "source": "assets/materials/city/worn-white-painted-concrete",
+      "maps": {
+        "baseColor": "../../../materials/city/worn-white-painted-concrete/basecolor.png",
+        "normal": "../../../materials/city/worn-white-painted-concrete/normal.png",
+        "orm": "../../../materials/city/worn-white-painted-concrete/orm.png",
+        "roughness": "../../../materials/city/roblox/worn-white-painted-concrete-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Concrete",
+      "resolution": 256,
+      "repeat_m": 1.68,
+      "texelsPerMeter": 152.381,
+      "studsPerTile": 6.0,
+      "models": [
+        "MK02",
+        "MK03",
+        "MK04",
+        "MK05",
+        "MK06",
+        "MK07",
+        "MK08",
+        "MK10"
+      ]
+    },
+    "galvanized-steel": {
+      "slug": "galvanized-steel",
+      "source": "assets/materials/city/galvanized-steel",
+      "maps": {
+        "baseColor": "../../../materials/city/galvanized-steel/basecolor.png",
+        "normal": "../../../materials/city/galvanized-steel/normal.png",
+        "orm": "../../../materials/city/galvanized-steel/orm.png",
+        "roughness": "../../../materials/city/roblox/galvanized-steel-roughness.png",
+        "metalness": "../../../materials/city/roblox/galvanized-steel-metalness.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Metal",
+      "resolution": 256,
+      "repeat_m": 0.84,
+      "texelsPerMeter": 304.762,
+      "studsPerTile": 3.0,
+      "models": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR06"
+      ]
+    },
+    "seoul-wayfinding": {
+      "slug": "seoul-wayfinding",
+      "source": "source/textures.py",
+      "maps": {
+        "baseColor": "textures/seoul-wayfinding/basecolor.png",
+        "normal": "textures/seoul-wayfinding/normal.png",
+        "roughness": "textures/seoul-wayfinding/roughness.png",
+        "orm": "textures/seoul-wayfinding/orm.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "SmoothPlastic",
+      "resolution": 512,
+      "repeat_m": null,
+      "texelsPerMeter": null,
+      "studsPerTile": null,
+      "models": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR06",
+        "PR07",
+        "PR08",
+        "PR09",
+        "PR10",
+        "PR11",
+        "PR13",
+        "PR14",
+        "PR15",
+        "PR16",
+        "PR17",
+        "PR18",
+        "PR19",
+        "PR20"
+      ]
+    },
+    "rain-marked-glass": {
+      "slug": "rain-marked-glass",
+      "source": "assets/materials/props/rain-marked-glass",
+      "maps": {
+        "baseColor": "../../../materials/props/rain-marked-glass/basecolor.png",
+        "normal": "../../../materials/props/rain-marked-glass/normal.png",
+        "orm": "../../../materials/props/rain-marked-glass/orm.png",
+        "roughness": "../../../materials/props/roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "SmoothPlastic",
+      "resolution": 256,
+      "repeat_m": 0.84,
+      "texelsPerMeter": 304.762,
+      "studsPerTile": 3.0,
+      "models": [
+        "PR07"
+      ]
+    },
+    "oak-batten-door": {
+      "slug": "oak-batten-door",
+      "source": "assets/materials/props/oak-batten-door",
+      "maps": {
+        "baseColor": "../../../materials/props/oak-batten-door/basecolor.png",
+        "normal": "../../../materials/props/oak-batten-door/normal.png",
+        "orm": "../../../materials/props/oak-batten-door/orm.png",
+        "roughness": "../../../materials/props/roblox/oak-batten-door-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Wood",
+      "resolution": 256,
+      "repeat_m": 0.48,
+      "texelsPerMeter": 533.333,
+      "studsPerTile": 1.71429,
+      "models": [
+        "PR07",
+        "PR08"
+      ]
+    },
+    "brushed-stainless": {
+      "slug": "brushed-stainless",
+      "source": "assets/materials/props/brushed-stainless",
+      "maps": {
+        "baseColor": "../../../materials/props/brushed-stainless/basecolor.png",
+        "normal": "../../../materials/props/brushed-stainless/normal.png",
+        "orm": "../../../materials/props/brushed-stainless/orm.png",
+        "roughness": "../../../materials/props/roblox/brushed-stainless-roughness.png",
+        "metalness": "../../../materials/props/roblox/brushed-stainless-metalness.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Metal",
+      "resolution": 256,
+      "repeat_m": 0.42,
+      "texelsPerMeter": 609.524,
+      "studsPerTile": 1.5,
+      "models": [
+        "PR11",
+        "PR20"
+      ]
+    },
+    "hazard-stripe-paint": {
+      "slug": "hazard-stripe-paint",
+      "source": "assets/materials/props/hazard-stripe-paint",
+      "maps": {
+        "baseColor": "../../../materials/props/hazard-stripe-paint/basecolor.png",
+        "normal": "../../../materials/props/hazard-stripe-paint/normal.png",
+        "orm": "../../../materials/props/hazard-stripe-paint/orm.png",
+        "roughness": "../../../materials/props/roblox/hazard-stripe-paint-roughness.png",
+        "metalness": null
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "SmoothPlastic",
+      "resolution": 256,
+      "repeat_m": 0.424,
+      "texelsPerMeter": 603.774,
+      "studsPerTile": 1.51429,
+      "models": [
+        "PR12",
+        "PR15"
+      ]
+    },
+    "chipped-powder-coat": {
+      "slug": "chipped-powder-coat",
+      "source": "assets/materials/props/chipped-powder-coat",
+      "maps": {
+        "baseColor": "../../../materials/props/chipped-powder-coat/basecolor.png",
+        "normal": "../../../materials/props/chipped-powder-coat/normal.png",
+        "orm": "../../../materials/props/chipped-powder-coat/orm.png",
+        "roughness": "../../../materials/props/roblox/chipped-powder-coat-roughness.png",
+        "metalness": "../../../materials/props/roblox/chipped-powder-coat-metalness.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Metal",
+      "resolution": 256,
+      "repeat_m": 0.56,
+      "texelsPerMeter": 457.143,
+      "studsPerTile": 2.0,
+      "models": [
+        "PR14"
+      ]
+    },
+    "iron-trench-grate": {
+      "slug": "iron-trench-grate",
+      "source": "assets/materials/props/iron-trench-grate",
+      "maps": {
+        "baseColor": "../../../materials/props/iron-trench-grate/basecolor.png",
+        "normal": "../../../materials/props/iron-trench-grate/normal.png",
+        "orm": "../../../materials/props/iron-trench-grate/orm.png",
+        "roughness": "../../../materials/props/roblox/iron-trench-grate-roughness.png",
+        "metalness": "../../../materials/props/roblox/iron-trench-grate-metalness.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Metal",
+      "resolution": 256,
+      "repeat_m": 0.3,
+      "texelsPerMeter": 853.333,
+      "studsPerTile": 1.07143,
+      "models": [
+        "PR18"
+      ]
+    },
+    "raised-tread-plate": {
+      "slug": "raised-tread-plate",
+      "source": "assets/materials/props/raised-tread-plate",
+      "maps": {
+        "baseColor": "../../../materials/props/raised-tread-plate/basecolor.png",
+        "normal": "../../../materials/props/raised-tread-plate/normal.png",
+        "orm": "../../../materials/props/raised-tread-plate/orm.png",
+        "roughness": "../../../materials/props/roblox/raised-tread-plate-roughness.png",
+        "metalness": "../../../materials/props/roblox/brushed-stainless-metalness.png"
+      },
+      "tint": "FFFFFF",
+      "baseMaterial": "Metal",
+      "resolution": 256,
+      "repeat_m": 0.28,
+      "texelsPerMeter": 914.286,
+      "studsPerTile": 1.0,
+      "models": [
+        "PR19"
+      ]
+    }
+  },
+  "models": [
+    {
+      "id": "RD01",
+      "group": "RD",
+      "name": "Local_8m",
+      "file": "models/RD01_Local_8m.glb",
+      "source": "blender/RD01_Local_8m.blend",
+      "preview": "previews/RD01_Local_8m.png",
+      "placement": "Width 8 m. Ends at Y ±4.",
+      "bounds_m": [
+        [
+          -4.0,
+          -4.0,
+          -0.14
+        ],
+        [
+          4.0,
+          4.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        28.57143,
+        0.5
+      ],
+      "triangles": 12,
+      "byMaterial": {
+        "street-asphalt": 12
+      },
+      "sha256": "68313312465ff875763b669c0d1a0fb77f71c1dbc9c80ee0a11dc2027a33622e"
+    },
+    {
+      "id": "RD02",
+      "group": "RD",
+      "name": "Local_4m",
+      "file": "models/RD02_Local_4m.glb",
+      "source": "blender/RD02_Local_4m.blend",
+      "preview": "previews/RD02_Local_4m.png",
+      "placement": "Width 8 m. Ends at Y ±2.",
+      "bounds_m": [
+        [
+          -4.0,
+          -2.0,
+          -0.14
+        ],
+        [
+          4.0,
+          2.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        14.28571,
+        0.5
+      ],
+      "triangles": 12,
+      "byMaterial": {
+        "street-asphalt": 12
+      },
+      "sha256": "ecd9129bba37a8bb23a47912fe6335a1ff2db43f173ef8dde44ba44396248ee7"
+    },
+    {
+      "id": "RD03",
+      "group": "RD",
+      "name": "Alley",
+      "file": "models/RD03_Alley.glb",
+      "source": "blender/RD03_Alley.blend",
+      "preview": "previews/RD03_Alley.png",
+      "placement": "Width 4 m. Ends at Y ±4.",
+      "bounds_m": [
+        [
+          -2.0,
+          -4.0,
+          -0.14
+        ],
+        [
+          2.0,
+          4.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        14.28571,
+        28.57143,
+        0.5
+      ],
+      "triangles": 12,
+      "byMaterial": {
+        "street-asphalt": 12
+      },
+      "sha256": "379f10e2991d292788ea6fcb26746a08193c09c7fdff4a2a189431ee51f94f88"
+    },
+    {
+      "id": "RD04",
+      "group": "RD",
+      "name": "Boulevard",
+      "file": "models/RD04_Boulevard.glb",
+      "source": "blender/RD04_Boulevard.blend",
+      "preview": "previews/RD04_Boulevard.png",
+      "placement": "Width 16 m. Ends at Y ±4.",
+      "bounds_m": [
+        [
+          -8.0,
+          -4.0,
+          -0.14
+        ],
+        [
+          8.0,
+          4.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        57.14286,
+        28.57143,
+        0.5
+      ],
+      "triangles": 12,
+      "byMaterial": {
+        "street-asphalt": 12
+      },
+      "sha256": "a4996533b5ecf616fb63c1d61511375481baa337608d6020118b50d4fc3486bb"
+    },
+    {
+      "id": "RD05",
+      "group": "RD",
+      "name": "Narrowing",
+      "file": "models/RD05_Narrowing.glb",
+      "source": "blender/RD05_Narrowing.blend",
+      "preview": "previews/RD05_Narrowing.png",
+      "placement": "8 m at Y −4 to 4 m at Y +4.",
+      "bounds_m": [
+        [
+          -4.0,
+          -4.0,
+          -0.14
+        ],
+        [
+          4.0,
+          4.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        28.57143,
+        0.5
+      ],
+      "triangles": 12,
+      "byMaterial": {
+        "street-asphalt": 12
+      },
+      "sha256": "d6bf09c705c2da853eacb61f05c4413ed87b1979879658711772fb9c0e007f53"
+    },
+    {
+      "id": "RD06",
+      "group": "RD",
+      "name": "T_Junction",
+      "file": "models/RD06_T_Junction.glb",
+      "source": "blender/RD06_T_Junction.blend",
+      "preview": "previews/RD06_T_Junction.png",
+      "placement": "8 m ports at X ±6, Y +6 only. Back at Y −4. Curb radius 2 m.",
+      "bounds_m": [
+        [
+          -6.0,
+          -4.0,
+          -0.14
+        ],
+        [
+          6.0,
+          6.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        42.85714,
+        35.71429,
+        0.5
+      ],
+      "triangles": 76,
+      "byMaterial": {
+        "street-asphalt": 76
+      },
+      "sha256": "56097b4826eaa63102b0e92752124138f3fba7bb011ab44c42eb6909e53394cc"
+    },
+    {
+      "id": "RD07",
+      "group": "RD",
+      "name": "Crossroads",
+      "file": "models/RD07_Crossroads.glb",
+      "source": "blender/RD07_Crossroads.blend",
+      "preview": "previews/RD07_Crossroads.png",
+      "placement": "8 m ports at X ±6, Y +6 and −6. Curb radius 2 m.",
+      "bounds_m": [
+        [
+          -6.0,
+          -6.0,
+          -0.14
+        ],
+        [
+          6.0,
+          6.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        42.85714,
+        42.85714,
+        0.5
+      ],
+      "triangles": 140,
+      "byMaterial": {
+        "street-asphalt": 140
+      },
+      "sha256": "63fc226d2d78fe093d4b97380f556f45a37dda0a42539fdec2c0845d583b9e6e"
+    },
+    {
+      "id": "RD08",
+      "group": "RD",
+      "name": "Quarter_Turn",
+      "file": "models/RD08_Quarter_Turn.glb",
+      "source": "blender/RD08_Quarter_Turn.blend",
+      "preview": "previews/RD08_Quarter_Turn.png",
+      "placement": "Arc center pivot. First quadrant. Port centers (8,0), (0,8).",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.14
+        ],
+        [
+          12.0,
+          12.0,
+          0.0
+        ]
+      ],
+      "size_studs": [
+        42.85714,
+        42.85714,
+        0.5
+      ],
+      "triangles": 132,
+      "byMaterial": {
+        "street-asphalt": 132
+      },
+      "sha256": "3d984d56e575a940e050aea3902d755001f27e1be8986094d8edec97fcdb14a2"
+    },
+    {
+      "id": "SW01",
+      "group": "SW",
+      "name": "Promenade",
+      "file": "models/SW01_Promenade.glb",
+      "source": "blender/SW01_Promenade.blend",
+      "preview": "previews/SW01_Promenade.png",
+      "placement": "8 m along X. Road edge Y −1. Top 0.15 m.",
+      "bounds_m": [
+        [
+          -4.0,
+          -1.0,
+          -0.14
+        ],
+        [
+          4.0,
+          1.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        7.14286,
+        1.03571
+      ],
+      "triangles": 332,
+      "byMaterial": {
+        "weathered-gray-concrete": 332
+      },
+      "sha256": "cbdcfa3523c37ae9ebddae244005b46ce1fabc618a663813886ec01955a4e281"
+    },
+    {
+      "id": "SW02",
+      "group": "SW",
+      "name": "Infill",
+      "file": "models/SW02_Infill.glb",
+      "source": "blender/SW02_Infill.blend",
+      "preview": "previews/SW02_Infill.png",
+      "placement": "4 m along X. Road edge Y −1. Top 0.15 m.",
+      "bounds_m": [
+        [
+          -2.0,
+          -1.0,
+          -0.14
+        ],
+        [
+          2.0,
+          1.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        14.28571,
+        7.14286,
+        1.03571
+      ],
+      "triangles": 172,
+      "byMaterial": {
+        "weathered-gray-concrete": 172
+      },
+      "sha256": "737a04ff169e6a0f64bbc82564b66cc5708925b240c561584055c3af5252c10d"
+    },
+    {
+      "id": "SW03",
+      "group": "SW",
+      "name": "Dropped_Curb",
+      "file": "models/SW03_Dropped_Curb.glb",
+      "source": "blender/SW03_Dropped_Curb.blend",
+      "preview": "previews/SW03_Dropped_Curb.png",
+      "placement": "8 m along X. Road edge Y −1. Top 0.15 m. Lowered center, align to crossing.",
+      "bounds_m": [
+        [
+          -4.0,
+          -1.0,
+          -0.14
+        ],
+        [
+          4.0,
+          1.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        7.14286,
+        1.03571
+      ],
+      "triangles": 334,
+      "byMaterial": {
+        "weathered-gray-concrete": 332,
+        "tactile-warning-tile": 2
+      },
+      "sha256": "5c024a08737213c1aec2b8c66433975ab1c19f485e4be7f948993ee7756a055c"
+    },
+    {
+      "id": "SW04",
+      "group": "SW",
+      "name": "Warning_Edge",
+      "file": "models/SW04_Warning_Edge.glb",
+      "source": "blender/SW04_Warning_Edge.blend",
+      "preview": "previews/SW04_Warning_Edge.png",
+      "placement": "8 m along X. Road edge Y −1. Top 0.15 m.",
+      "bounds_m": [
+        [
+          -4.0,
+          -1.0,
+          -0.14
+        ],
+        [
+          4.0,
+          1.0,
+          0.154
+        ]
+      ],
+      "size_studs": [
+        28.57143,
+        7.14286,
+        1.05
+      ],
+      "triangles": 334,
+      "byMaterial": {
+        "weathered-gray-concrete": 332,
+        "tactile-warning-tile": 2
+      },
+      "sha256": "7687018ab663870b9a285105e226a360452ab6e0619d67eb1a023360c3759e96"
+    },
+    {
+      "id": "SW05",
+      "group": "SW",
+      "name": "Junction_Fillet",
+      "file": "models/SW05_Junction_Fillet.glb",
+      "source": "blender/SW05_Junction_Fillet.blend",
+      "preview": "previews/SW05_Junction_Fillet.png",
+      "placement": "First quadrant radii 0–2 m. Pivot at (±6,±6), facing intersection.",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.14
+        ],
+        [
+          2.0,
+          2.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        7.14286,
+        7.14286,
+        1.03571
+      ],
+      "triangles": 172,
+      "byMaterial": {
+        "weathered-gray-concrete": 104,
+        "dark-stained-concrete": 68
+      },
+      "sha256": "6e9143da1c64ece976e578a058689d153c909bf2c0c86e71063bd076dbd92e20"
+    },
+    {
+      "id": "SW06",
+      "group": "SW",
+      "name": "Inside_Bend",
+      "file": "models/SW06_Inside_Bend.glb",
+      "source": "blender/SW06_Inside_Bend.blend",
+      "preview": "previews/SW06_Inside_Bend.png",
+      "placement": "First quadrant radii 2–4 m. Same center as road bend.",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.14
+        ],
+        [
+          4.0,
+          4.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        14.28571,
+        14.28571,
+        1.03571
+      ],
+      "triangles": 396,
+      "byMaterial": {
+        "weathered-gray-concrete": 264,
+        "dark-stained-concrete": 132
+      },
+      "sha256": "bdd5bde8dee37869dda79ca37804e0ac0874a26778c891bfd045e3f35c76fd58"
+    },
+    {
+      "id": "SW07",
+      "group": "SW",
+      "name": "Outside_Bend",
+      "file": "models/SW07_Outside_Bend.glb",
+      "source": "blender/SW07_Outside_Bend.blend",
+      "preview": "previews/SW07_Outside_Bend.png",
+      "placement": "First quadrant radii 12–14 m. Same center as road bend.",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -0.14
+        ],
+        [
+          14.0,
+          14.0,
+          0.15
+        ]
+      ],
+      "size_studs": [
+        50.0,
+        50.0,
+        1.03571
+      ],
+      "triangles": 396,
+      "byMaterial": {
+        "weathered-gray-concrete": 264,
+        "dark-stained-concrete": 132
+      },
+      "sha256": "f147d01e70776b9cddb10fc711553f4d1b0a61acfda912220607ea3a63bff48b"
+    },
+    {
+      "id": "MK01",
+      "group": "MK",
+      "name": "Double_Yellow",
+      "file": "models/MK01_Double_Yellow.glb",
+      "source": "blender/MK01_Double_Yellow.blend",
+      "preview": "previews/MK01_Double_Yellow.png",
+      "placement": "8 m along Y, centerline.",
+      "bounds_m": [
+        [
+          -0.19,
+          -4.0,
+          0.006
+        ],
+        [
+          0.19,
+          4.0,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        1.35714,
+        28.57143,
+        0.0
+      ],
+      "triangles": 4,
+      "byMaterial": {
+        "worn-white-painted-concrete_FFCA29": 4
+      },
+      "sha256": "807d1d44fb9625008adbd9ef992007160ff261d08e2acb963c03dc784042e21a"
+    },
+    {
+      "id": "MK02",
+      "group": "MK",
+      "name": "Edge_Line",
+      "file": "models/MK02_Edge_Line.glb",
+      "source": "blender/MK02_Edge_Line.blend",
+      "preview": "previews/MK02_Edge_Line.png",
+      "placement": "8 m along Y.",
+      "bounds_m": [
+        [
+          -0.075,
+          -4.0,
+          0.006
+        ],
+        [
+          0.075,
+          4.0,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        0.53571,
+        28.57143,
+        0.0
+      ],
+      "triangles": 2,
+      "byMaterial": {
+        "worn-white-painted-concrete": 2
+      },
+      "sha256": "4a9a149cab26d3c945a030a33a09f408ae380212f0a3c221551bbff77ec9b196"
+    },
+    {
+      "id": "MK03",
+      "group": "MK",
+      "name": "Lane_Dashes",
+      "file": "models/MK03_Lane_Dashes.glb",
+      "source": "blender/MK03_Lane_Dashes.blend",
+      "preview": "previews/MK03_Lane_Dashes.png",
+      "placement": "4 m cadence along Y. Two repeats.",
+      "bounds_m": [
+        [
+          -0.065,
+          -3.0,
+          0.006
+        ],
+        [
+          0.065,
+          3.0,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        0.46429,
+        21.42857,
+        0.0
+      ],
+      "triangles": 4,
+      "byMaterial": {
+        "worn-white-painted-concrete": 4
+      },
+      "sha256": "57251e3d861a9699a370ec22c69600e70c82b628c3ebae15ebbc059d88666a3b"
+    },
+    {
+      "id": "MK04",
+      "group": "MK",
+      "name": "Zebra_Crossing",
+      "file": "models/MK04_Zebra_Crossing.glb",
+      "source": "blender/MK04_Zebra_Crossing.blend",
+      "preview": "previews/MK04_Zebra_Crossing.png",
+      "placement": "Across X, 8 m street.",
+      "bounds_m": [
+        [
+          -3.615,
+          -1.5,
+          0.006
+        ],
+        [
+          3.615,
+          1.5,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        25.82143,
+        10.71429,
+        0.0
+      ],
+      "triangles": 20,
+      "byMaterial": {
+        "worn-white-painted-concrete": 20
+      },
+      "sha256": "3cca296ceda7541f47efd9545e4e2abda7af2fa1ab364ef3df4dbe8bb2aded86"
+    },
+    {
+      "id": "MK05",
+      "group": "MK",
+      "name": "Stop_Bar",
+      "file": "models/MK05_Stop_Bar.glb",
+      "source": "blender/MK05_Stop_Bar.blend",
+      "preview": "previews/MK05_Stop_Bar.png",
+      "placement": "Across one 4 m lane.",
+      "bounds_m": [
+        [
+          -1.825,
+          -0.22,
+          0.006
+        ],
+        [
+          1.825,
+          0.22,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        13.03571,
+        1.57143,
+        0.0
+      ],
+      "triangles": 2,
+      "byMaterial": {
+        "worn-white-painted-concrete": 2
+      },
+      "sha256": "70db0f185584d6d0bbc0a68e08ff6daf5397a87cb651b056592ab1bfdb60e37f"
+    },
+    {
+      "id": "MK06",
+      "group": "MK",
+      "name": "Through",
+      "file": "models/MK06_Through.glb",
+      "source": "blender/MK06_Through.blend",
+      "preview": "previews/MK06_Through.png",
+      "placement": "Lane center. Approach from −Y.",
+      "bounds_m": [
+        [
+          -0.66,
+          -2.0,
+          0.006
+        ],
+        [
+          0.66,
+          2.0,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        4.71429,
+        14.28571,
+        0.0
+      ],
+      "triangles": 5,
+      "byMaterial": {
+        "worn-white-painted-concrete": 5
+      },
+      "sha256": "44e05072432824a9982c6c9c1ee2a9f7c5d4184ffe66da61d5a354ceec0c5770"
+    },
+    {
+      "id": "MK07",
+      "group": "MK",
+      "name": "Left_Turn",
+      "file": "models/MK07_Left_Turn.glb",
+      "source": "blender/MK07_Left_Turn.blend",
+      "preview": "previews/MK07_Left_Turn.png",
+      "placement": "Lane center. Approach from −Y.",
+      "bounds_m": [
+        [
+          -1.6,
+          -2.0,
+          0.006
+        ],
+        [
+          0.12,
+          1.3,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        6.14286,
+        11.78571,
+        0.0
+      ],
+      "triangles": 8,
+      "byMaterial": {
+        "worn-white-painted-concrete": 8
+      },
+      "sha256": "4501a7c608bb518271ed4b38f327155c553b48abaea2a65242a975da1539b2cc"
+    },
+    {
+      "id": "MK08",
+      "group": "MK",
+      "name": "Crosswalk_Advance",
+      "file": "models/MK08_Crosswalk_Advance.glb",
+      "source": "blender/MK08_Crosswalk_Advance.blend",
+      "preview": "previews/MK08_Crosswalk_Advance.png",
+      "placement": "Warning diamond, lane center.",
+      "bounds_m": [
+        [
+          -0.78,
+          -2.0,
+          0.006
+        ],
+        [
+          0.78,
+          2.0,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        5.57143,
+        14.28571,
+        0.0
+      ],
+      "triangles": 8,
+      "byMaterial": {
+        "worn-white-painted-concrete": 8
+      },
+      "sha256": "2c34f38f3fc50e4b046f89d69a26ccbe45c211b3d1eaeb3d2f95c3d2356f4f6b"
+    },
+    {
+      "id": "MK09",
+      "group": "MK",
+      "name": "Bend_Yellow",
+      "file": "models/MK09_Bend_Yellow.glb",
+      "source": "blender/MK09_Bend_Yellow.blend",
+      "preview": "previews/MK09_Bend_Yellow.png",
+      "placement": "Same center as road bend.",
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.006
+        ],
+        [
+          8.19,
+          8.19,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        29.25,
+        29.25,
+        0.0
+      ],
+      "triangles": 64,
+      "byMaterial": {
+        "worn-white-painted-concrete_FFCA29": 64
+      },
+      "sha256": "f94f7741a007a6280f02d237b4c94e546d66a755d199829f05d191959598785e"
+    },
+    {
+      "id": "MK10",
+      "group": "MK",
+      "name": "Speed_30",
+      "file": "models/MK10_Speed_30.glb",
+      "source": "blender/MK10_Speed_30.blend",
+      "preview": "previews/MK10_Speed_30.png",
+      "placement": "30 km/h. Read from −Y.",
+      "bounds_m": [
+        [
+          -1.12,
+          -1.43,
+          0.006
+        ],
+        [
+          1.12,
+          1.43,
+          0.006
+        ]
+      ],
+      "size_studs": [
+        8.0,
+        10.21429,
+        0.0
+      ],
+      "triangles": 18,
+      "byMaterial": {
+        "worn-white-painted-concrete": 18
+      },
+      "sha256": "ef849d85b2f5998aac5ebc58d01ca440aafe027e978286f25f1a42a06062933f"
+    },
+    {
+      "id": "PR01",
+      "group": "PR",
+      "name": "Signal_Gantry",
+      "file": "models/PR01_Signal_Gantry.glb",
+      "source": "blender/PR01_Signal_Gantry.blend",
+      "preview": "previews/PR01_Signal_Gantry.png",
+      "placement": "Right post. Arm extends 5.1 m to −X. Fixed red lens.",
+      "bounds_m": [
+        [
+          -5.1,
+          -0.385,
+          0.0
+        ],
+        [
+          0.252,
+          0.252,
+          6.208
+        ]
+      ],
+      "size_studs": [
+        19.11428,
+        2.275,
+        22.17143
+      ],
+      "triangles": 810,
+      "byMaterial": {
+        "galvanized-steel": 218,
+        "seoul-wayfinding": 592
+      },
+      "sha256": "568b3a70be865b739ecc6f498fa122b393216eb9a102e51503d4bdcbd3190a1b"
+    },
+    {
+      "id": "PR02",
+      "group": "PR",
+      "name": "Pedestrian_Signal",
+      "file": "models/PR02_Pedestrian_Signal.glb",
+      "source": "blender/PR02_Pedestrian_Signal.blend",
+      "preview": "previews/PR02_Pedestrian_Signal.png",
+      "placement": "Static red pedestrian aspect. Push button at 1.06 m.",
+      "bounds_m": [
+        [
+          -0.195,
+          -0.491,
+          0.0
+        ],
+        [
+          0.195,
+          0.1428,
+          3.108
+        ]
+      ],
+      "size_studs": [
+        1.39286,
+        2.26357,
+        11.1
+      ],
+      "triangles": 350,
+      "byMaterial": {
+        "galvanized-steel": 170,
+        "seoul-wayfinding": 180
+      },
+      "sha256": "91fe550aecdfb3d894f033f21cf46f2aaada894ad4ab5f334b990ee590afda93"
+    },
+    {
+      "id": "PR03",
+      "group": "PR",
+      "name": "LED_Lantern",
+      "file": "models/PR03_LED_Lantern.glb",
+      "source": "blender/PR03_LED_Lantern.blend",
+      "preview": "previews/PR03_LED_Lantern.png",
+      "placement": "Street ahead at −Y. LED underside 7.276 m. Unlit.",
+      "bounds_m": [
+        [
+          -0.2058,
+          -2.365,
+          0.0
+        ],
+        [
+          0.2058,
+          0.2058,
+          7.491
+        ]
+      ],
+      "size_studs": [
+        1.47,
+        9.18143,
+        26.75357
+      ],
+      "triangles": 374,
+      "byMaterial": {
+        "galvanized-steel": 234,
+        "seoul-wayfinding": 140
+      },
+      "sha256": "4d4069d37093b8bf95968b89bb577f75ae893cfdd720d9bc6dbd2e487a17a4e0"
+    },
+    {
+      "id": "PR04",
+      "group": "PR",
+      "name": "Speed_Sign",
+      "file": "models/PR04_Speed_Sign.glb",
+      "source": "blender/PR04_Speed_Sign.blend",
+      "preview": "previews/PR04_Speed_Sign.png",
+      "placement": "30 km/h, faces −Y.",
+      "bounds_m": [
+        [
+          -0.363,
+          -0.0987,
+          0.0
+        ],
+        [
+          0.363,
+          0.0987,
+          2.938
+        ]
+      ],
+      "size_studs": [
+        2.59286,
+        0.705,
+        10.49286
+      ],
+      "triangles": 304,
+      "byMaterial": {
+        "galvanized-steel": 240,
+        "seoul-wayfinding": 64
+      },
+      "sha256": "6ca511533ca2c2ed90a945a218fa4ee83742cf302a9ee042bc074257df137180"
+    },
+    {
+      "id": "PR05",
+      "group": "PR",
+      "name": "Crossing_Sign",
+      "file": "models/PR05_Crossing_Sign.glb",
+      "source": "blender/PR05_Crossing_Sign.blend",
+      "preview": "previews/PR05_Crossing_Sign.png",
+      "placement": "횡단보도, faces −Y.",
+      "bounds_m": [
+        [
+          -0.36,
+          -0.0987,
+          0.0
+        ],
+        [
+          0.36,
+          0.0987,
+          2.928
+        ]
+      ],
+      "size_studs": [
+        2.57143,
+        0.705,
+        10.45714
+      ],
+      "triangles": 194,
+      "byMaterial": {
+        "galvanized-steel": 158,
+        "seoul-wayfinding": 36
+      },
+      "sha256": "61d67a535ff5a8964eb93628a9985b7e757d716d22f713eea18466524c39bdea"
+    },
+    {
+      "id": "PR06",
+      "group": "PR",
+      "name": "Bus_Stop",
+      "file": "models/PR06_Bus_Stop.glb",
+      "source": "blender/PR06_Bus_Stop.blend",
+      "preview": "previews/PR06_Bus_Stop.png",
+      "placement": "Seongsu Station. Front route card faces −Y.",
+      "bounds_m": [
+        [
+          -0.324,
+          -0.156,
+          0.0
+        ],
+        [
+          0.324,
+          0.126,
+          2.918
+        ]
+      ],
+      "size_studs": [
+        2.31429,
+        1.00714,
+        10.42143
+      ],
+      "triangles": 236,
+      "byMaterial": {
+        "galvanized-steel": 146,
+        "seoul-wayfinding": 90
+      },
+      "sha256": "95b0086054e473c27beac6da52f53cc4e9f5e64abfbbf0cf0d04e0d0d4d09387"
+    },
+    {
+      "id": "PR07",
+      "group": "PR",
+      "name": "Bus_Shelter",
+      "file": "models/PR07_Bus_Shelter.glb",
+      "source": "blender/PR07_Bus_Shelter.blend",
+      "preview": "previews/PR07_Bus_Shelter.png",
+      "placement": "4.2 m shelter. Opaque backed glazing. Place on a widened walk.",
+      "bounds_m": [
+        [
+          -2.1015,
+          -0.866,
+          0.0
+        ],
+        [
+          2.1015,
+          0.78,
+          2.6355
+        ]
+      ],
+      "size_studs": [
+        15.01071,
+        5.87857,
+        9.4125
+      ],
+      "triangles": 872,
+      "byMaterial": {
+        "seoul-wayfinding": 664,
+        "rain-marked-glass": 48,
+        "oak-batten-door": 160
+      },
+      "sha256": "47466a7f4296514ea2767f44911a56757306cf8a34b066a8e1da9116eec51cac"
+    },
+    {
+      "id": "PR08",
+      "group": "PR",
+      "name": "Park_Bench",
+      "file": "models/PR08_Park_Bench.glb",
+      "source": "blender/PR08_Park_Bench.blend",
+      "preview": "previews/PR08_Park_Bench.png",
+      "placement": "1.78 m seat. Front −Y.",
+      "bounds_m": [
+        [
+          -0.89,
+          -0.2565,
+          0.0
+        ],
+        [
+          0.89,
+          0.318426,
+          0.873
+        ]
+      ],
+      "size_studs": [
+        6.35714,
+        2.05331,
+        3.11786
+      ],
+      "triangles": 336,
+      "byMaterial": {
+        "seoul-wayfinding": 176,
+        "oak-batten-door": 160
+      },
+      "sha256": "c07fceccb968774e69ee83e2f77b7731e176f614067cf0d2926cac52ad42f3ea"
+    },
+    {
+      "id": "PR09",
+      "group": "PR",
+      "name": "Bollard",
+      "file": "models/PR09_Bollard.glb",
+      "source": "blender/PR09_Bollard.blend",
+      "preview": "previews/PR09_Bollard.png",
+      "placement": "Reflective bands, 0.864 m high.",
+      "bounds_m": [
+        [
+          -0.128,
+          -0.128,
+          0.0
+        ],
+        [
+          0.128,
+          0.128,
+          0.864
+        ]
+      ],
+      "size_studs": [
+        0.91429,
+        0.91429,
+        3.08571
+      ],
+      "triangles": 266,
+      "byMaterial": {
+        "seoul-wayfinding": 266
+      },
+      "sha256": "1396fd5ae1f45f6f476c5557c5f9fa963d6023e67bac42a69dad90875ec5bb20"
+    },
+    {
+      "id": "PR10",
+      "group": "PR",
+      "name": "Cone",
+      "file": "models/PR10_Cone.glb",
+      "source": "blender/PR10_Cone.blend",
+      "preview": "previews/PR10_Cone.png",
+      "placement": "0.74 m traffic cone.",
+      "bounds_m": [
+        [
+          -0.198,
+          -0.198,
+          0.0
+        ],
+        [
+          0.198,
+          0.198,
+          0.739
+        ]
+      ],
+      "size_studs": [
+        1.41429,
+        1.41429,
+        2.63929
+      ],
+      "triangles": 254,
+      "byMaterial": {
+        "seoul-wayfinding": 254
+      },
+      "sha256": "6fbf59d89765512f303a5025c2047cb525f1352f05533871d68baf6a4609bdc4"
+    },
+    {
+      "id": "PR11",
+      "group": "PR",
+      "name": "Guardrail",
+      "file": "models/PR11_Guardrail.glb",
+      "source": "blender/PR11_Guardrail.blend",
+      "preview": "previews/PR11_Guardrail.png",
+      "placement": "2.4 m along X. Repeat end to end.",
+      "bounds_m": [
+        [
+          -1.2,
+          -0.08,
+          0.0
+        ],
+        [
+          1.2,
+          0.08,
+          1.132944
+        ]
+      ],
+      "size_studs": [
+        8.57143,
+        0.57143,
+        4.04623
+      ],
+      "triangles": 366,
+      "byMaterial": {
+        "seoul-wayfinding": 330,
+        "brushed-stainless": 36
+      },
+      "sha256": "8e2de3630edb13f5e52b45c9b559c352dba34823f41cf8008080b1a4eb5dbaeb"
+    },
+    {
+      "id": "PR12",
+      "group": "PR",
+      "name": "Median_Barrier",
+      "file": "models/PR12_Median_Barrier.glb",
+      "source": "blender/PR12_Median_Barrier.blend",
+      "preview": "previews/PR12_Median_Barrier.png",
+      "placement": "2 m along X. Diagonal hazard strips on both sides.",
+      "bounds_m": [
+        [
+          -1.0,
+          -0.304,
+          0.0
+        ],
+        [
+          1.0,
+          0.304,
+          0.872
+        ]
+      ],
+      "size_studs": [
+        7.14286,
+        2.17143,
+        3.11429
+      ],
+      "triangles": 36,
+      "byMaterial": {
+        "weathered-gray-concrete": 28,
+        "hazard-stripe-paint": 8
+      },
+      "sha256": "212816ef1e1ffaa7e8610fcdbdb479c226d4330dd68f2f0fdcb70a407a52051b"
+    },
+    {
+      "id": "PR13",
+      "group": "PR",
+      "name": "Hydrant",
+      "file": "models/PR13_Hydrant.glb",
+      "source": "blender/PR13_Hydrant.blend",
+      "preview": "previews/PR13_Hydrant.png",
+      "placement": "Twin side couplings.",
+      "bounds_m": [
+        [
+          -0.256,
+          -0.177,
+          0.0
+        ],
+        [
+          0.256,
+          0.177,
+          0.745
+        ]
+      ],
+      "size_studs": [
+        1.82857,
+        1.26429,
+        2.66071
+      ],
+      "triangles": 736,
+      "byMaterial": {
+        "seoul-wayfinding": 736
+      },
+      "sha256": "22e3607af0e690bbb29130fe78bb80e37a80467a6fd5e62aa988f9098e2eb0f1"
+    },
+    {
+      "id": "PR14",
+      "group": "PR",
+      "name": "Power_Cabinet",
+      "file": "models/PR14_Power_Cabinet.glb",
+      "source": "blender/PR14_Power_Cabinet.blend",
+      "preview": "previews/PR14_Power_Cabinet.png",
+      "placement": "Double doors open toward −Y. Includes plinth.",
+      "bounds_m": [
+        [
+          -0.68,
+          -0.356,
+          0.0
+        ],
+        [
+          0.68,
+          0.305,
+          1.707
+        ]
+      ],
+      "size_studs": [
+        4.85714,
+        2.36071,
+        6.09643
+      ],
+      "triangles": 328,
+      "byMaterial": {
+        "weathered-gray-concrete": 20,
+        "chipped-powder-coat": 44,
+        "seoul-wayfinding": 264
+      },
+      "sha256": "b9c30b205e4cc0a105ed6aead2ecea6fca7dfe4373a010783d28811fc566f7a0"
+    },
+    {
+      "id": "PR15",
+      "group": "PR",
+      "name": "Utility_Pole",
+      "file": "models/PR15_Utility_Pole.glb",
+      "source": "blender/PR15_Utility_Pole.blend",
+      "preview": "previews/PR15_Utility_Pole.png",
+      "placement": "9.28 m pole, crossarms on X. Place wires separately.",
+      "bounds_m": [
+        [
+          -1.17,
+          -0.218,
+          0.0
+        ],
+        [
+          1.17,
+          0.188312,
+          9.28
+        ]
+      ],
+      "size_studs": [
+        8.35714,
+        1.45111,
+        33.14286
+      ],
+      "triangles": 1074,
+      "byMaterial": {
+        "weathered-gray-concrete": 44,
+        "hazard-stripe-paint": 44,
+        "seoul-wayfinding": 986
+      },
+      "sha256": "819a7703c1e729bcc2b72e1dac16c003f44914b5c0510f01e2b7c93adbf41d4d"
+    },
+    {
+      "id": "PR16",
+      "group": "PR",
+      "name": "Sorting_Bins",
+      "file": "models/PR16_Sorting_Bins.glb",
+      "source": "blender/PR16_Sorting_Bins.blend",
+      "preview": "previews/PR16_Sorting_Bins.png",
+      "placement": "General waste left, recycling right.",
+      "bounds_m": [
+        [
+          -0.503,
+          -0.3085,
+          0.0
+        ],
+        [
+          0.503,
+          0.251,
+          0.9305
+        ]
+      ],
+      "size_studs": [
+        3.59286,
+        1.99821,
+        3.32321
+      ],
+      "triangles": 220,
+      "byMaterial": {
+        "seoul-wayfinding": 220
+      },
+      "sha256": "a584afadeb9f71f93faca339938e6221149481a4a3b79b061510a2dc1a989b92"
+    },
+    {
+      "id": "PR17",
+      "group": "PR",
+      "name": "Grass_Planter",
+      "file": "models/PR17_Grass_Planter.glb",
+      "source": "blender/PR17_Grass_Planter.blend",
+      "preview": "previews/PR17_Grass_Planter.png",
+      "placement": "Low precast trough. Two-sided blade geometry.",
+      "bounds_m": [
+        [
+          -0.719312,
+          -0.3065,
+          0.0
+        ],
+        [
+          0.677091,
+          0.3065,
+          1.022918
+        ]
+      ],
+      "size_studs": [
+        4.98715,
+        2.18929,
+        3.65328
+      ],
+      "triangles": 394,
+      "byMaterial": {
+        "dark-stained-concrete": 32,
+        "weathered-gray-concrete": 20,
+        "seoul-wayfinding": 342
+      },
+      "sha256": "ba78ddd61ed669d993b4daee04e7f3b6918fd05bd425fc60d7e94902ca687762"
+    },
+    {
+      "id": "PR18",
+      "group": "PR",
+      "name": "Gutter_Drain",
+      "file": "models/PR18_Gutter_Drain.glb",
+      "source": "blender/PR18_Gutter_Drain.blend",
+      "preview": "previews/PR18_Gutter_Drain.png",
+      "placement": "Apply directly at road elevation. Long axis X.",
+      "bounds_m": [
+        [
+          -0.336,
+          -0.1825,
+          0.0
+        ],
+        [
+          0.336,
+          0.1825,
+          0.02
+        ]
+      ],
+      "size_studs": [
+        2.4,
+        1.30357,
+        0.07143
+      ],
+      "triangles": 86,
+      "byMaterial": {
+        "seoul-wayfinding": 84,
+        "iron-trench-grate": 2
+      },
+      "sha256": "0ec4ee61718bbde6dd255bae7ca568583a05ee71be232a465366c04b3ff3d6cb"
+    },
+    {
+      "id": "PR19",
+      "group": "PR",
+      "name": "Manhole",
+      "file": "models/PR19_Manhole.glb",
+      "source": "blender/PR19_Manhole.blend",
+      "preview": "previews/PR19_Manhole.png",
+      "placement": "Apply directly at road elevation.",
+      "bounds_m": [
+        [
+          -0.357,
+          -0.357,
+          0.0
+        ],
+        [
+          0.357,
+          0.357,
+          0.028
+        ]
+      ],
+      "size_studs": [
+        2.55,
+        2.55,
+        0.1
+      ],
+      "triangles": 526,
+      "byMaterial": {
+        "seoul-wayfinding": 496,
+        "raised-tread-plate": 30
+      },
+      "sha256": "542754c154974d971bb39e86ec6f92c07813b9ff3564a2be47aebaccca37648e"
+    },
+    {
+      "id": "PR20",
+      "group": "PR",
+      "name": "Convex_Mirror",
+      "file": "models/PR20_Convex_Mirror.glb",
+      "source": "blender/PR20_Convex_Mirror.blend",
+      "preview": "previews/PR20_Convex_Mirror.png",
+      "placement": "Orange safety mirror with stainless approximation. No live reflections.",
+      "bounds_m": [
+        [
+          -0.391,
+          -0.328,
+          0.0
+        ],
+        [
+          0.391,
+          0.117,
+          2.849
+        ]
+      ],
+      "size_studs": [
+        2.79286,
+        1.58929,
+        10.175
+      ],
+      "triangles": 672,
+      "byMaterial": {
+        "seoul-wayfinding": 506,
+        "brushed-stainless": 166
+      },
+      "sha256": "d5ff3befb2acc257551f706dd057386214f067f0305a8dde9826796aa59a63ea"
+    }
+  ]
+}

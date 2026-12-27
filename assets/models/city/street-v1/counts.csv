@@ -1,0 +1,46 @@
+﻿ID,Model,Triangles,Slots,Materials,X studs,Y studs,Z studs,Placement,File
+RD01,Local_8m,12,1,street-asphalt,28.57143,28.57143,0.5,Width 8 m. Ends at Y ±4.,models/RD01_Local_8m.glb
+RD02,Local_4m,12,1,street-asphalt,28.57143,14.28571,0.5,Width 8 m. Ends at Y ±2.,models/RD02_Local_4m.glb
+RD03,Alley,12,1,street-asphalt,14.28571,28.57143,0.5,Width 4 m. Ends at Y ±4.,models/RD03_Alley.glb
+RD04,Boulevard,12,1,street-asphalt,57.14286,28.57143,0.5,Width 16 m. Ends at Y ±4.,models/RD04_Boulevard.glb
+RD05,Narrowing,12,1,street-asphalt,28.57143,28.57143,0.5,8 m at Y −4 to 4 m at Y +4.,models/RD05_Narrowing.glb
+RD06,T_Junction,76,1,street-asphalt,42.85714,35.71429,0.5,"8 m ports at X ±6, Y +6 only. Back at Y −4. Curb radius 2 m.",models/RD06_T_Junction.glb
+RD07,Crossroads,140,1,street-asphalt,42.85714,42.85714,0.5,"8 m ports at X ±6, Y +6 and −6. Curb radius 2 m.",models/RD07_Crossroads.glb
+RD08,Quarter_Turn,132,1,street-asphalt,42.85714,42.85714,0.5,"Arc center pivot. First quadrant. Port centers (8,0), (0,8).",models/RD08_Quarter_Turn.glb
+SW01,Promenade,332,1,weathered-gray-concrete,28.57143,7.14286,1.03571,8 m along X. Road edge Y −1. Top 0.15 m.,models/SW01_Promenade.glb
+SW02,Infill,172,1,weathered-gray-concrete,14.28571,7.14286,1.03571,4 m along X. Road edge Y −1. Top 0.15 m.,models/SW02_Infill.glb
+SW03,Dropped_Curb,334,2,weathered-gray-concrete | tactile-warning-tile,28.57143,7.14286,1.03571,"8 m along X. Road edge Y −1. Top 0.15 m. Lowered center, align to crossing.",models/SW03_Dropped_Curb.glb
+SW04,Warning_Edge,334,2,weathered-gray-concrete | tactile-warning-tile,28.57143,7.14286,1.05,8 m along X. Road edge Y −1. Top 0.15 m.,models/SW04_Warning_Edge.glb
+SW05,Junction_Fillet,172,2,weathered-gray-concrete | dark-stained-concrete,7.14286,7.14286,1.03571,"First quadrant radii 0–2 m. Pivot at (±6,±6), facing intersection.",models/SW05_Junction_Fillet.glb
+SW06,Inside_Bend,396,2,weathered-gray-concrete | dark-stained-concrete,14.28571,14.28571,1.03571,First quadrant radii 2–4 m. Same center as road bend.,models/SW06_Inside_Bend.glb
+SW07,Outside_Bend,396,2,weathered-gray-concrete | dark-stained-concrete,50.0,50.0,1.03571,First quadrant radii 12–14 m. Same center as road bend.,models/SW07_Outside_Bend.glb
+MK01,Double_Yellow,4,1,worn-white-painted-concrete_FFCA29,1.35714,28.57143,0.0,"8 m along Y, centerline.",models/MK01_Double_Yellow.glb
+MK02,Edge_Line,2,1,worn-white-painted-concrete,0.53571,28.57143,0.0,8 m along Y.,models/MK02_Edge_Line.glb
+MK03,Lane_Dashes,4,1,worn-white-painted-concrete,0.46429,21.42857,0.0,4 m cadence along Y. Two repeats.,models/MK03_Lane_Dashes.glb
+MK04,Zebra_Crossing,20,1,worn-white-painted-concrete,25.82143,10.71429,0.0,"Across X, 8 m street.",models/MK04_Zebra_Crossing.glb
+MK05,Stop_Bar,2,1,worn-white-painted-concrete,13.03571,1.57143,0.0,Across one 4 m lane.,models/MK05_Stop_Bar.glb
+MK06,Through,5,1,worn-white-painted-concrete,4.71429,14.28571,0.0,Lane center. Approach from −Y.,models/MK06_Through.glb
+MK07,Left_Turn,8,1,worn-white-painted-concrete,6.14286,11.78571,0.0,Lane center. Approach from −Y.,models/MK07_Left_Turn.glb
+MK08,Crosswalk_Advance,8,1,worn-white-painted-concrete,5.57143,14.28571,0.0,"Warning diamond, lane center.",models/MK08_Crosswalk_Advance.glb
+MK09,Bend_Yellow,64,1,worn-white-painted-concrete_FFCA29,29.25,29.25,0.0,Same center as road bend.,models/MK09_Bend_Yellow.glb
+MK10,Speed_30,18,1,worn-white-painted-concrete,8.0,10.21429,0.0,30 km/h. Read from −Y.,models/MK10_Speed_30.glb
+PR01,Signal_Gantry,810,2,galvanized-steel | seoul-wayfinding,19.11428,2.275,22.17143,Right post. Arm extends 5.1 m to −X. Fixed red lens.,models/PR01_Signal_Gantry.glb
+PR02,Pedestrian_Signal,350,2,galvanized-steel | seoul-wayfinding,1.39286,2.26357,11.1,Static red pedestrian aspect. Push button at 1.06 m.,models/PR02_Pedestrian_Signal.glb
+PR03,LED_Lantern,374,2,galvanized-steel | seoul-wayfinding,1.47,9.18143,26.75357,Street ahead at −Y. LED underside 7.276 m. Unlit.,models/PR03_LED_Lantern.glb
+PR04,Speed_Sign,304,2,galvanized-steel | seoul-wayfinding,2.59286,0.705,10.49286,"30 km/h, faces −Y.",models/PR04_Speed_Sign.glb
+PR05,Crossing_Sign,194,2,galvanized-steel | seoul-wayfinding,2.57143,0.705,10.45714,"횡단보도, faces −Y.",models/PR05_Crossing_Sign.glb
+PR06,Bus_Stop,236,2,galvanized-steel | seoul-wayfinding,2.31429,1.00714,10.42143,Seongsu Station. Front route card faces −Y.,models/PR06_Bus_Stop.glb
+PR07,Bus_Shelter,872,3,seoul-wayfinding | rain-marked-glass | oak-batten-door,15.01071,5.87857,9.4125,4.2 m shelter. Opaque backed glazing. Place on a widened walk.,models/PR07_Bus_Shelter.glb
+PR08,Park_Bench,336,2,seoul-wayfinding | oak-batten-door,6.35714,2.05331,3.11786,1.78 m seat. Front −Y.,models/PR08_Park_Bench.glb
+PR09,Bollard,266,1,seoul-wayfinding,0.91429,0.91429,3.08571,"Reflective bands, 0.864 m high.",models/PR09_Bollard.glb
+PR10,Cone,254,1,seoul-wayfinding,1.41429,1.41429,2.63929,0.74 m traffic cone.,models/PR10_Cone.glb
+PR11,Guardrail,366,2,seoul-wayfinding | brushed-stainless,8.57143,0.57143,4.04623,2.4 m along X. Repeat end to end.,models/PR11_Guardrail.glb
+PR12,Median_Barrier,36,2,weathered-gray-concrete | hazard-stripe-paint,7.14286,2.17143,3.11429,2 m along X. Diagonal hazard strips on both sides.,models/PR12_Median_Barrier.glb
+PR13,Hydrant,736,1,seoul-wayfinding,1.82857,1.26429,2.66071,Twin side couplings.,models/PR13_Hydrant.glb
+PR14,Power_Cabinet,328,3,weathered-gray-concrete | chipped-powder-coat | seoul-wayfinding,4.85714,2.36071,6.09643,Double doors open toward −Y. Includes plinth.,models/PR14_Power_Cabinet.glb
+PR15,Utility_Pole,1074,3,weathered-gray-concrete | hazard-stripe-paint | seoul-wayfinding,8.35714,1.45111,33.14286,"9.28 m pole, crossarms on X. Place wires separately.",models/PR15_Utility_Pole.glb
+PR16,Sorting_Bins,220,1,seoul-wayfinding,3.59286,1.99821,3.32321,"General waste left, recycling right.",models/PR16_Sorting_Bins.glb
+PR17,Grass_Planter,394,3,dark-stained-concrete | weathered-gray-concrete | seoul-wayfinding,4.98715,2.18929,3.65328,Low precast trough. Two-sided blade geometry.,models/PR17_Grass_Planter.glb
+PR18,Gutter_Drain,86,2,seoul-wayfinding | iron-trench-grate,2.4,1.30357,0.07143,Apply directly at road elevation. Long axis X.,models/PR18_Gutter_Drain.glb
+PR19,Manhole,526,2,seoul-wayfinding | raised-tread-plate,2.55,2.55,0.1,Apply directly at road elevation.,models/PR19_Manhole.glb
+PR20,Convex_Mirror,672,2,seoul-wayfinding | brushed-stainless,2.79286,1.58929,10.175,Orange safety mirror with stainless approximation. No live reflections.,models/PR20_Convex_Mirror.glb
