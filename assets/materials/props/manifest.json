@@ -1,0 +1,984 @@
+{
+  "version": 1,
+  "resolution": [
+    256,
+    256
+  ],
+  "colorSpace": {
+    "baseColor": "sRGB",
+    "normal": "linear tangent +Y",
+    "orm": "linear"
+  },
+  "orm": {
+    "r": "ambient occlusion",
+    "g": "roughness",
+    "b": "metalness"
+  },
+  "metersPerStud": 0.28,
+  "contactSheet": "previews/prop-materials.png",
+  "materials": [
+    {
+      "id": 1,
+      "name": "Rain marked glass",
+      "slug": "rain-marked-glass",
+      "category": "Glass",
+      "use": "Opaque shop glazing over dark interiors. Keep streaks upright.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 840,
+      "studsPerTile": 3.0,
+      "texelsPerStud": 85.33,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "rain-marked-glass/basecolor.png",
+        "normal": "rain-marked-glass/normal.png",
+        "orm": "rain-marked-glass/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/rain-marked-glass-10x10.png",
+      "roblox": {
+        "baseColor": "rain-marked-glass/basecolor.png",
+        "normal": "rain-marked-glass/normal.png",
+        "roughness": "roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "bottle green": "#8CB8A0",
+        "smoke": "#827F82",
+        "blue": "#82ADCE"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Reeded glass",
+      "slug": "reeded-glass",
+      "category": "Glass",
+      "use": "Vertical 12 mm privacy reeds for clinic and stair doors.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 192,
+      "studsPerTile": 0.6857,
+      "texelsPerStud": 373.33,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "reeded-glass/basecolor.png",
+        "normal": "reeded-glass/normal.png",
+        "orm": "reeded-glass/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/reeded-glass-10x10.png",
+      "roblox": {
+        "baseColor": "rain-marked-glass/basecolor.png",
+        "normal": "reeded-glass/normal.png",
+        "roughness": "roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "bottle green": "#8CB8A0",
+        "smoke": "#827F82",
+        "blue": "#82ADCE"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Wired safety glass",
+      "slug": "wired-safety-glass",
+      "category": "Glass",
+      "use": "20 mm diagonal wire diamonds behind service window glass.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 160,
+      "studsPerTile": 0.5714,
+      "texelsPerStud": 448.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "wired-safety-glass/basecolor.png",
+        "normal": "wired-safety-glass/normal.png",
+        "orm": "wired-safety-glass/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/wired-safety-glass-10x10.png",
+      "roblox": {
+        "baseColor": "wired-safety-glass/basecolor.png",
+        "normal": "rain-marked-glass/normal.png",
+        "roughness": "roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "bottle green": "#8CB8A0",
+        "smoke": "#827F82",
+        "blue": "#82ADCE"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Pressed glass block",
+      "slug": "pressed-glass-block",
+      "category": "Glass",
+      "use": "190 mm hollow blocks with 10 mm mortar beds for stair halls.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 400,
+      "studsPerTile": 1.4286,
+      "texelsPerStud": 179.2,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "pressed-glass-block/basecolor.png",
+        "normal": "pressed-glass-block/normal.png",
+        "orm": "pressed-glass-block/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/pressed-glass-block-10x10.png",
+      "roblox": {
+        "baseColor": "pressed-glass-block/basecolor.png",
+        "normal": "pressed-glass-block/normal.png",
+        "roughness": "roblox/pressed-glass-block-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 5,
+      "name": "Brushed stainless",
+      "slug": "brushed-stainless",
+      "category": "Metal",
+      "use": "Elevator reveals, storefront rails and appliance trim. Horizontal polish.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 420,
+      "studsPerTile": 1.5,
+      "texelsPerStud": 170.67,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "brushed-stainless/basecolor.png",
+        "normal": "brushed-stainless/normal.png",
+        "orm": "brushed-stainless/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/brushed-stainless-10x10.png",
+      "roblox": {
+        "baseColor": "brushed-stainless/basecolor.png",
+        "normal": "brushed-stainless/normal.png",
+        "roughness": "roblox/brushed-stainless-roughness.png",
+        "metalness": "roblox/brushed-stainless-metalness.png"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Patinated copper",
+      "slug": "patinated-copper",
+      "category": "Metal",
+      "use": "Older market flashing, downspouts and exposed copper fittings.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 448,
+      "studsPerTile": 1.6,
+      "texelsPerStud": 160.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "patinated-copper/basecolor.png",
+        "normal": "patinated-copper/normal.png",
+        "orm": "patinated-copper/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/patinated-copper-10x10.png",
+      "roblox": {
+        "baseColor": "patinated-copper/basecolor.png",
+        "normal": "patinated-copper/normal.png",
+        "roughness": "roblox/patinated-copper-roughness.png",
+        "metalness": "roblox/patinated-copper-metalness.png"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Chipped powder coat",
+      "slug": "chipped-powder-coat",
+      "category": "Metal",
+      "use": "Shared frame, railing, gas pipe, cabinet and lightbox return paint.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 560,
+      "studsPerTile": 2.0,
+      "texelsPerStud": 128.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "chipped-powder-coat/basecolor.png",
+        "normal": "chipped-powder-coat/normal.png",
+        "orm": "chipped-powder-coat/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/chipped-powder-coat-10x10.png",
+      "roblox": {
+        "baseColor": "chipped-powder-coat/basecolor.png",
+        "normal": "chipped-powder-coat/normal.png",
+        "roughness": "roblox/chipped-powder-coat-roughness.png",
+        "metalness": "roblox/chipped-powder-coat-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6",
+        "gas yellow": "#FFD34F"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Raised tread plate",
+      "slug": "raised-tread-plate",
+      "category": "Metal",
+      "use": "Alternating 37 mm embossed lozenges on service steps and hatch covers.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 280,
+      "studsPerTile": 1.0,
+      "texelsPerStud": 256.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "raised-tread-plate/basecolor.png",
+        "normal": "raised-tread-plate/normal.png",
+        "orm": "raised-tread-plate/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/raised-tread-plate-10x10.png",
+      "roblox": {
+        "baseColor": "raised-tread-plate/basecolor.png",
+        "normal": "raised-tread-plate/normal.png",
+        "roughness": "roblox/raised-tread-plate-roughness.png",
+        "metalness": "roblox/brushed-stainless-metalness.png"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Oak batten door",
+      "slug": "oak-batten-door",
+      "category": "Door",
+      "use": "60 mm vertical veneer strips on café doors and narrow entry surrounds.",
+      "baseMaterial": "Wood",
+      "tileMillimeters": 480,
+      "studsPerTile": 1.7143,
+      "texelsPerStud": 149.33,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "oak-batten-door/basecolor.png",
+        "normal": "oak-batten-door/normal.png",
+        "orm": "oak-batten-door/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/oak-batten-door-10x10.png",
+      "roblox": {
+        "baseColor": "oak-batten-door/basecolor.png",
+        "normal": "oak-batten-door/normal.png",
+        "roughness": "roblox/oak-batten-door-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 10,
+      "name": "Pressed steel door",
+      "slug": "pressed-steel-door",
+      "category": "Door",
+      "use": "Stack two stampings on a 900 mm apartment door leaf. Model lock and jamb separately.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 900,
+      "studsPerTile": 3.2143,
+      "texelsPerStud": 79.64,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "pressed-steel-door/basecolor.png",
+        "normal": "pressed-steel-door/normal.png",
+        "orm": "pressed-steel-door/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/pressed-steel-door-10x10.png",
+      "roblox": {
+        "baseColor": "pressed-steel-door/basecolor.png",
+        "normal": "pressed-steel-door/normal.png",
+        "roughness": "roblox/pressed-steel-door-roughness.png",
+        "metalness": "roblox/pressed-steel-door-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Scuffed kick plate",
+      "slug": "scuffed-kick-plate",
+      "category": "Door",
+      "use": "One repeat high along the lower door edge. 160 mm screw centers.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 320,
+      "studsPerTile": 1.1429,
+      "texelsPerStud": 224.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "scuffed-kick-plate/basecolor.png",
+        "normal": "scuffed-kick-plate/normal.png",
+        "orm": "scuffed-kick-plate/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/scuffed-kick-plate-10x10.png",
+      "roblox": {
+        "baseColor": "scuffed-kick-plate/basecolor.png",
+        "normal": "scuffed-kick-plate/normal.png",
+        "roughness": "roblox/scuffed-kick-plate-roughness.png",
+        "metalness": "roblox/scuffed-kick-plate-metalness.png"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Interlocking shutter",
+      "slug": "interlocking-shutter",
+      "category": "Shutter",
+      "use": "64 mm horizontal rolling slats for closed alley shops.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 512,
+      "studsPerTile": 1.8286,
+      "texelsPerStud": 140.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "interlocking-shutter/basecolor.png",
+        "normal": "interlocking-shutter/normal.png",
+        "orm": "interlocking-shutter/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/interlocking-shutter-10x10.png",
+      "roblox": {
+        "baseColor": "interlocking-shutter/basecolor.png",
+        "normal": "interlocking-shutter/normal.png",
+        "roughness": "roblox/interlocking-shutter-roughness.png",
+        "metalness": "roblox/interlocking-shutter-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Perforated shutter",
+      "slug": "perforated-shutter",
+      "category": "Shutter",
+      "use": "Vented 64 mm retail security slats with opaque recesses.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 512,
+      "studsPerTile": 1.8286,
+      "texelsPerStud": 140.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "perforated-shutter/basecolor.png",
+        "normal": "perforated-shutter/normal.png",
+        "orm": "perforated-shutter/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/perforated-shutter-10x10.png",
+      "roblox": {
+        "baseColor": "perforated-shutter/basecolor.png",
+        "normal": "perforated-shutter/normal.png",
+        "roughness": "roblox/perforated-shutter-roughness.png",
+        "metalness": "roblox/perforated-shutter-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Condenser fan guard",
+      "slug": "condenser-fan-guard",
+      "category": "AC",
+      "use": "One square per outdoor split unit. Static opaque insert for mid-distance LOD.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 560,
+      "studsPerTile": 2.0,
+      "texelsPerStud": 256.0,
+      "resolution": [
+        512,
+        512
+      ],
+      "maps": {
+        "baseColor": "condenser-fan-guard/basecolor.png",
+        "normal": "condenser-fan-guard/normal.png",
+        "orm": "condenser-fan-guard/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/condenser-fan-guard-10x10.png",
+      "roblox": {
+        "baseColor": "condenser-fan-guard/basecolor.png",
+        "normal": "condenser-fan-guard/normal.png",
+        "roughness": "roblox/condenser-fan-guard-roughness.png",
+        "metalness": "roblox/condenser-fan-guard-metalness.png"
+      },
+      "resolutionReason": "At 256 px the 3.3 mm guard wires are 1.5 pixels wide and the recessed coil pitch only two. 512 resolves both."
+    },
+    {
+      "id": 15,
+      "name": "Aluminium coil fins",
+      "slug": "aluminium-coil-fins",
+      "category": "AC",
+      "use": "2 mm vertical fin pitch on condenser intakes and rear coils.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 128,
+      "studsPerTile": 0.4571,
+      "texelsPerStud": 560.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "aluminium-coil-fins/basecolor.png",
+        "normal": "aluminium-coil-fins/normal.png",
+        "orm": "aluminium-coil-fins/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/aluminium-coil-fins-10x10.png",
+      "roblox": {
+        "baseColor": "aluminium-coil-fins/basecolor.png",
+        "normal": "aluminium-coil-fins/normal.png",
+        "roughness": "roblox/aluminium-coil-fins-roughness.png",
+        "metalness": "roblox/aluminium-coil-fins-metalness.png"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Louvered AC casing",
+      "slug": "louvered-ac-casing",
+      "category": "AC",
+      "use": "140 mm pressed exhaust louvers on side covers and meter cupboards.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 320,
+      "studsPerTile": 1.1429,
+      "texelsPerStud": 224.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "louvered-ac-casing/basecolor.png",
+        "normal": "louvered-ac-casing/normal.png",
+        "orm": "louvered-ac-casing/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/louvered-ac-casing-10x10.png",
+      "roblox": {
+        "baseColor": "louvered-ac-casing/basecolor.png",
+        "normal": "louvered-ac-casing/normal.png",
+        "roughness": "roblox/louvered-ac-casing-roughness.png",
+        "metalness": "roblox/louvered-ac-casing-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Utility access panel",
+      "slug": "utility-access-panel",
+      "category": "Utility",
+      "use": "Lockable inspection doors on stacked telecom and distribution cabinets.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 420,
+      "studsPerTile": 1.5,
+      "texelsPerStud": 170.67,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "utility-access-panel/basecolor.png",
+        "normal": "utility-access-panel/normal.png",
+        "orm": "utility-access-panel/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/utility-access-panel-10x10.png",
+      "roblox": {
+        "baseColor": "utility-access-panel/basecolor.png",
+        "normal": "utility-access-panel/normal.png",
+        "roughness": "roblox/utility-access-panel-roughness.png",
+        "metalness": "roblox/utility-access-panel-metalness.png"
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Slotted cable tray",
+      "slug": "slotted-cable-tray",
+      "category": "Utility",
+      "use": "8 × 32 mm punched slots along wiring runs. Use geometry for visible edges.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 192,
+      "studsPerTile": 0.6857,
+      "texelsPerStud": 373.33,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "slotted-cable-tray/basecolor.png",
+        "normal": "slotted-cable-tray/normal.png",
+        "orm": "slotted-cable-tray/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/slotted-cable-tray-10x10.png",
+      "roblox": {
+        "baseColor": "slotted-cable-tray/basecolor.png",
+        "normal": "slotted-cable-tray/normal.png",
+        "roughness": "roblox/slotted-cable-tray-roughness.png",
+        "metalness": "roblox/slotted-cable-tray-metalness.png"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Hazard stripe paint",
+      "slug": "hazard-stripe-paint",
+      "category": "Utility",
+      "use": "75 mm diagonal bands on basement bollards, transformer curbs and corner guards.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 424,
+      "studsPerTile": 1.5143,
+      "texelsPerStud": 169.06,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "hazard-stripe-paint/basecolor.png",
+        "normal": "hazard-stripe-paint/normal.png",
+        "orm": "hazard-stripe-paint/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/hazard-stripe-paint-10x10.png",
+      "roblox": {
+        "baseColor": "hazard-stripe-paint/basecolor.png",
+        "normal": "hazard-stripe-paint/normal.png",
+        "roughness": "roblox/hazard-stripe-paint-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 20,
+      "name": "Jade polyurethane",
+      "slug": "jade-polyurethane",
+      "category": "Rooftop",
+      "use": "Sun-faded liquid waterproofing on villa roofs and parapet upstands.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 1120,
+      "studsPerTile": 4.0,
+      "texelsPerStud": 64.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "jade-polyurethane/basecolor.png",
+        "normal": "jade-polyurethane/normal.png",
+        "orm": "jade-polyurethane/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/jade-polyurethane-10x10.png",
+      "roblox": {
+        "baseColor": "jade-polyurethane/basecolor.png",
+        "normal": "jade-polyurethane/normal.png",
+        "roughness": "roblox/jade-polyurethane-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 21,
+      "name": "Mineral cap sheet",
+      "slug": "mineral-cap-sheet",
+      "category": "Rooftop",
+      "use": "Torch-on bitumen with 900 mm exposed courses for lift overruns.",
+      "baseMaterial": "Asphalt",
+      "tileMillimeters": 900,
+      "studsPerTile": 3.2143,
+      "texelsPerStud": 79.64,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "mineral-cap-sheet/basecolor.png",
+        "normal": "mineral-cap-sheet/normal.png",
+        "orm": "mineral-cap-sheet/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/mineral-cap-sheet-10x10.png",
+      "roblox": {
+        "baseColor": "mineral-cap-sheet/basecolor.png",
+        "normal": "mineral-cap-sheet/normal.png",
+        "roughness": "roblox/mineral-cap-sheet-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 22,
+      "name": "Water tank cassette",
+      "slug": "water-tank-cassette",
+      "category": "Rooftop",
+      "use": "One pressed square per meter of sectional stainless roof tank. Model silhouette separately.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 1000,
+      "studsPerTile": 3.5714,
+      "texelsPerStud": 71.68,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "water-tank-cassette/basecolor.png",
+        "normal": "water-tank-cassette/normal.png",
+        "orm": "water-tank-cassette/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/water-tank-cassette-10x10.png",
+      "roblox": {
+        "baseColor": "water-tank-cassette/basecolor.png",
+        "normal": "water-tank-cassette/normal.png",
+        "roughness": "roblox/water-tank-cassette-roughness.png",
+        "metalness": "roblox/water-tank-cassette-metalness.png"
+      }
+    },
+    {
+      "id": 23,
+      "name": "PVC socket pipe",
+      "slug": "pvc-socket-pipe",
+      "category": "Pipe",
+      "use": "One wrap around 102 mm OD. Use once at a coupling and crop the plain interval for straight runs.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 320,
+      "studsPerTile": 1.1429,
+      "texelsPerStud": 224.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "pvc-socket-pipe/basecolor.png",
+        "normal": "pvc-socket-pipe/normal.png",
+        "orm": "pvc-socket-pipe/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/pvc-socket-pipe-10x10.png",
+      "roblox": {
+        "baseColor": "pvc-socket-pipe/basecolor.png",
+        "normal": "pvc-socket-pipe/normal.png",
+        "roughness": "roblox/pvc-socket-pipe-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Foil spiral jacket",
+      "slug": "foil-spiral-jacket",
+      "category": "Pipe",
+      "use": "Four 56 mm foil tape laps per wrap on insulated refrigerant lines.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 224,
+      "studsPerTile": 0.8,
+      "texelsPerStud": 320.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "foil-spiral-jacket/basecolor.png",
+        "normal": "foil-spiral-jacket/normal.png",
+        "orm": "foil-spiral-jacket/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/foil-spiral-jacket-10x10.png",
+      "roblox": {
+        "baseColor": "foil-spiral-jacket/basecolor.png",
+        "normal": "foil-spiral-jacket/normal.png",
+        "roughness": "roblox/foil-spiral-jacket-roughness.png",
+        "metalness": "roblox/brushed-stainless-metalness.png"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Flexible conduit",
+      "slug": "flexible-conduit",
+      "category": "Pipe",
+      "use": "5 mm ring pitch on 25 mm electrical hose. Orient bands across the axis.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 80,
+      "studsPerTile": 0.2857,
+      "texelsPerStud": 896.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "flexible-conduit/basecolor.png",
+        "normal": "flexible-conduit/normal.png",
+        "orm": "flexible-conduit/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/flexible-conduit-10x10.png",
+      "roblox": {
+        "baseColor": "flexible-conduit/basecolor.png",
+        "normal": "flexible-conduit/normal.png",
+        "roughness": "roblox/flexible-conduit-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 26,
+      "name": "Opal acrylic",
+      "slug": "opal-acrylic",
+      "category": "Sign",
+      "use": "Unlettered projecting lightboxes. Overlay Hangul and illumination separately.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 700,
+      "studsPerTile": 2.5,
+      "texelsPerStud": 102.4,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "opal-acrylic/basecolor.png",
+        "normal": "opal-acrylic/normal.png",
+        "orm": "opal-acrylic/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/opal-acrylic-10x10.png",
+      "roblox": {
+        "baseColor": "opal-acrylic/basecolor.png",
+        "normal": "opal-acrylic/normal.png",
+        "roughness": "roblox/opal-acrylic-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "pharmacy": "#63C69B",
+        "cobalt": "#487DC4",
+        "vermilion": "#FF5D43"
+      }
+    },
+    {
+      "id": 27,
+      "name": "LED sign matrix",
+      "slug": "led-sign-matrix",
+      "category": "Sign",
+      "use": "Unlit 10 mm pitch outdoor display with visors. Add content at the sign level.",
+      "baseMaterial": "SmoothPlastic",
+      "tileMillimeters": 160,
+      "studsPerTile": 0.5714,
+      "texelsPerStud": 448.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "led-sign-matrix/basecolor.png",
+        "normal": "led-sign-matrix/normal.png",
+        "orm": "led-sign-matrix/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/led-sign-matrix-10x10.png",
+      "roblox": {
+        "baseColor": "led-sign-matrix/basecolor.png",
+        "normal": "led-sign-matrix/normal.png",
+        "roughness": "roblox/led-sign-matrix-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 28,
+      "name": "Woven sign vinyl",
+      "slug": "woven-sign-vinyl",
+      "category": "Sign",
+      "use": "Close-up PVC scrim for tensioned banners and long fascias.",
+      "baseMaterial": "Fabric",
+      "tileMillimeters": 128,
+      "studsPerTile": 0.4571,
+      "texelsPerStud": 560.0,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "woven-sign-vinyl/basecolor.png",
+        "normal": "woven-sign-vinyl/normal.png",
+        "orm": "woven-sign-vinyl/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/woven-sign-vinyl-10x10.png",
+      "roblox": {
+        "baseColor": "woven-sign-vinyl/basecolor.png",
+        "normal": "woven-sign-vinyl/normal.png",
+        "roughness": "roblox/woven-sign-vinyl-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "ochre": "#F6AE48",
+        "indigo": "#475489",
+        "sea green": "#3D9886"
+      }
+    },
+    {
+      "id": 29,
+      "name": "Tactile warning tile",
+      "slug": "tactile-warning-tile",
+      "category": "Detail",
+      "use": "300 mm entrance warning tile with sixteen domes. For scenery only.",
+      "baseMaterial": "Concrete",
+      "tileMillimeters": 300,
+      "studsPerTile": 1.0714,
+      "texelsPerStud": 238.93,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "tactile-warning-tile/basecolor.png",
+        "normal": "tactile-warning-tile/normal.png",
+        "orm": "tactile-warning-tile/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/tactile-warning-tile-10x10.png",
+      "roblox": {
+        "baseColor": "tactile-warning-tile/basecolor.png",
+        "normal": "tactile-warning-tile/normal.png",
+        "roughness": "roblox/tactile-warning-tile-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 30,
+      "name": "Expanded mesh",
+      "slug": "expanded-mesh",
+      "category": "Detail",
+      "use": "Painted 48 × 24 mm diamonds over a dark backing on security screens.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 192,
+      "studsPerTile": 0.6857,
+      "texelsPerStud": 373.33,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "expanded-mesh/basecolor.png",
+        "normal": "expanded-mesh/normal.png",
+        "orm": "expanded-mesh/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/expanded-mesh-10x10.png",
+      "roblox": {
+        "baseColor": "expanded-mesh/basecolor.png",
+        "normal": "expanded-mesh/normal.png",
+        "roughness": "roblox/expanded-mesh-roughness.png",
+        "metalness": null
+      },
+      "optionalTints": {
+        "sage": "#97B4A9",
+        "slate": "#667889",
+        "cream": "#FFE9C6"
+      }
+    },
+    {
+      "id": 31,
+      "name": "Iron trench grate",
+      "slug": "iron-trench-grate",
+      "category": "Detail",
+      "use": "Opaque cast drain insert for shop thresholds and basement ramps.",
+      "baseMaterial": "Metal",
+      "tileMillimeters": 300,
+      "studsPerTile": 1.0714,
+      "texelsPerStud": 238.93,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "iron-trench-grate/basecolor.png",
+        "normal": "iron-trench-grate/normal.png",
+        "orm": "iron-trench-grate/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/iron-trench-grate-10x10.png",
+      "roblox": {
+        "baseColor": "iron-trench-grate/basecolor.png",
+        "normal": "iron-trench-grate/normal.png",
+        "roughness": "roblox/iron-trench-grate-roughness.png",
+        "metalness": "roblox/iron-trench-grate-metalness.png"
+      }
+    },
+    {
+      "id": 32,
+      "name": "Striped market canvas",
+      "slug": "striped-market-canvas",
+      "category": "Detail",
+      "use": "100 mm stripes along the fall of retractable street market awnings.",
+      "baseMaterial": "Fabric",
+      "tileMillimeters": 400,
+      "studsPerTile": 1.4286,
+      "texelsPerStud": 179.2,
+      "resolution": [
+        256,
+        256
+      ],
+      "maps": {
+        "baseColor": "striped-market-canvas/basecolor.png",
+        "normal": "striped-market-canvas/normal.png",
+        "orm": "striped-market-canvas/orm.png"
+      },
+      "source": "source.png",
+      "preview": "previews/striped-market-canvas-10x10.png",
+      "roblox": {
+        "baseColor": "striped-market-canvas/basecolor.png",
+        "normal": "striped-market-canvas/normal.png",
+        "roughness": "roblox/striped-market-canvas-roughness.png",
+        "metalness": null
+      }
+    }
+  ]
+}
