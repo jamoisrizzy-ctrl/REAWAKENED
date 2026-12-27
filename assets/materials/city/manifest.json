@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "resolution": [
+    256,
+    256
+  ],
+  "colorSpace": {
+    "baseColor": "sRGB",
+    "normal": "linear tangent +Y",
+    "orm": "linear"
+  },
+  "orm": {
+    "r": "ambient occlusion",
+    "g": "roughness",
+    "b": "metalness"
+  },
+  "metersPerStud": 0.28,
+  "materials": [
+    {
+      "id": 1,
+      "name": "Weathered gray concrete",
+      "slug": "weathered-gray-concrete",
+      "use": "Exposed residential walls and retaining walls",
+      "baseMaterial": "Concrete",
+      "studsPerTile": 6,
+      "texelsPerStud": 42.67,
+      "maps": {
+        "baseColor": "weathered-gray-concrete/basecolor.png",
+        "normal": "weathered-gray-concrete/normal.png",
+        "orm": "weathered-gray-concrete/orm.png"
+      },
+      "source": "weathered-gray-concrete/source.png",
+      "preview": "previews/weathered-gray-concrete-10x10.png",
+      "roblox": {
+        "roughness": "roblox/weathered-gray-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 2,
+      "name": "Dark stained concrete",
+      "slug": "dark-stained-concrete",
+      "use": "Service cores, underpasses and damp alleys",
+      "baseMaterial": "Concrete",
+      "studsPerTile": 6,
+      "texelsPerStud": 42.67,
+      "maps": {
+        "baseColor": "dark-stained-concrete/basecolor.png",
+        "normal": "dark-stained-concrete/normal.png",
+        "orm": "dark-stained-concrete/orm.png"
+      },
+      "source": "dark-stained-concrete/source.png",
+      "preview": "previews/dark-stained-concrete-10x10.png",
+      "roblox": {
+        "roughness": "roblox/dark-stained-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 3,
+      "name": "Aged red brick",
+      "slug": "aged-red-brick",
+      "use": "Older walk-ups and shop backs, 200 × 75 mm coursing",
+      "baseMaterial": "Brick",
+      "studsPerTile": 4.29,
+      "texelsPerStud": 59.67,
+      "maps": {
+        "baseColor": "aged-red-brick/basecolor.png",
+        "normal": "aged-red-brick/normal.png",
+        "orm": "aged-red-brick/orm.png"
+      },
+      "source": "aged-red-brick/source.png",
+      "preview": "previews/aged-red-brick-10x10.png",
+      "roblox": {
+        "roughness": "roblox/aged-red-brick-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 4,
+      "name": "Dirty beige plaster",
+      "slug": "dirty-beige-plaster",
+      "use": "Stucco walls of low-rise villas",
+      "baseMaterial": "Plaster",
+      "studsPerTile": 6,
+      "texelsPerStud": 42.67,
+      "maps": {
+        "baseColor": "dirty-beige-plaster/basecolor.png",
+        "normal": "dirty-beige-plaster/normal.png",
+        "orm": "dirty-beige-plaster/orm.png"
+      },
+      "source": "dirty-beige-plaster/source.png",
+      "preview": "previews/dirty-beige-plaster-10x10.png",
+      "roblox": {
+        "roughness": "roblox/dirty-beige-plaster-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 5,
+      "name": "Worn white painted concrete",
+      "slug": "worn-white-painted-concrete",
+      "use": "Painted stair towers and courtyard walls",
+      "baseMaterial": "Concrete",
+      "studsPerTile": 6,
+      "texelsPerStud": 42.67,
+      "maps": {
+        "baseColor": "worn-white-painted-concrete/basecolor.png",
+        "normal": "worn-white-painted-concrete/normal.png",
+        "orm": "worn-white-painted-concrete/orm.png"
+      },
+      "source": "worn-white-painted-concrete/source.png",
+      "preview": "previews/worn-white-painted-concrete-10x10.png",
+      "roblox": {
+        "roughness": "roblox/worn-white-painted-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 6,
+      "name": "Dark metal cladding",
+      "slug": "dark-metal-cladding",
+      "use": "Coated metal storefronts and tower spandrels",
+      "baseMaterial": "Metal",
+      "studsPerTile": 8,
+      "texelsPerStud": 32,
+      "maps": {
+        "baseColor": "dark-metal-cladding/basecolor.png",
+        "normal": "dark-metal-cladding/normal.png",
+        "orm": "dark-metal-cladding/orm.png"
+      },
+      "source": "dark-metal-cladding/source.png",
+      "preview": "previews/dark-metal-cladding-10x10.png",
+      "roblox": {
+        "roughness": "roblox/dark-metal-cladding-roughness.png",
+        "metalness": "roblox/dark-metal-cladding-metalness.png"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Galvanized steel",
+      "slug": "galvanized-steel",
+      "use": "Service doors, ductwork and rooftop equipment",
+      "baseMaterial": "Metal",
+      "studsPerTile": 3,
+      "texelsPerStud": 85.33,
+      "maps": {
+        "baseColor": "galvanized-steel/basecolor.png",
+        "normal": "galvanized-steel/normal.png",
+        "orm": "galvanized-steel/orm.png"
+      },
+      "source": "galvanized-steel/source.png",
+      "preview": "previews/galvanized-steel-10x10.png",
+      "roblox": {
+        "roughness": "roblox/galvanized-steel-roughness.png",
+        "metalness": "roblox/galvanized-steel-metalness.png"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Aged rooftop concrete",
+      "slug": "aged-rooftop-concrete",
+      "use": "Flat roofs and service walkways",
+      "baseMaterial": "Concrete",
+      "studsPerTile": 7,
+      "texelsPerStud": 36.57,
+      "maps": {
+        "baseColor": "aged-rooftop-concrete/basecolor.png",
+        "normal": "aged-rooftop-concrete/normal.png",
+        "orm": "aged-rooftop-concrete/orm.png"
+      },
+      "source": "aged-rooftop-concrete/source.png",
+      "preview": "previews/aged-rooftop-concrete-10x10.png",
+      "roblox": {
+        "roughness": "roblox/aged-rooftop-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 9,
+      "name": "Dirty ceramic wall tiles",
+      "slug": "dirty-ceramic-wall-tiles",
+      "use": "150 mm glazed cladding on shopfronts and entrances",
+      "baseMaterial": "CeramicTiles",
+      "studsPerTile": 4.29,
+      "texelsPerStud": 59.67,
+      "maps": {
+        "baseColor": "dirty-ceramic-wall-tiles/basecolor.png",
+        "normal": "dirty-ceramic-wall-tiles/normal.png",
+        "orm": "dirty-ceramic-wall-tiles/orm.png"
+      },
+      "source": "dirty-ceramic-wall-tiles/source.png",
+      "preview": "previews/dirty-ceramic-wall-tiles-10x10.png",
+      "roblox": {
+        "roughness": "roblox/dirty-ceramic-wall-tiles-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 10,
+      "name": "Faded blue exterior paint",
+      "slug": "faded-blue-exterior-paint",
+      "use": "Painted plant rooms and alley facades",
+      "baseMaterial": "Concrete",
+      "studsPerTile": 6,
+      "texelsPerStud": 42.67,
+      "maps": {
+        "baseColor": "faded-blue-exterior-paint/basecolor.png",
+        "normal": "faded-blue-exterior-paint/normal.png",
+        "orm": "faded-blue-exterior-paint/orm.png"
+      },
+      "source": "faded-blue-exterior-paint/source.png",
+      "preview": "previews/faded-blue-exterior-paint-10x10.png",
+      "roblox": {
+        "roughness": "roblox/faded-blue-exterior-paint-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 11,
+      "name": "Weathered stone facade",
+      "slug": "weathered-stone-facade",
+      "use": "600 × 300 mm granite facing on commercial podiums",
+      "baseMaterial": "Granite",
+      "studsPerTile": 6.43,
+      "texelsPerStud": 39.81,
+      "maps": {
+        "baseColor": "weathered-stone-facade/basecolor.png",
+        "normal": "weathered-stone-facade/normal.png",
+        "orm": "weathered-stone-facade/orm.png"
+      },
+      "source": "weathered-stone-facade/source.png",
+      "preview": "previews/weathered-stone-facade-10x10.png",
+      "roblox": {
+        "roughness": "roblox/weathered-stone-facade-roughness.png",
+        "metalness": null
+      }
+    },
+    {
+      "id": 12,
+      "name": "Industrial corrugated metal",
+      "slug": "industrial-corrugated-metal",
+      "use": "Vertical flutes for workshops and roof enclosures",
+      "baseMaterial": "CorrodedMetal",
+      "studsPerTile": 4,
+      "texelsPerStud": 64,
+      "maps": {
+        "baseColor": "industrial-corrugated-metal/basecolor.png",
+        "normal": "industrial-corrugated-metal/normal.png",
+        "orm": "industrial-corrugated-metal/orm.png"
+      },
+      "source": "industrial-corrugated-metal/source.png",
+      "preview": "previews/industrial-corrugated-metal-10x10.png",
+      "roblox": {
+        "roughness": "roblox/industrial-corrugated-metal-roughness.png",
+        "metalness": "roblox/industrial-corrugated-metal-metalness.png"
+      }
+    }
+  ]
+}
