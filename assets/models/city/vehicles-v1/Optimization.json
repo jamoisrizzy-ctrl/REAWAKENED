@@ -1,0 +1,2155 @@
+{
+  "title": "REAWAKENED Vehicle Pack V1",
+  "units": "metres",
+  "glb_axes": {
+    "up": "+Y",
+    "forward": "-Z",
+    "right": "+X"
+  },
+  "provisional_budgets": {
+    "Sedan": [
+      10000,
+      2800
+    ],
+    "SUV": [
+      10000,
+      2800
+    ],
+    "Commercial": [
+      10000,
+      2800
+    ],
+    "Bus": [
+      12000,
+      3400
+    ],
+    "Two-wheeler": [
+      5500,
+      1900
+    ]
+  },
+  "fleet_triangles": [
+    128520,
+    36938
+  ],
+  "images": {
+    "Metro512": {
+      "bytes": 108595,
+      "sha256": "73d12b26f53df73a3293bc3a7441f61bce7324603e28c928a7c775f332b9a8c8",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB"
+    },
+    "Metro512_Metalness": {
+      "bytes": 523,
+      "sha256": "4c7ca6a9bdfbefd1cc8bbe5ad6c3ce2c7546b39b21fa111c37bb95e43f318c82",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "L"
+    },
+    "Metro512_ORM": {
+      "bytes": 1639,
+      "sha256": "d60ad175702b284574d36692a49360fb8c84859cba680fb2bfc3c9b43a80d47a",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB"
+    },
+    "Metro512_Roughness": {
+      "bytes": 1013,
+      "sha256": "ccbe9347bfde59df522e26382e236af39c143dcb7f139f1416847c40f757f6f5",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "L"
+    }
+  },
+  "assets": [
+    {
+      "id": "01_Haneul",
+      "category": "Sedan",
+      "lod": 0,
+      "triangles": 9030,
+      "provisional_cap": 10000,
+      "body_triangles": 5474,
+      "stored_triangles": 6363,
+      "stored_vertices": 6946,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.829,
+      "width_m": 2.16,
+      "height_m": 1.503,
+      "wheelbase_m": 2.72,
+      "glb_bytes": 345708,
+      "file": "GLB/LOD0/01_Haneul.glb",
+      "sha256": "4f301b852eb8db540ae8c02565fe4625feaedfde21c3ec976f1feff77b53f436",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5474,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.798,
+            0.326,
+            -1.407
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.798,
+            0.326,
+            -1.407
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.798,
+            0.326,
+            1.313
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.798,
+            0.326,
+            1.313
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_Seoul_Taxi",
+      "category": "Sedan",
+      "lod": 0,
+      "triangles": 9006,
+      "provisional_cap": 10000,
+      "body_triangles": 5374,
+      "stored_triangles": 6282,
+      "stored_vertices": 6738,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.079,
+      "width_m": 2.195,
+      "height_m": 1.632,
+      "wheelbase_m": 2.845,
+      "glb_bytes": 339392,
+      "file": "GLB/LOD0/02_Seoul_Taxi.glb",
+      "sha256": "f0db1807466fe7641cf4b79543f1a1871b04b4928118fbb449855a7bace6513d",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5374,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 908,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8155,
+            0.332,
+            -1.4695
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 908,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8155,
+            0.332,
+            -1.4695
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 908,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8155,
+            0.332,
+            1.3755
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 908,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8155,
+            0.332,
+            1.3755
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_Patrol",
+      "category": "Sedan",
+      "lod": 0,
+      "triangles": 9074,
+      "provisional_cap": 10000,
+      "body_triangles": 5518,
+      "stored_triangles": 6407,
+      "stored_vertices": 6843,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.019,
+      "width_m": 2.19,
+      "height_m": 1.619,
+      "wheelbase_m": 2.84,
+      "glb_bytes": 343088,
+      "file": "GLB/LOD0/03_Patrol.glb",
+      "sha256": "d4a381ab410ccbddfff2303263cad71fd43ef60478848221b57c696d4898f4a0",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5518,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.813,
+            0.338,
+            -1.467
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.813,
+            0.338,
+            -1.467
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.813,
+            0.338,
+            1.373
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.813,
+            0.338,
+            1.373
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_Chairman",
+      "category": "Sedan",
+      "lod": 0,
+      "triangles": 9198,
+      "provisional_cap": 10000,
+      "body_triangles": 5590,
+      "stored_triangles": 6492,
+      "stored_vertices": 7171,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.329,
+      "width_m": 2.25,
+      "height_m": 1.564,
+      "wheelbase_m": 3.06,
+      "glb_bytes": 352752,
+      "file": "GLB/LOD0/04_Chairman.glb",
+      "sha256": "f9c9c7da48aec23a0294d0f7d3ee83aa520b414e5a4dc743d89f2036e61629c4",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5590,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.843,
+            0.357,
+            -1.577
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            0.843,
+            0.357,
+            -1.577
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.843,
+            0.357,
+            1.483
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            0.843,
+            0.357,
+            1.483
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05_Duri",
+      "category": "SUV",
+      "lod": 0,
+      "triangles": 8852,
+      "provisional_cap": 10000,
+      "body_triangles": 5316,
+      "stored_triangles": 6200,
+      "stored_vertices": 6583,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.539,
+      "width_m": 2.156,
+      "height_m": 1.668,
+      "wheelbase_m": 2.645,
+      "glb_bytes": 334552,
+      "file": "GLB/LOD0/05_Duri.glb",
+      "sha256": "55b96aa61e78bf62b0bfbd28d4e8bd27353f0acec9424071cffd0d21c3fd8c99",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5316,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.785,
+            0.349,
+            -1.3695
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            0.785,
+            0.349,
+            -1.3695
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.785,
+            0.349,
+            1.2755
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            0.785,
+            0.349,
+            1.2755
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06_Baekdu",
+      "category": "SUV",
+      "lod": 0,
+      "triangles": 9220,
+      "provisional_cap": 10000,
+      "body_triangles": 5612,
+      "stored_triangles": 6514,
+      "stored_vertices": 7069,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.959,
+      "width_m": 2.247,
+      "height_m": 1.813,
+      "wheelbase_m": 2.82,
+      "glb_bytes": 350060,
+      "file": "GLB/LOD0/06_Baekdu.glb",
+      "sha256": "6e60dd12015f2e0ba12bc6d02d882ac71ae29207570f4dc1531d65769c41bf52",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5612,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8305,
+            0.374,
+            -1.457
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8305,
+            0.374,
+            -1.457
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8305,
+            0.374,
+            1.363
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 902,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8305,
+            0.374,
+            1.363
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07_Summit",
+      "category": "SUV",
+      "lod": 0,
+      "triangles": 8790,
+      "provisional_cap": 10000,
+      "body_triangles": 5254,
+      "stored_triangles": 6138,
+      "stored_vertices": 6523,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.159,
+      "width_m": 2.31,
+      "height_m": 1.88,
+      "wheelbase_m": 2.948,
+      "glb_bytes": 332516,
+      "file": "GLB/LOD0/07_Summit.glb",
+      "sha256": "dae8ab200d1b8bc3982aeed8a949bebbd7ad8263aa3e4d579141660de6c4ccb9",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5254,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.862,
+            0.394,
+            -1.521
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            0.862,
+            0.394,
+            -1.521
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.862,
+            0.394,
+            1.427
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 884,
+          "mesh_id": 1,
+          "origin_m": [
+            0.862,
+            0.394,
+            1.427
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08_Ganseon_271",
+      "category": "Bus",
+      "lod": 0,
+      "triangles": 10470,
+      "provisional_cap": 12000,
+      "body_triangles": 6422,
+      "stored_triangles": 7434,
+      "stored_vertices": 8371,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 11.309,
+      "width_m": 3.082,
+      "height_m": 3.389,
+      "wheelbase_m": 5.32,
+      "glb_bytes": 392044,
+      "file": "GLB/LOD0/08_Ganseon_271.glb",
+      "sha256": "133ead5109bcd320c9ec821f58774ef68a5906412ff0961635f1b3a50c2b971f",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 6422,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0945,
+            0.477,
+            -2.88
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0945,
+            0.477,
+            -2.88
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0945,
+            0.477,
+            2.44
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0945,
+            0.477,
+            2.44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09_Jiseon_7212",
+      "category": "Bus",
+      "lod": 0,
+      "triangles": 10374,
+      "provisional_cap": 12000,
+      "body_triangles": 6326,
+      "stored_triangles": 7338,
+      "stored_vertices": 8178,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 9.349,
+      "width_m": 3.016,
+      "height_m": 3.204,
+      "wheelbase_m": 4.46,
+      "glb_bytes": 386060,
+      "file": "GLB/LOD0/09_Jiseon_7212.glb",
+      "sha256": "34a2f9ae50670155a6638e43a2c028ddb17abc18cf21415090dd4779ccaff0a6",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 6326,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0615,
+            0.431,
+            -2.45
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0615,
+            0.431,
+            -2.45
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0615,
+            0.431,
+            2.01
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0615,
+            0.431,
+            2.01
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10_Dawn_Box",
+      "category": "Commercial",
+      "lod": 0,
+      "triangles": 8634,
+      "provisional_cap": 10000,
+      "body_triangles": 4586,
+      "stored_triangles": 5598,
+      "stored_vertices": 5790,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.288,
+      "width_m": 2.227,
+      "height_m": 2.674,
+      "wheelbase_m": 2.677,
+      "glb_bytes": 308748,
+      "file": "GLB/LOD0/10_Dawn_Box.glb",
+      "sha256": "bf9ad9d37e98a9f798efa657fe01d98c1570dcde386a7be72b69bfdbe50af782",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 4586,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            1.241
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            1.241
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11_Bongo_Flatbed",
+      "category": "Commercial",
+      "lod": 0,
+      "triangles": 9654,
+      "provisional_cap": 10000,
+      "body_triangles": 5606,
+      "stored_triangles": 6618,
+      "stored_vertices": 6602,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.248,
+      "width_m": 2.227,
+      "height_m": 1.956,
+      "wheelbase_m": 2.677,
+      "glb_bytes": 337620,
+      "file": "GLB/LOD0/11_Bongo_Flatbed.glb",
+      "sha256": "e0a62761e383fddf96ca2526053d9de8b77b51419833c7ef90a007ac9b908341",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 5606,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            1.241
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            1.241
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12_Shuttle",
+      "category": "Commercial",
+      "lod": 0,
+      "triangles": 8244,
+      "provisional_cap": 10000,
+      "body_triangles": 4688,
+      "stored_triangles": 5577,
+      "stored_vertices": 5413,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.431,
+      "width_m": 2.33,
+      "height_m": 2.008,
+      "wheelbase_m": 3.275,
+      "glb_bytes": 298036,
+      "file": "GLB/LOD0/12_Shuttle.glb",
+      "sha256": "30db3d6696ae15b781bdacd8c684d65412b215adbd275b31af38709eb281ba17",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 4688,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            1.65
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 889,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            1.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13_Parcel_Van",
+      "category": "Commercial",
+      "lod": 0,
+      "triangles": 8528,
+      "provisional_cap": 10000,
+      "body_triangles": 4480,
+      "stored_triangles": 5492,
+      "stored_vertices": 5254,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.431,
+      "width_m": 2.33,
+      "height_m": 2.008,
+      "wheelbase_m": 3.275,
+      "glb_bytes": 293084,
+      "file": "GLB/LOD0/13_Parcel_Van.glb",
+      "sha256": "7113f5a7423a67783dd28d40cfc1b3a4dee5113437c2b79aecd20386435bb146",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 4480,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            1.65
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 1012,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            1.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14_Quick_Delivery",
+      "category": "Two-wheeler",
+      "lod": 0,
+      "triangles": 4498,
+      "provisional_cap": 5500,
+      "body_triangles": 2506,
+      "stored_triangles": 4498,
+      "stored_vertices": 5406,
+      "mesh_nodes": 3,
+      "mesh_resources": 3,
+      "materials": 1,
+      "length_m": 1.995,
+      "width_m": 0.942,
+      "height_m": 1.349,
+      "wheelbase_m": 1.369,
+      "glb_bytes": 291940,
+      "file": "GLB/LOD0/14_Quick_Delivery.glb",
+      "sha256": "e0024fe79d87100fe8001099f4eb54f2e515a99db9a14dbad080b094c0e2512a",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2506,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front",
+          "triangles": 996,
+          "mesh_id": 1,
+          "origin_m": [
+            0.0,
+            0.272,
+            -0.692
+          ]
+        },
+        {
+          "name": "Wheel_Rear",
+          "triangles": 996,
+          "mesh_id": 2,
+          "origin_m": [
+            0.0,
+            0.272,
+            0.677
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15_Mirae_GT",
+      "category": "Two-wheeler",
+      "lod": 0,
+      "triangles": 4948,
+      "provisional_cap": 5500,
+      "body_triangles": 2956,
+      "stored_triangles": 4948,
+      "stored_vertices": 6029,
+      "mesh_nodes": 3,
+      "mesh_resources": 3,
+      "materials": 1,
+      "length_m": 2.029,
+      "width_m": 0.942,
+      "height_m": 1.266,
+      "wheelbase_m": 1.369,
+      "glb_bytes": 312068,
+      "file": "GLB/LOD0/15_Mirae_GT.glb",
+      "sha256": "edc758192fb6e0431782bb19a87e6b0e64f918d8d6334f3ec7f0b566966257dd",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2956,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front",
+          "triangles": 996,
+          "mesh_id": 1,
+          "origin_m": [
+            0.0,
+            0.312,
+            -0.692
+          ]
+        },
+        {
+          "name": "Wheel_Rear",
+          "triangles": 996,
+          "mesh_id": 2,
+          "origin_m": [
+            0.0,
+            0.312,
+            0.677
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01_Haneul",
+      "category": "Sedan",
+      "lod": 1,
+      "triangles": 2550,
+      "provisional_cap": 2800,
+      "body_triangles": 2102,
+      "stored_triangles": 2214,
+      "stored_vertices": 2392,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.824,
+      "width_m": 2.155,
+      "height_m": 1.423,
+      "wheelbase_m": 2.72,
+      "glb_bytes": 193292,
+      "file": "GLB/LOD1/01_Haneul.glb",
+      "sha256": "534f6f07f91d964572fd37a3a6c2fa684d7aca93f173bb7f7faea9725fc19886",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2102,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.798,
+            0.326,
+            -1.407
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.798,
+            0.326,
+            -1.407
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.798,
+            0.326,
+            1.313
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.798,
+            0.326,
+            1.313
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_Seoul_Taxi",
+      "category": "Sedan",
+      "lod": 1,
+      "triangles": 2598,
+      "provisional_cap": 2800,
+      "body_triangles": 2150,
+      "stored_triangles": 2262,
+      "stored_vertices": 2486,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.075,
+      "width_m": 2.19,
+      "height_m": 1.632,
+      "wheelbase_m": 2.845,
+      "glb_bytes": 196212,
+      "file": "GLB/LOD1/02_Seoul_Taxi.glb",
+      "sha256": "bbb064839a420dee7c35f348d113a23351ef4719211056fb5477f3b7ee58611b",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2150,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8155,
+            0.332,
+            -1.4695
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8155,
+            0.332,
+            -1.4695
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8155,
+            0.332,
+            1.3755
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8155,
+            0.332,
+            1.3755
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_Patrol",
+      "category": "Sedan",
+      "lod": 1,
+      "triangles": 2622,
+      "provisional_cap": 2800,
+      "body_triangles": 2174,
+      "stored_triangles": 2286,
+      "stored_vertices": 2534,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.015,
+      "width_m": 2.185,
+      "height_m": 1.619,
+      "wheelbase_m": 2.84,
+      "glb_bytes": 197700,
+      "file": "GLB/LOD1/03_Patrol.glb",
+      "sha256": "b6f31eeb90f3ca3c03aa7c8d40f493a34139d5d29457be77472198f2fd9cc7c7",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2174,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.813,
+            0.338,
+            -1.467
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.813,
+            0.338,
+            -1.467
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.813,
+            0.338,
+            1.373
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.813,
+            0.338,
+            1.373
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_Chairman",
+      "category": "Sedan",
+      "lod": 1,
+      "triangles": 2554,
+      "provisional_cap": 2800,
+      "body_triangles": 2106,
+      "stored_triangles": 2218,
+      "stored_vertices": 2410,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.325,
+      "width_m": 2.245,
+      "height_m": 1.484,
+      "wheelbase_m": 3.06,
+      "glb_bytes": 193820,
+      "file": "GLB/LOD1/04_Chairman.glb",
+      "sha256": "70c21938c00923ec4c703d603a9ba708703bf57f90c362b40d3452b44ca85aed",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2106,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.843,
+            0.357,
+            -1.577
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.843,
+            0.357,
+            -1.577
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.843,
+            0.357,
+            1.483
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.843,
+            0.357,
+            1.483
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05_Duri",
+      "category": "SUV",
+      "lod": 1,
+      "triangles": 2604,
+      "provisional_cap": 2800,
+      "body_triangles": 2156,
+      "stored_triangles": 2268,
+      "stored_vertices": 2542,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.538,
+      "width_m": 2.151,
+      "height_m": 1.588,
+      "wheelbase_m": 2.645,
+      "glb_bytes": 197804,
+      "file": "GLB/LOD1/05_Duri.glb",
+      "sha256": "2b3428d39a0408215ab95f9389a72dc65b631d9af2977764fb0170efb8a39819",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2156,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.785,
+            0.349,
+            -1.3695
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.785,
+            0.349,
+            -1.3695
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.785,
+            0.349,
+            1.2755
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.785,
+            0.349,
+            1.2755
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06_Baekdu",
+      "category": "SUV",
+      "lod": 1,
+      "triangles": 2604,
+      "provisional_cap": 2800,
+      "body_triangles": 2156,
+      "stored_triangles": 2268,
+      "stored_vertices": 2520,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 4.959,
+      "width_m": 2.242,
+      "height_m": 1.733,
+      "wheelbase_m": 2.82,
+      "glb_bytes": 197200,
+      "file": "GLB/LOD1/06_Baekdu.glb",
+      "sha256": "ac0a16c9ee6317a9547cdedc9f72b2d93e8437e19a8816cdedecc298779fa7ee",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2156,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8305,
+            0.374,
+            -1.457
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8305,
+            0.374,
+            -1.457
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8305,
+            0.374,
+            1.363
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8305,
+            0.374,
+            1.363
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07_Summit",
+      "category": "SUV",
+      "lod": 1,
+      "triangles": 2604,
+      "provisional_cap": 2800,
+      "body_triangles": 2156,
+      "stored_triangles": 2268,
+      "stored_vertices": 2534,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.159,
+      "width_m": 2.305,
+      "height_m": 1.8,
+      "wheelbase_m": 2.948,
+      "glb_bytes": 197592,
+      "file": "GLB/LOD1/07_Summit.glb",
+      "sha256": "30955b954b707c79e33d2b2a2d5e4327c3c6f640031154e1ed484742e0f8f7d8",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2156,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.862,
+            0.394,
+            -1.521
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.862,
+            0.394,
+            -1.521
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.862,
+            0.394,
+            1.427
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.862,
+            0.394,
+            1.427
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08_Ganseon_271",
+      "category": "Bus",
+      "lod": 1,
+      "triangles": 3034,
+      "provisional_cap": 3400,
+      "body_triangles": 2586,
+      "stored_triangles": 2698,
+      "stored_vertices": 3510,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 11.32,
+      "width_m": 3.082,
+      "height_m": 3.365,
+      "wheelbase_m": 5.32,
+      "glb_bytes": 227508,
+      "file": "GLB/LOD1/08_Ganseon_271.glb",
+      "sha256": "bc00859a3cbefbf00eab45e22b95cbff330973089f63e3c5141427a00dcb2c82",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2586,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0945,
+            0.477,
+            -2.88
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0945,
+            0.477,
+            -2.88
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0945,
+            0.477,
+            2.44
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0945,
+            0.477,
+            2.44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09_Jiseon_7212",
+      "category": "Bus",
+      "lod": 1,
+      "triangles": 3010,
+      "provisional_cap": 3400,
+      "body_triangles": 2562,
+      "stored_triangles": 2674,
+      "stored_vertices": 3462,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 9.36,
+      "width_m": 3.016,
+      "height_m": 3.18,
+      "wheelbase_m": 4.46,
+      "glb_bytes": 226016,
+      "file": "GLB/LOD1/09_Jiseon_7212.glb",
+      "sha256": "21fc859eb6e4cfdb689ad692f408a686aac3cb91e0e412201476d20570e0c1e3",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2562,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0615,
+            0.431,
+            -2.45
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0615,
+            0.431,
+            -2.45
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -1.0615,
+            0.431,
+            2.01
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            1.0615,
+            0.431,
+            2.01
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10_Dawn_Box",
+      "category": "Commercial",
+      "lod": 1,
+      "triangles": 2292,
+      "provisional_cap": 2800,
+      "body_triangles": 1844,
+      "stored_triangles": 1956,
+      "stored_vertices": 2696,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.246,
+      "width_m": 2.222,
+      "height_m": 2.674,
+      "wheelbase_m": 2.677,
+      "glb_bytes": 200256,
+      "file": "GLB/LOD1/10_Dawn_Box.glb",
+      "sha256": "e905b0449aef5be60a517febbcd6247febc188ca1292006d1e7aed2aed891c44",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 1844,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            1.241
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            1.241
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11_Bongo_Flatbed",
+      "category": "Commercial",
+      "lod": 1,
+      "triangles": 2248,
+      "provisional_cap": 2800,
+      "body_triangles": 1800,
+      "stored_triangles": 1912,
+      "stored_vertices": 2608,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.246,
+      "width_m": 2.222,
+      "height_m": 1.956,
+      "wheelbase_m": 2.677,
+      "glb_bytes": 197544,
+      "file": "GLB/LOD1/11_Bongo_Flatbed.glb",
+      "sha256": "f0f61ed714b505f0a8c05c33b4bf55d2a042c37c68bd248fc47f3cccff3d088f",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 1800,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            -1.436
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.7485,
+            0.32,
+            1.241
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.7485,
+            0.32,
+            1.241
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12_Shuttle",
+      "category": "Commercial",
+      "lod": 1,
+      "triangles": 2528,
+      "provisional_cap": 2800,
+      "body_triangles": 2080,
+      "stored_triangles": 2192,
+      "stored_vertices": 2533,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.431,
+      "width_m": 2.325,
+      "height_m": 2.008,
+      "wheelbase_m": 3.275,
+      "glb_bytes": 197076,
+      "file": "GLB/LOD1/12_Shuttle.glb",
+      "sha256": "6939fa2d9932c631e322732cdb1c91e4da19b3cbe30e929c4edccbd625fd50b2",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 2080,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            1.65
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            1.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13_Parcel_Van",
+      "category": "Commercial",
+      "lod": 1,
+      "triangles": 2400,
+      "provisional_cap": 2800,
+      "body_triangles": 1952,
+      "stored_triangles": 2064,
+      "stored_vertices": 2333,
+      "mesh_nodes": 5,
+      "mesh_resources": 2,
+      "materials": 1,
+      "length_m": 5.431,
+      "width_m": 2.325,
+      "height_m": 2.008,
+      "wheelbase_m": 3.275,
+      "glb_bytes": 190716,
+      "file": "GLB/LOD1/13_Parcel_Van.glb",
+      "sha256": "03e57941b153d292e17f5a2c8077ff237be7fc83b82b33a6c7e573bd325ed720",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 1952,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Front_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            -1.625
+          ]
+        },
+        {
+          "name": "Wheel_Rear_L",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            -0.8635,
+            0.348,
+            1.65
+          ]
+        },
+        {
+          "name": "Wheel_Rear_R",
+          "triangles": 112,
+          "mesh_id": 1,
+          "origin_m": [
+            0.8635,
+            0.348,
+            1.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14_Quick_Delivery",
+      "category": "Two-wheeler",
+      "lod": 1,
+      "triangles": 1598,
+      "provisional_cap": 1900,
+      "body_triangles": 1342,
+      "stored_triangles": 1598,
+      "stored_vertices": 2360,
+      "mesh_nodes": 3,
+      "mesh_resources": 3,
+      "materials": 1,
+      "length_m": 1.995,
+      "width_m": 0.942,
+      "height_m": 1.349,
+      "wheelbase_m": 1.369,
+      "glb_bytes": 189236,
+      "file": "GLB/LOD1/14_Quick_Delivery.glb",
+      "sha256": "b8406771b69207fd50bbca83f4ddd088e4eeaa8263450127e860431990575821",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 1342,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front",
+          "triangles": 128,
+          "mesh_id": 1,
+          "origin_m": [
+            0.0,
+            0.272,
+            -0.692
+          ]
+        },
+        {
+          "name": "Wheel_Rear",
+          "triangles": 128,
+          "mesh_id": 2,
+          "origin_m": [
+            0.0,
+            0.272,
+            0.677
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15_Mirae_GT",
+      "category": "Two-wheeler",
+      "lod": 1,
+      "triangles": 1692,
+      "provisional_cap": 1900,
+      "body_triangles": 1436,
+      "stored_triangles": 1692,
+      "stored_vertices": 2611,
+      "mesh_nodes": 3,
+      "mesh_resources": 3,
+      "materials": 1,
+      "length_m": 2.029,
+      "width_m": 0.942,
+      "height_m": 1.266,
+      "wheelbase_m": 1.369,
+      "glb_bytes": 196812,
+      "file": "GLB/LOD1/15_Mirae_GT.glb",
+      "sha256": "25212add75f06e63ea4bff0a1dec56c1d380df569787e30db5e9ed50d66fa4ec",
+      "parts": [
+        {
+          "name": "Body",
+          "triangles": 1436,
+          "mesh_id": 0,
+          "origin_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wheel_Front",
+          "triangles": 128,
+          "mesh_id": 1,
+          "origin_m": [
+            0.0,
+            0.312,
+            -0.692
+          ]
+        },
+        {
+          "name": "Wheel_Rear",
+          "triangles": 128,
+          "mesh_id": 2,
+          "origin_m": [
+            0.0,
+            0.312,
+            0.677
+          ]
+        }
+      ]
+    }
+  ]
+}
