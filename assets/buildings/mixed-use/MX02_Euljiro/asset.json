@@ -1,0 +1,119 @@
+{
+  "id": "MX02",
+  "category": "mixed-use",
+  "name": "Euljiro",
+  "parcel_m": [
+    9.2,
+    13
+  ],
+  "floors": 5,
+  "source": "mixed-use/MX02_Euljiro/MX02_Euljiro.blend",
+  "preview": "previews/MX02_Euljiro.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD0.fbx",
+      "triangles": 3596,
+      "meshes": {
+        "condenser-fan-guard": 20,
+        "dark-metal-cladding": 882,
+        "dark-metal-cladding_85868D": 20,
+        "dark-stained-concrete": 13,
+        "dirty-ceramic-wall-tiles": 90,
+        "faded-blue-exterior-paint": 90,
+        "galvanized-steel": 322,
+        "jade-polyurethane": 13,
+        "opal-acrylic": 886,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 186,
+        "rain-marked-glass_7399A9": 60,
+        "rain-marked-glass_94ADB1": 16,
+        "utility-access-panel": 8,
+        "worn-white-painted-concrete": 794,
+        "woven-sign-vinyl_294765": 22,
+        "woven-sign-vinyl_C03926": 48
+      },
+      "bounds_m": [
+        [
+          -4.764,
+          -7.7015,
+          -0.0
+        ],
+        [
+          5.8015,
+          6.664,
+          22.82
+        ]
+      ],
+      "size_studs": [
+        37.734,
+        51.305,
+        81.5
+      ],
+      "sha256": "3c46ae970d201b130cdea2bac7ead8b6a816fcb036fad24aa6699457a75c5c7c"
+    },
+    {
+      "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD1.fbx",
+      "triangles": 1039,
+      "meshes": {
+        "dark-metal-cladding": 285,
+        "dirty-ceramic-wall-tiles": 90,
+        "faded-blue-exterior-paint": 90,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_566577": 126,
+        "rain-marked-glass_7399A9": 100,
+        "worn-white-painted-concrete": 269,
+        "woven-sign-vinyl_294765": 22,
+        "woven-sign-vinyl_C03926": 44
+      },
+      "bounds_m": [
+        [
+          -4.7427,
+          -7.7015,
+          -0.0
+        ],
+        [
+          5.8015,
+          6.6427,
+          20.139
+        ]
+      ],
+      "size_studs": [
+        37.658,
+        51.229,
+        71.925
+      ],
+      "sha256": "fc465ca38b95800123eda772f26c0711f0d30891fabc2afdd36f2cbfb4c773b5"
+    },
+    {
+      "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD2.fbx",
+      "triangles": 490,
+      "meshes": {
+        "dark-metal-cladding": 99,
+        "dirty-ceramic-wall-tiles": 90,
+        "faded-blue-exterior-paint": 190,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_7399A9": 98
+      },
+      "bounds_m": [
+        [
+          -4.722,
+          -6.818,
+          -0.0
+        ],
+        [
+          4.742,
+          6.622,
+          20.139
+        ]
+      ],
+      "size_studs": [
+        33.8,
+        48.0,
+        71.925
+      ],
+      "sha256": "8d96d15f4896b257bce2f4b18f867a6cb7412812c1a4d4f74697f22f4f75d486"
+    }
+  ],
+  "linkedCopies": 35
+}

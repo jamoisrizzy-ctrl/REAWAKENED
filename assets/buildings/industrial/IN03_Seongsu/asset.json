@@ -1,0 +1,118 @@
+{
+  "id": "IN03",
+  "category": "industrial",
+  "name": "Seongsu",
+  "parcel_m": [
+    16,
+    23
+  ],
+  "floors": 2,
+  "source": "industrial/IN03_Seongsu/IN03_Seongsu.blend",
+  "preview": "previews/IN03_Seongsu.png",
+  "lods": [
+    {
+      "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD0.fbx",
+      "triangles": 2919,
+      "meshes": {
+        "aged-red-brick": 14,
+        "aged-rooftop-concrete": 10,
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 1326,
+        "dark-metal-cladding_85868D": 66,
+        "dark-stained-concrete": 44,
+        "galvanized-steel": 412,
+        "hazard-stripe-paint": 48,
+        "industrial-corrugated-metal_9D4737": 102,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 140,
+        "opal-acrylic": 345,
+        "perforated-shutter": 10,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 94,
+        "rain-marked-glass_566577": 52,
+        "rain-marked-glass_7399A9": 206,
+        "utility-access-panel": 8,
+        "weathered-gray-concrete": 10,
+        "worn-white-painted-concrete": 12
+      },
+      "bounds_m": [
+        [
+          -8.535,
+          -13.03,
+          -0.0
+        ],
+        [
+          9.4303,
+          12.21,
+          11.063
+        ]
+      ],
+      "size_studs": [
+        64.162,
+        90.143,
+        39.511
+      ],
+      "sha256": "7a9033c0020654eff4a7d50f915cd029def6e08f31657df4284c49af0f8d9d3c"
+    },
+    {
+      "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD1.fbx",
+      "triangles": 1113,
+      "meshes": {
+        "aged-red-brick": 14,
+        "dark-metal-cladding": 460,
+        "industrial-corrugated-metal_9D4737": 102,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 10,
+        "rain-marked-glass_7399A9": 50,
+        "worn-white-painted-concrete": 473
+      },
+      "bounds_m": [
+        [
+          -8.512,
+          -12.81,
+          -0.0
+        ],
+        [
+          9.4303,
+          11.675,
+          11.063
+        ]
+      ],
+      "size_studs": [
+        64.08,
+        87.446,
+        39.511
+      ],
+      "sha256": "20b8f63e249249e1bb23ba7ea19ed56d7bddf9d9ade57030754a612d89146e8c"
+    },
+    {
+      "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD2.fbx",
+      "triangles": 540,
+      "meshes": {
+        "aged-red-brick": 116,
+        "dark-metal-cladding": 368,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 52
+      },
+      "bounds_m": [
+        [
+          -8.123,
+          -12.81,
+          -0.0
+        ],
+        [
+          9.4303,
+          11.675,
+          11.063
+        ]
+      ],
+      "size_studs": [
+        62.69,
+        87.446,
+        39.511
+      ],
+      "sha256": "21a1c7263450a8bd0e109fde349839050a54a8cc96fc08dfd2a51977a0e2a820"
+    }
+  ],
+  "linkedCopies": 22
+}

@@ -1,0 +1,111 @@
+{
+  "id": "RS03",
+  "category": "residential",
+  "name": "Nowon",
+  "parcel_m": [
+    21,
+    10
+  ],
+  "floors": 8,
+  "source": "residential/RS03_Nowon/RS03_Nowon.blend",
+  "preview": "previews/RS03_Nowon.png",
+  "lods": [
+    {
+      "file": "residential/RS03_Nowon/RS03_Nowon_LOD0.fbx",
+      "triangles": 4312,
+      "meshes": {
+        "dark-metal-cladding": 854,
+        "faded-blue-exterior-paint": 178,
+        "galvanized-steel": 146,
+        "jade-polyurethane": 10,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 66,
+        "rain-marked-glass_566577": 240,
+        "rain-marked-glass_7399A9": 206,
+        "rain-marked-glass_94ADB1": 300,
+        "utility-access-panel": 6,
+        "water-tank-cassette": 10,
+        "weathered-gray-concrete": 10,
+        "worn-white-painted-concrete": 2276
+      },
+      "bounds_m": [
+        [
+          -10.664,
+          -6.553,
+          -0.0
+        ],
+        [
+          10.695,
+          6.335,
+          29.25
+        ]
+      ],
+      "size_studs": [
+        76.282,
+        46.029,
+        104.464
+      ],
+      "sha256": "82aee6fc52c0dedd46ea54e9d5d68604d2fd4bc220e1ec20de11c255846dacb9"
+    },
+    {
+      "file": "residential/RS03_Nowon/RS03_Nowon_LOD1.fbx",
+      "triangles": 1697,
+      "meshes": {
+        "dark-metal-cladding": 254,
+        "faded-blue-exterior-paint": 178,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_566577": 182,
+        "rain-marked-glass_7399A9": 324,
+        "worn-white-painted-concrete": 749
+      },
+      "bounds_m": [
+        [
+          -10.6427,
+          -6.553,
+          -0.0
+        ],
+        [
+          10.6427,
+          6.335,
+          28.353
+        ]
+      ],
+      "size_studs": [
+        76.019,
+        46.029,
+        101.261
+      ],
+      "sha256": "788c45dfa9cc2aaf6fb54930dab4266fa96edc4782040a6dd9f20c09d83d2280"
+    },
+    {
+      "file": "residential/RS03_Nowon/RS03_Nowon_LOD2.fbx",
+      "triangles": 1050,
+      "meshes": {
+        "dark-metal-cladding": 48,
+        "faded-blue-exterior-paint": 178,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_7399A9": 176,
+        "worn-white-painted-concrete": 638
+      },
+      "bounds_m": [
+        [
+          -10.622,
+          -6.553,
+          -0.0
+        ],
+        [
+          10.622,
+          6.335,
+          26.569
+        ]
+      ],
+      "size_studs": [
+        75.871,
+        46.029,
+        94.889
+      ],
+      "sha256": "7c498536ca93e100dd9c90291b3294891b4221a5c820a4f8b09488f16f6039aa"
+    }
+  ],
+  "linkedCopies": 92
+}

@@ -1,0 +1,112 @@
+{
+  "id": "OF01",
+  "category": "office",
+  "name": "Yeouido",
+  "parcel_m": [
+    22,
+    17
+  ],
+  "floors": 11,
+  "source": "office/OF01_Yeouido/OF01_Yeouido.blend",
+  "preview": "previews/OF01_Yeouido.png",
+  "lods": [
+    {
+      "file": "office/OF01_Yeouido/OF01_Yeouido_LOD0.fbx",
+      "triangles": 4444,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 1689,
+        "dark-metal-cladding_85868D": 50,
+        "galvanized-steel": 1762,
+        "jade-polyurethane": 31,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 366,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 254,
+        "rain-marked-glass_7399A9": 22,
+        "rain-marked-glass_94ADB1": 60,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "worn-white-painted-concrete": 50
+      },
+      "bounds_m": [
+        [
+          -11.25,
+          -10.99,
+          -0.0
+        ],
+        [
+          11.492,
+          9.21,
+          47.408
+        ]
+      ],
+      "size_studs": [
+        81.222,
+        72.143,
+        169.314
+      ],
+      "sha256": "9c10388961dcfdbb28de410ddaffe57e0e16b7e09e228b7bc82d9bf9cb1c969b"
+    },
+    {
+      "file": "office/OF01_Yeouido/OF01_Yeouido_LOD1.fbx",
+      "triangles": 1687,
+      "meshes": {
+        "dark-metal-cladding": 1011,
+        "galvanized-steel": 486,
+        "jade-polyurethane": 31,
+        "rain-marked-glass_566577": 44,
+        "rain-marked-glass_7399A9": 22,
+        "worn-white-painted-concrete": 93
+      },
+      "bounds_m": [
+        [
+          -11.25,
+          -10.99,
+          -0.0
+        ],
+        [
+          11.25,
+          9.012,
+          46.511
+        ]
+      ],
+      "size_studs": [
+        80.357,
+        71.436,
+        166.111
+      ],
+      "sha256": "7c6f5f58029d163f1b85c04e3f8bbe1f09d65e188f2b21a7b52b7e1e6a74eccc"
+    },
+    {
+      "file": "office/OF01_Yeouido/OF01_Yeouido_LOD2.fbx",
+      "triangles": 581,
+      "meshes": {
+        "dark-metal-cladding": 474,
+        "galvanized-steel": 12,
+        "jade-polyurethane": 31,
+        "rain-marked-glass_7399A9": 64
+      },
+      "bounds_m": [
+        [
+          -11.157,
+          -8.77,
+          -0.0
+        ],
+        [
+          11.157,
+          8.657,
+          44.727
+        ]
+      ],
+      "size_studs": [
+        79.693,
+        62.239,
+        159.739
+      ],
+      "sha256": "7ca8107db887cfee6ae9411b602fa57d823bac5fe99b0fc084727bf198a61341"
+    }
+  ],
+  "linkedCopies": 49
+}

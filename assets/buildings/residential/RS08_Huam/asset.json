@@ -1,0 +1,111 @@
+{
+  "id": "RS08",
+  "category": "residential",
+  "name": "Huam",
+  "parcel_m": [
+    11.8,
+    11
+  ],
+  "floors": 4,
+  "source": "residential/RS08_Huam/RS08_Huam.blend",
+  "preview": "previews/RS08_Huam.png",
+  "lods": [
+    {
+      "file": "residential/RS08_Huam/RS08_Huam_LOD0.fbx",
+      "triangles": 2638,
+      "meshes": {
+        "condenser-fan-guard": 20,
+        "dark-metal-cladding": 1280,
+        "dark-metal-cladding_85868D": 20,
+        "dark-stained-concrete": 8,
+        "galvanized-steel": 182,
+        "hazard-stripe-paint": 48,
+        "jade-polyurethane": 6,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 118,
+        "rain-marked-glass_7399A9": 36,
+        "rain-marked-glass_94ADB1": 8,
+        "utility-access-panel": 6,
+        "weathered-gray-concrete": 30,
+        "worn-white-painted-concrete": 744
+      },
+      "bounds_m": [
+        [
+          -6.064,
+          -6.515,
+          -0.0
+        ],
+        [
+          6.435,
+          5.73,
+          17.13
+        ]
+      ],
+      "size_studs": [
+        44.639,
+        43.732,
+        61.179
+      ],
+      "sha256": "ae56c46814f60e5ca558736b7aabb46f3d1a59f18016f2cecab50a44bf561bb7"
+    },
+    {
+      "file": "residential/RS08_Huam/RS08_Huam_LOD1.fbx",
+      "triangles": 1047,
+      "meshes": {
+        "dark-metal-cladding": 652,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_566577": 70,
+        "rain-marked-glass_7399A9": 56,
+        "worn-white-painted-concrete": 263
+      },
+      "bounds_m": [
+        [
+          -6.0427,
+          -6.515,
+          -0.0
+        ],
+        [
+          6.0427,
+          5.73,
+          14.449
+        ]
+      ],
+      "size_studs": [
+        43.162,
+        43.732,
+        51.604
+      ],
+      "sha256": "189a7e3ec31ec1dbc152f5da133770e19cfb16c9b0b22bde9179e5d032767961"
+    },
+    {
+      "file": "residential/RS08_Huam/RS08_Huam_LOD2.fbx",
+      "triangles": 700,
+      "meshes": {
+        "dark-metal-cladding": 468,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_7399A9": 58,
+        "worn-white-painted-concrete": 168
+      },
+      "bounds_m": [
+        [
+          -5.959,
+          -6.515,
+          -0.0
+        ],
+        [
+          5.959,
+          5.73,
+          14.449
+        ]
+      ],
+      "size_studs": [
+        42.564,
+        43.732,
+        51.604
+      ],
+      "sha256": "2d6e780f47852d00f70f8a052e66432b58c5956a40703ca64d7a5d982e8b8456"
+    }
+  ],
+  "linkedCopies": 20
+}

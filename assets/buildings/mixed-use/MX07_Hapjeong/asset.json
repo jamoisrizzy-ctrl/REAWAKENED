@@ -1,0 +1,118 @@
+{
+  "id": "MX07",
+  "category": "mixed-use",
+  "name": "Hapjeong",
+  "parcel_m": [
+    13,
+    10.5
+  ],
+  "floors": 5,
+  "source": "mixed-use/MX07_Hapjeong/MX07_Hapjeong.blend",
+  "preview": "previews/MX07_Hapjeong.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD0.fbx",
+      "triangles": 4052,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 2690,
+        "dark-metal-cladding_85868D": 18,
+        "dark-stained-concrete": 10,
+        "galvanized-steel": 294,
+        "jade-polyurethane": 6,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 466,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 150,
+        "rain-marked-glass_566577": 126,
+        "rain-marked-glass_7399A9": 40,
+        "rain-marked-glass_94ADB1": 6,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "weathered-gray-concrete": 10,
+        "worn-white-painted-concrete": 114,
+        "woven-sign-vinyl_167569": 24,
+        "woven-sign-vinyl_294765": 34
+      },
+      "bounds_m": [
+        [
+          -6.664,
+          -6.4515,
+          -0.0
+        ],
+        [
+          7.21,
+          5.414,
+          21.26
+        ]
+      ],
+      "size_studs": [
+        49.55,
+        42.377,
+        75.929
+      ],
+      "sha256": "bb322f40cee3c1fbcfd38e2639e914bab9537fc836980600fbf59d899688ad46"
+    },
+    {
+      "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD1.fbx",
+      "triangles": 1563,
+      "meshes": {
+        "dark-metal-cladding": 1036,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_566577": 108,
+        "rain-marked-glass_7399A9": 64,
+        "striped-market-canvas": 22,
+        "worn-white-painted-concrete": 273,
+        "woven-sign-vinyl_167569": 22,
+        "woven-sign-vinyl_294765": 32
+      },
+      "bounds_m": [
+        [
+          -6.6427,
+          -6.4515,
+          -0.0
+        ],
+        [
+          6.6427,
+          5.3927,
+          18.579
+        ]
+      ],
+      "size_studs": [
+        47.448,
+        42.301,
+        66.354
+      ],
+      "sha256": "b6d40beade344ed6262cd45f9c576230058e343f34e4063caeaa41ee9710a2f0"
+    },
+    {
+      "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD2.fbx",
+      "triangles": 892,
+      "meshes": {
+        "dark-metal-cladding": 724,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_7399A9": 88,
+        "worn-white-painted-concrete": 74
+      },
+      "bounds_m": [
+        [
+          -6.622,
+          -6.25,
+          -0.0
+        ],
+        [
+          6.642,
+          5.372,
+          18.579
+        ]
+      ],
+      "size_studs": [
+        47.371,
+        41.507,
+        66.354
+      ],
+      "sha256": "9c4affb7b4c560e3892c7d0f598b886007570382369f93034845f74eead4efaf"
+    }
+  ],
+  "linkedCopies": 35
+}

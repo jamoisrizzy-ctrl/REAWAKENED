@@ -1,0 +1,115 @@
+{
+  "id": "RS02",
+  "category": "residential",
+  "name": "Sillim",
+  "parcel_m": [
+    9,
+    13
+  ],
+  "floors": 5,
+  "source": "residential/RS02_Sillim/RS02_Sillim.blend",
+  "preview": "previews/RS02_Sillim.png",
+  "lods": [
+    {
+      "file": "residential/RS02_Sillim/RS02_Sillim_LOD0.fbx",
+      "triangles": 2662,
+      "meshes": {
+        "condenser-fan-guard": 8,
+        "dark-metal-cladding": 1654,
+        "dark-metal-cladding_85868D": 8,
+        "dark-stained-concrete": 188,
+        "dirty-ceramic-wall-tiles": 74,
+        "galvanized-steel": 182,
+        "hazard-stripe-paint": 48,
+        "jade-polyurethane": 4,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 178,
+        "rain-marked-glass_566577": 148,
+        "rain-marked-glass_7399A9": 40,
+        "rain-marked-glass_94ADB1": 6,
+        "utility-access-panel": 6,
+        "weathered-gray-concrete": 20,
+        "worn-white-painted-concrete": 88
+      },
+      "bounds_m": [
+        [
+          -4.664,
+          -7.5,
+          -0.0
+        ],
+        [
+          5.035,
+          6.73,
+          20.09
+        ]
+      ],
+      "size_studs": [
+        34.639,
+        50.821,
+        71.75
+      ],
+      "sha256": "1d957e8262af9bf16a7953d6db73872e15aff2e488e614a0b27507e2b249818c"
+    },
+    {
+      "file": "residential/RS02_Sillim/RS02_Sillim_LOD1.fbx",
+      "triangles": 961,
+      "meshes": {
+        "dark-metal-cladding": 414,
+        "dark-stained-concrete": 188,
+        "dirty-ceramic-wall-tiles": 74,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 94,
+        "rain-marked-glass_7399A9": 64,
+        "worn-white-painted-concrete": 123
+      },
+      "bounds_m": [
+        [
+          -4.6427,
+          -7.5,
+          -0.0
+        ],
+        [
+          4.6427,
+          6.73,
+          17.409
+        ]
+      ],
+      "size_studs": [
+        33.162,
+        50.821,
+        62.175
+      ],
+      "sha256": "51b272ad9906ec95bf6a436baee1bba3789ad0c3f35ef066c29285b2bf2d3af8"
+    },
+    {
+      "file": "residential/RS02_Sillim/RS02_Sillim_LOD2.fbx",
+      "triangles": 556,
+      "meshes": {
+        "dark-metal-cladding": 280,
+        "dark-stained-concrete": 118,
+        "dirty-ceramic-wall-tiles": 74,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 80
+      },
+      "bounds_m": [
+        [
+          -4.559,
+          -7.5,
+          -0.0
+        ],
+        [
+          4.559,
+          6.73,
+          17.409
+        ]
+      ],
+      "size_studs": [
+        32.564,
+        50.821,
+        62.175
+      ],
+      "sha256": "14ca7775dbc33a6fbb880aa68301a38e7c511c471824380c19f95512f6cd5134"
+    }
+  ],
+  "linkedCopies": 38
+}

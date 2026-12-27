@@ -1,0 +1,120 @@
+{
+  "id": "IN06",
+  "category": "industrial",
+  "name": "Changsin",
+  "parcel_m": [
+    13,
+    16
+  ],
+  "floors": 2,
+  "source": "industrial/IN06_Changsin/IN06_Changsin.blend",
+  "preview": "previews/IN06_Changsin.png",
+  "lods": [
+    {
+      "file": "industrial/IN06_Changsin/IN06_Changsin_LOD0.fbx",
+      "triangles": 2553,
+      "meshes": {
+        "aged-red-brick": 10,
+        "aged-rooftop-concrete": 10,
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 1002,
+        "dark-metal-cladding_85868D": 56,
+        "dark-stained-concrete": 44,
+        "dirty-beige-plaster": 14,
+        "galvanized-steel": 412,
+        "hazard-stripe-paint": 48,
+        "industrial-corrugated-metal_9D4737": 150,
+        "interlocking-shutter": 10,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 140,
+        "opal-acrylic": 393,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 94,
+        "rain-marked-glass_566577": 30,
+        "rain-marked-glass_7399A9": 100,
+        "utility-access-panel": 8,
+        "worn-white-painted-concrete": 12
+      },
+      "bounds_m": [
+        [
+          -7.035,
+          -9.53,
+          -0.0
+        ],
+        [
+          7.9303,
+          8.71,
+          10.363
+        ]
+      ],
+      "size_studs": [
+        53.447,
+        65.143,
+        37.011
+      ],
+      "sha256": "eb7aae47f8a7a1421a5af4a5d437ffb1df7cd2e755673dc9b5ad08359b31da66"
+    },
+    {
+      "file": "industrial/IN06_Changsin/IN06_Changsin_LOD1.fbx",
+      "triangles": 1027,
+      "meshes": {
+        "aged-red-brick": 10,
+        "dark-metal-cladding": 336,
+        "dirty-beige-plaster": 14,
+        "industrial-corrugated-metal_9D4737": 150,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 10,
+        "rain-marked-glass_7399A9": 30,
+        "worn-white-painted-concrete": 473
+      },
+      "bounds_m": [
+        [
+          -7.012,
+          -9.31,
+          -0.0
+        ],
+        [
+          7.9303,
+          8.175,
+          10.363
+        ]
+      ],
+      "size_studs": [
+        53.365,
+        62.446,
+        37.011
+      ],
+      "sha256": "41ce8e0cd81a0bbc6ba920ef4f41c1619f8717562584a3ea0e3aef15ee975061"
+    },
+    {
+      "file": "industrial/IN06_Changsin/IN06_Changsin_LOD2.fbx",
+      "triangles": 454,
+      "meshes": {
+        "dark-metal-cladding": 194,
+        "dirty-beige-plaster": 24,
+        "industrial-corrugated-metal_9D4737": 200,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 32
+      },
+      "bounds_m": [
+        [
+          -6.623,
+          -9.31,
+          -0.0
+        ],
+        [
+          7.9303,
+          8.175,
+          10.363
+        ]
+      ],
+      "size_studs": [
+        51.976,
+        62.446,
+        37.011
+      ],
+      "sha256": "3b4e9402b9251edf9940c9537de28a52b745fc36e84be4cee454342345af5fd0"
+    }
+  ],
+  "linkedCopies": 13
+}

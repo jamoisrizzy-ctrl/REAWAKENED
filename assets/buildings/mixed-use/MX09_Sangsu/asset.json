@@ -1,0 +1,115 @@
+{
+  "id": "MX09",
+  "category": "mixed-use",
+  "name": "Sangsu",
+  "parcel_m": [
+    7.8,
+    12
+  ],
+  "floors": 6,
+  "source": "mixed-use/MX09_Sangsu/MX09_Sangsu.blend",
+  "preview": "previews/MX09_Sangsu.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD0.fbx",
+      "triangles": 3049,
+      "meshes": {
+        "aged-red-brick": 162,
+        "condenser-fan-guard": 30,
+        "dark-metal-cladding": 1574,
+        "dark-metal-cladding_85868D": 446,
+        "dark-stained-concrete": 10,
+        "galvanized-steel": 222,
+        "jade-polyurethane": 4,
+        "opal-acrylic": 127,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 150,
+        "rain-marked-glass_566577": 160,
+        "rain-marked-glass_7399A9": 52,
+        "rain-marked-glass_94ADB1": 8,
+        "utility-access-panel": 8,
+        "water-tank-cassette": 10,
+        "worn-white-painted-concrete": 46,
+        "woven-sign-vinyl_FFAF31": 36
+      },
+      "bounds_m": [
+        [
+          -4.064,
+          -7.2015,
+          -0.0
+        ],
+        [
+          5.1015,
+          6.164,
+          26.17
+        ]
+      ],
+      "size_studs": [
+        32.734,
+        47.734,
+        93.464
+      ],
+      "sha256": "3d837bf5d69e777c5f585fd49ba75a58b42d096bd34e3a7894eedc2b42414e3a"
+    },
+    {
+      "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD1.fbx",
+      "triangles": 1161,
+      "meshes": {
+        "aged-red-brick": 162,
+        "dark-metal-cladding": 578,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 146,
+        "rain-marked-glass_7399A9": 74,
+        "worn-white-painted-concrete": 163,
+        "woven-sign-vinyl_FFAF31": 34
+      },
+      "bounds_m": [
+        [
+          -4.0427,
+          -7.2015,
+          -0.0
+        ],
+        [
+          5.1015,
+          6.1427,
+          25.273
+        ]
+      ],
+      "size_studs": [
+        32.658,
+        47.658,
+        90.261
+      ],
+      "sha256": "27d58903f15bfb1239d58cbed5672f4b056fb784cc3fe8acfe622fd32fcac75d"
+    },
+    {
+      "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD2.fbx",
+      "triangles": 614,
+      "meshes": {
+        "aged-red-brick": 94,
+        "dark-metal-cladding": 416,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 100
+      },
+      "bounds_m": [
+        [
+          -4.022,
+          -6.438,
+          -0.0
+        ],
+        [
+          4.042,
+          6.122,
+          23.489
+        ]
+      ],
+      "size_studs": [
+        28.8,
+        44.857,
+        83.889
+      ],
+      "sha256": "ff14bb243d317391bbf61cc9b1c44074de586aa6330bda5004d0e85196934da4"
+    }
+  ],
+  "linkedCopies": 45
+}

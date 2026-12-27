@@ -1,0 +1,124 @@
+{
+  "id": "MX05",
+  "category": "mixed-use",
+  "name": "Jongno",
+  "parcel_m": [
+    16,
+    12
+  ],
+  "floors": 6,
+  "source": "mixed-use/MX05_Jongno/MX05_Jongno.blend",
+  "preview": "previews/MX05_Jongno.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD0.fbx",
+      "triangles": 4966,
+      "meshes": {
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 2288,
+        "dark-metal-cladding_85868D": 159,
+        "dark-stained-concrete": 295,
+        "galvanized-steel": 402,
+        "jade-polyurethane": 5,
+        "opal-acrylic": 1043,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 150,
+        "rain-marked-glass_566577": 230,
+        "rain-marked-glass_7399A9": 84,
+        "rain-marked-glass_94ADB1": 24,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "weathered-stone-facade": 108,
+        "worn-white-painted-concrete": 46,
+        "woven-sign-vinyl_167569": 22,
+        "woven-sign-vinyl_294765": 12,
+        "woven-sign-vinyl_C03926": 46,
+        "woven-sign-vinyl_FFAF31": 12
+      },
+      "bounds_m": [
+        [
+          -8.164,
+          -7.2015,
+          -0.0
+        ],
+        [
+          9.2015,
+          6.164,
+          26.17
+        ]
+      ],
+      "size_studs": [
+        62.02,
+        47.734,
+        93.464
+      ],
+      "sha256": "d69dd1cd5a9450210c279e843d9e1ef70b0ab046e803b2f70c4c3cfc02717ce4"
+    },
+    {
+      "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD1.fbx",
+      "triangles": 1783,
+      "meshes": {
+        "dark-metal-cladding": 668,
+        "dark-stained-concrete": 295,
+        "jade-polyurethane": 5,
+        "rain-marked-glass_566577": 194,
+        "rain-marked-glass_7399A9": 144,
+        "striped-market-canvas": 22,
+        "weathered-stone-facade": 108,
+        "worn-white-painted-concrete": 261,
+        "woven-sign-vinyl_167569": 22,
+        "woven-sign-vinyl_294765": 10,
+        "woven-sign-vinyl_C03926": 44,
+        "woven-sign-vinyl_FFAF31": 10
+      },
+      "bounds_m": [
+        [
+          -8.1427,
+          -7.2015,
+          -0.0
+        ],
+        [
+          9.2015,
+          6.1427,
+          23.489
+        ]
+      ],
+      "size_studs": [
+        61.944,
+        47.658,
+        83.889
+      ],
+      "sha256": "ea39d145f08ccf90edfc34d8154468b15017e3698344d54e9d46706881803cee"
+    },
+    {
+      "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD2.fbx",
+      "triangles": 848,
+      "meshes": {
+        "dark-metal-cladding": 440,
+        "dark-stained-concrete": 147,
+        "jade-polyurethane": 5,
+        "rain-marked-glass_7399A9": 148,
+        "weathered-stone-facade": 108
+      },
+      "bounds_m": [
+        [
+          -8.122,
+          -6.318,
+          -0.0
+        ],
+        [
+          8.142,
+          6.122,
+          23.489
+        ]
+      ],
+      "size_studs": [
+        58.086,
+        44.429,
+        83.889
+      ],
+      "sha256": "b1869a48249a3fa9dd44a94348e03ae80211946640541cd3ab345b13237dcb77"
+    }
+  ],
+  "linkedCopies": 56
+}

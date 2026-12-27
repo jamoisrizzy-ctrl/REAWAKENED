@@ -1,0 +1,114 @@
+{
+  "id": "RS04",
+  "category": "residential",
+  "name": "Ihwa",
+  "parcel_m": [
+    10,
+    8.3
+  ],
+  "floors": 3,
+  "source": "residential/RS04_Ihwa/RS04_Ihwa.blend",
+  "preview": "previews/RS04_Ihwa.png",
+  "lods": [
+    {
+      "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD0.fbx",
+      "triangles": 1640,
+      "meshes": {
+        "aged-red-brick": 82,
+        "condenser-fan-guard": 4,
+        "dark-metal-cladding": 1094,
+        "dark-metal-cladding_85868D": 4,
+        "dirty-beige-plaster": 30,
+        "galvanized-steel": 80,
+        "jade-polyurethane": 10,
+        "oak-batten-door": 10,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 166,
+        "rain-marked-glass_566577": 68,
+        "rain-marked-glass_7399A9": 32,
+        "rain-marked-glass_94ADB1": 20,
+        "utility-access-panel": 6,
+        "worn-white-painted-concrete": 24
+      },
+      "bounds_m": [
+        [
+          -5.179,
+          -5.15,
+          -0.0
+        ],
+        [
+          5.535,
+          4.4171,
+          11.88
+        ]
+      ],
+      "size_studs": [
+        38.264,
+        34.168,
+        42.429
+      ],
+      "sha256": "6a10ef2cbc9280730537a390aa1bf24a8c523733046c06e546167a9360b82097"
+    },
+    {
+      "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD1.fbx",
+      "triangles": 541,
+      "meshes": {
+        "aged-red-brick": 82,
+        "dark-metal-cladding": 172,
+        "dirty-beige-plaster": 30,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_566577": 56,
+        "rain-marked-glass_7399A9": 48,
+        "worn-white-painted-concrete": 143
+      },
+      "bounds_m": [
+        [
+          -5.177,
+          -5.15,
+          -0.0
+        ],
+        [
+          5.177,
+          4.2927,
+          11.88
+        ]
+      ],
+      "size_studs": [
+        36.979,
+        33.724,
+        42.429
+      ],
+      "sha256": "201e5ddabc39e5d56e7d5b033269f3cd8327544b78a7cfeadd23e1eec8ccb98a"
+    },
+    {
+      "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD2.fbx",
+      "triangles": 298,
+      "meshes": {
+        "aged-red-brick": 64,
+        "dark-metal-cladding": 142,
+        "dirty-beige-plaster": 30,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_7399A9": 52
+      },
+      "bounds_m": [
+        [
+          -5.145,
+          -5.15,
+          -0.0
+        ],
+        [
+          5.145,
+          4.272,
+          11.88
+        ]
+      ],
+      "size_studs": [
+        36.75,
+        33.65,
+        42.429
+      ],
+      "sha256": "ba455c6cb572471ddb414e6ea7c9db45d7f479346e635b9653de25e6ad843c56"
+    }
+  ],
+  "linkedCopies": 23
+}

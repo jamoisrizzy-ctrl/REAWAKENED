@@ -1,0 +1,117 @@
+{
+  "id": "OF05",
+  "category": "office",
+  "name": "Jamsil",
+  "parcel_m": [
+    20,
+    20
+  ],
+  "floors": 15,
+  "source": "office/OF05_Jamsil/OF05_Jamsil.blend",
+  "preview": "previews/OF05_Jamsil.png",
+  "lods": [
+    {
+      "file": "office/OF05_Jamsil/OF05_Jamsil_LOD0.fbx",
+      "triangles": 4580,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 1264,
+        "dark-metal-cladding_85868D": 50,
+        "dark-stained-concrete": 376,
+        "galvanized-steel": 288,
+        "galvanized-steel_9A765E": 1522,
+        "jade-polyurethane": 8,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 378,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 66,
+        "rain-marked-glass_648389": 24,
+        "rain-marked-glass_7399A9": 302,
+        "rain-marked-glass_94ADB1": 92,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "worn-white-painted-concrete": 50
+      },
+      "bounds_m": [
+        [
+          -10.349,
+          -12.49,
+          -0.0
+        ],
+        [
+          10.349,
+          10.71,
+          62.288
+        ]
+      ],
+      "size_studs": [
+        73.921,
+        82.857,
+        222.457
+      ],
+      "sha256": "ff05d4289ad9f6e76d8a89271590d77616527e8e38f91c831e1e6bd0a632b39b"
+    },
+    {
+      "file": "office/OF05_Jamsil/OF05_Jamsil_LOD1.fbx",
+      "triangles": 1775,
+      "meshes": {
+        "dark-metal-cladding": 536,
+        "dark-stained-concrete": 376,
+        "galvanized-steel_9A765E": 664,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_566577": 24,
+        "rain-marked-glass_7399A9": 24,
+        "worn-white-painted-concrete": 143
+      },
+      "bounds_m": [
+        [
+          -10.321,
+          -12.49,
+          -0.0
+        ],
+        [
+          10.321,
+          10.512,
+          61.391
+        ]
+      ],
+      "size_studs": [
+        73.721,
+        82.15,
+        219.254
+      ],
+      "sha256": "200b2c328c75c71f92d9796e83625236ab986c3974f4787b5b6c2d27712cf6cb"
+    },
+    {
+      "file": "office/OF05_Jamsil/OF05_Jamsil_LOD2.fbx",
+      "triangles": 502,
+      "meshes": {
+        "dark-metal-cladding": 280,
+        "dark-stained-concrete": 60,
+        "galvanized-steel_9A765E": 108,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_7399A9": 46
+      },
+      "bounds_m": [
+        [
+          -10.149,
+          -10.27,
+          -0.0
+        ],
+        [
+          10.149,
+          10.149,
+          59.607
+        ]
+      ],
+      "size_studs": [
+        72.493,
+        72.925,
+        212.882
+      ],
+      "sha256": "7de266a2f8a2e4356a7355bb30b66dbaac619de50cb83f1fd7310dbd258d8187"
+    }
+  ],
+  "linkedCopies": 40
+}

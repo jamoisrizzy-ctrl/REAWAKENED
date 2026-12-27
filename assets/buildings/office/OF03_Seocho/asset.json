@@ -1,0 +1,114 @@
+{
+  "id": "OF03",
+  "category": "office",
+  "name": "Seocho",
+  "parcel_m": [
+    18,
+    13
+  ],
+  "floors": 7,
+  "source": "office/OF03_Seocho/OF03_Seocho.blend",
+  "preview": "previews/OF03_Seocho.png",
+  "lods": [
+    {
+      "file": "office/OF03_Seocho/OF03_Seocho_LOD0.fbx",
+      "triangles": 2425,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 792,
+        "dark-metal-cladding_85868D": 50,
+        "dirty-beige-plaster": 593,
+        "galvanized-steel": 288,
+        "galvanized-steel_9A765E": 12,
+        "jade-polyurethane": 13,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 355,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 98,
+        "rain-marked-glass_94ADB1": 14,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "worn-white-painted-concrete": 50
+      },
+      "bounds_m": [
+        [
+          -9.386,
+          -8.99,
+          -0.0
+        ],
+        [
+          9.386,
+          7.21,
+          32.528
+        ]
+      ],
+      "size_studs": [
+        67.043,
+        57.857,
+        116.171
+      ],
+      "sha256": "0ff3cb9ba07d1c932797ac73a566fb37f716db8ea29e2a992d65c0539075fb92"
+    },
+    {
+      "file": "office/OF03_Seocho/OF03_Seocho_LOD1.fbx",
+      "triangles": 857,
+      "meshes": {
+        "dark-metal-cladding": 154,
+        "dirty-beige-plaster": 483,
+        "galvanized-steel_9A765E": 34,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_566577": 30,
+        "worn-white-painted-concrete": 143
+      },
+      "bounds_m": [
+        [
+          -9.321,
+          -8.99,
+          -0.0
+        ],
+        [
+          9.321,
+          7.012,
+          31.631
+        ]
+      ],
+      "size_studs": [
+        66.579,
+        57.15,
+        112.968
+      ],
+      "sha256": "e449cbf75451e4b576d24137336bd09a0d47407fc4d0a1954e3172706a85e798"
+    },
+    {
+      "file": "office/OF03_Seocho/OF03_Seocho_LOD2.fbx",
+      "triangles": 223,
+      "meshes": {
+        "dark-metal-cladding": 32,
+        "dirty-beige-plaster": 138,
+        "galvanized-steel_9A765E": 12,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_7399A9": 28
+      },
+      "bounds_m": [
+        [
+          -9.314,
+          -6.814,
+          -0.0
+        ],
+        [
+          9.314,
+          6.814,
+          29.847
+        ]
+      ],
+      "size_studs": [
+        66.529,
+        48.671,
+        106.596
+      ],
+      "sha256": "e8380462d8efd4e005566c7b4d77ed0af0331a34f050c050cf2ca5ecb376c18d"
+    }
+  ],
+  "linkedCopies": 22
+}

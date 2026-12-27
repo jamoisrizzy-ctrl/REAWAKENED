@@ -1,0 +1,112 @@
+{
+  "id": "OF04",
+  "category": "office",
+  "name": "Gasan",
+  "parcel_m": [
+    28,
+    16
+  ],
+  "floors": 8,
+  "source": "office/OF04_Gasan/OF04_Gasan.blend",
+  "preview": "previews/OF04_Gasan.png",
+  "lods": [
+    {
+      "file": "office/OF04_Gasan/OF04_Gasan_LOD0.fbx",
+      "triangles": 4312,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 2646,
+        "dark-metal-cladding_85868D": 50,
+        "galvanized-steel": 306,
+        "jade-polyurethane": 8,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 244,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 260,
+        "rain-marked-glass_7399A9": 24,
+        "rain-marked-glass_94ADB1": 56,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "weathered-gray-concrete": 10,
+        "worn-white-painted-concrete": 548
+      },
+      "bounds_m": [
+        [
+          -15.605,
+          -10.49,
+          -0.0
+        ],
+        [
+          14.463,
+          8.71,
+          36.248
+        ]
+      ],
+      "size_studs": [
+        107.386,
+        68.571,
+        129.457
+      ],
+      "sha256": "658eb329e30ab7907a2bcbc3128b7e3dcfba46cca79d17f954c7262ac813c0d1"
+    },
+    {
+      "file": "office/OF04_Gasan/OF04_Gasan_LOD1.fbx",
+      "triangles": 1395,
+      "meshes": {
+        "dark-metal-cladding": 720,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_566577": 32,
+        "rain-marked-glass_7399A9": 24,
+        "worn-white-painted-concrete": 611
+      },
+      "bounds_m": [
+        [
+          -15.605,
+          -10.49,
+          -0.0
+        ],
+        [
+          14.424,
+          8.512,
+          35.351
+        ]
+      ],
+      "size_studs": [
+        107.246,
+        67.864,
+        126.254
+      ],
+      "sha256": "c41944381aae79d1ad3aa53135e1348d9a08043e7b4607ddb66e81650146ae35"
+    },
+    {
+      "file": "office/OF04_Gasan/OF04_Gasan_LOD2.fbx",
+      "triangles": 278,
+      "meshes": {
+        "dark-metal-cladding": 72,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_7399A9": 54,
+        "worn-white-painted-concrete": 144
+      },
+      "bounds_m": [
+        [
+          -15.605,
+          -8.424,
+          -0.0
+        ],
+        [
+          14.424,
+          8.424,
+          33.567
+        ]
+      ],
+      "size_studs": [
+        107.246,
+        60.171,
+        119.882
+      ],
+      "sha256": "9d7f04f55ede299b7b6260c066586ec990a518eb569d36c73f2923d2aab86781"
+    }
+  ],
+  "linkedCopies": 48
+}

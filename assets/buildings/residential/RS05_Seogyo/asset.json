@@ -1,0 +1,113 @@
+{
+  "id": "RS05",
+  "category": "residential",
+  "name": "Seogyo",
+  "parcel_m": [
+    14,
+    12
+  ],
+  "floors": 5,
+  "source": "residential/RS05_Seogyo/RS05_Seogyo.blend",
+  "preview": "previews/RS05_Seogyo.png",
+  "lods": [
+    {
+      "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD0.fbx",
+      "triangles": 2785,
+      "meshes": {
+        "condenser-fan-guard": 8,
+        "dark-metal-cladding": 1788,
+        "dark-metal-cladding_85868D": 8,
+        "dark-stained-concrete": 8,
+        "galvanized-steel": 134,
+        "hazard-stripe-paint": 48,
+        "jade-polyurethane": 8,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 178,
+        "rain-marked-glass_566577": 132,
+        "rain-marked-glass_7399A9": 46,
+        "rain-marked-glass_94ADB1": 8,
+        "utility-access-panel": 6,
+        "weathered-gray-concrete": 121,
+        "worn-white-painted-concrete": 282
+      },
+      "bounds_m": [
+        [
+          -7.164,
+          -7.0,
+          -0.0
+        ],
+        [
+          7.535,
+          6.23,
+          20.09
+        ]
+      ],
+      "size_studs": [
+        52.496,
+        47.25,
+        71.75
+      ],
+      "sha256": "2d5e0ad7ebc7162eea34c1eceb6e36721bbb3d9856dde5a995906f43b9f18f2d"
+    },
+    {
+      "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD1.fbx",
+      "triangles": 1062,
+      "meshes": {
+        "dark-metal-cladding": 440,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_566577": 106,
+        "rain-marked-glass_7399A9": 80,
+        "weathered-gray-concrete": 121,
+        "worn-white-painted-concrete": 307
+      },
+      "bounds_m": [
+        [
+          -7.1427,
+          -7.0,
+          -0.0
+        ],
+        [
+          7.1427,
+          6.23,
+          17.409
+        ]
+      ],
+      "size_studs": [
+        51.019,
+        47.25,
+        62.175
+      ],
+      "sha256": "f53b037c49811b7b29a052b914e591d81fd8cb89541f1e7f5b607df76788c25b"
+    },
+    {
+      "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD2.fbx",
+      "triangles": 643,
+      "meshes": {
+        "dark-metal-cladding": 306,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_7399A9": 94,
+        "weathered-gray-concrete": 121,
+        "worn-white-painted-concrete": 114
+      },
+      "bounds_m": [
+        [
+          -7.059,
+          -7.0,
+          -0.0
+        ],
+        [
+          7.059,
+          6.23,
+          17.409
+        ]
+      ],
+      "size_studs": [
+        50.421,
+        47.25,
+        62.175
+      ],
+      "sha256": "a249d5d38e1b67987adc1279361c85aa7ab5e0f7312b8a261ba8c70cd795975a"
+    }
+  ],
+  "linkedCopies": 35
+}

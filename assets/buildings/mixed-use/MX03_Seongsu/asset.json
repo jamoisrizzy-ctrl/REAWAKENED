@@ -1,0 +1,119 @@
+{
+  "id": "MX03",
+  "category": "mixed-use",
+  "name": "Seongsu",
+  "parcel_m": [
+    15,
+    11
+  ],
+  "floors": 4,
+  "source": "mixed-use/MX03_Seongsu/MX03_Seongsu.blend",
+  "preview": "previews/MX03_Seongsu.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD0.fbx",
+      "triangles": 2989,
+      "meshes": {
+        "condenser-fan-guard": 20,
+        "dark-metal-cladding": 1586,
+        "dark-metal-cladding_85868D": 28,
+        "dark-stained-concrete": 10,
+        "galvanized-steel": 350,
+        "jade-polyurethane": 4,
+        "opal-acrylic": 471,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 108,
+        "rain-marked-glass_7399A9": 44,
+        "rain-marked-glass_94ADB1": 12,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "water-tank-cassette": 10,
+        "weathered-gray-concrete": 110,
+        "worn-white-painted-concrete": 34,
+        "woven-sign-vinyl_294765": 34,
+        "woven-sign-vinyl_C03926": 12
+      },
+      "bounds_m": [
+        [
+          -7.664,
+          -6.7015,
+          -0.0
+        ],
+        [
+          8.21,
+          5.664,
+          19.47
+        ]
+      ],
+      "size_studs": [
+        56.693,
+        44.163,
+        69.536
+      ],
+      "sha256": "6e384d4144a44f3f3161f47298523a888bb22f63304c13ae6c9bd4dfbaa052aa"
+    },
+    {
+      "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD1.fbx",
+      "triangles": 1259,
+      "meshes": {
+        "dark-metal-cladding": 674,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 94,
+        "rain-marked-glass_7399A9": 70,
+        "striped-market-canvas": 22,
+        "weathered-gray-concrete": 110,
+        "worn-white-painted-concrete": 243,
+        "woven-sign-vinyl_294765": 32,
+        "woven-sign-vinyl_C03926": 10
+      },
+      "bounds_m": [
+        [
+          -7.6427,
+          -6.7015,
+          -0.0
+        ],
+        [
+          7.6427,
+          5.6427,
+          18.573
+        ]
+      ],
+      "size_studs": [
+        54.591,
+        44.087,
+        66.332
+      ],
+      "sha256": "e406652277d2186f800626ebc281080f7c86bead863c8096f8937038dfc71f29"
+    },
+    {
+      "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD2.fbx",
+      "triangles": 614,
+      "meshes": {
+        "dark-metal-cladding": 426,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 74,
+        "weathered-gray-concrete": 110
+      },
+      "bounds_m": [
+        [
+          -7.622,
+          -5.867,
+          -0.0
+        ],
+        [
+          7.642,
+          5.622,
+          16.789
+        ]
+      ],
+      "size_studs": [
+        54.514,
+        41.032,
+        59.961
+      ],
+      "sha256": "4807ba436dce3d3360006d94fbea1567bb5c30b10248c7a10140647dd9b5df9f"
+    }
+  ],
+  "linkedCopies": 23
+}

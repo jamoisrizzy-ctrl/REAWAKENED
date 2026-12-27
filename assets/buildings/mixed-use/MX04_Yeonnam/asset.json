@@ -1,0 +1,118 @@
+{
+  "id": "MX04",
+  "category": "mixed-use",
+  "name": "Yeonnam",
+  "parcel_m": [
+    8.2,
+    9.6
+  ],
+  "floors": 3,
+  "source": "mixed-use/MX04_Yeonnam/MX04_Yeonnam.blend",
+  "preview": "previews/MX04_Yeonnam.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD0.fbx",
+      "triangles": 2188,
+      "meshes": {
+        "aged-red-brick": 114,
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 1202,
+        "dark-metal-cladding_85868D": 10,
+        "dark-stained-concrete": 10,
+        "dirty-beige-plaster": 58,
+        "galvanized-steel": 214,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 8,
+        "opal-acrylic": 284,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 94,
+        "rain-marked-glass_566577": 108,
+        "rain-marked-glass_7399A9": 6,
+        "rain-marked-glass_94ADB1": 10,
+        "utility-access-panel": 8,
+        "worn-white-painted-concrete": 24,
+        "woven-sign-vinyl_294765": 24
+      },
+      "bounds_m": [
+        [
+          -4.264,
+          -6.0015,
+          -0.0
+        ],
+        [
+          4.81,
+          4.964,
+          15.34
+        ]
+      ],
+      "size_studs": [
+        32.407,
+        39.163,
+        54.786
+      ],
+      "sha256": "fe697fd9ab088d96cc96e14cb440b9cf356468159ae4efacd4eb65e85ddd5889"
+    },
+    {
+      "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD1.fbx",
+      "triangles": 725,
+      "meshes": {
+        "aged-red-brick": 114,
+        "dark-metal-cladding": 340,
+        "dirty-beige-plaster": 58,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 64,
+        "rain-marked-glass_7399A9": 16,
+        "worn-white-painted-concrete": 107,
+        "woven-sign-vinyl_294765": 22
+      },
+      "bounds_m": [
+        [
+          -4.2427,
+          -6.0015,
+          -0.0
+        ],
+        [
+          4.2427,
+          4.9427,
+          12.659
+        ]
+      ],
+      "size_studs": [
+        30.305,
+        39.087,
+        45.211
+      ],
+      "sha256": "d0f3cb28b286be2e9e600ac4bbd7f30e9eabc4b2f523ffd3c1c22b5dfe537991"
+    },
+    {
+      "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD2.fbx",
+      "triangles": 414,
+      "meshes": {
+        "aged-red-brick": 86,
+        "dark-metal-cladding": 226,
+        "dirty-beige-plaster": 58,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 40
+      },
+      "bounds_m": [
+        [
+          -4.222,
+          -5.8,
+          -0.0
+        ],
+        [
+          4.242,
+          4.922,
+          12.659
+        ]
+      ],
+      "size_studs": [
+        30.229,
+        38.293,
+        45.211
+      ],
+      "sha256": "b55516b1a2cfe11b9a9353955b4d231bf15c1eec2a903a8fe2c8bd5def4a3165"
+    }
+  ],
+  "linkedCopies": 13
+}

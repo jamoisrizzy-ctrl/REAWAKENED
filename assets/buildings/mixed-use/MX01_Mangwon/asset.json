@@ -1,0 +1,120 @@
+{
+  "id": "MX01",
+  "category": "mixed-use",
+  "name": "Mangwon",
+  "parcel_m": [
+    12,
+    10
+  ],
+  "floors": 4,
+  "source": "mixed-use/MX01_Mangwon/MX01_Mangwon.blend",
+  "preview": "previews/MX01_Mangwon.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD0.fbx",
+      "triangles": 3050,
+      "meshes": {
+        "aged-red-brick": 134,
+        "condenser-fan-guard": 12,
+        "dark-metal-cladding": 1004,
+        "dark-metal-cladding_85868D": 4,
+        "dark-stained-concrete": 10,
+        "galvanized-steel": 230,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 464,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 102,
+        "rain-marked-glass_7399A9": 40,
+        "rain-marked-glass_94ADB1": 8,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "worn-white-painted-concrete": 808,
+        "woven-sign-vinyl_167569": 24,
+        "woven-sign-vinyl_294765": 34
+      },
+      "bounds_m": [
+        [
+          -6.164,
+          -6.2015,
+          -0.0
+        ],
+        [
+          6.71,
+          5.164,
+          18.3
+        ]
+      ],
+      "size_studs": [
+        45.979,
+        40.591,
+        65.357
+      ],
+      "sha256": "0949d9e78a705b4f08317e6f7634a95bba09f3a88e82dc85819a3c0a3e89f875"
+    },
+    {
+      "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD1.fbx",
+      "triangles": 999,
+      "meshes": {
+        "aged-red-brick": 134,
+        "dark-metal-cladding": 344,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 90,
+        "rain-marked-glass_7399A9": 60,
+        "striped-market-canvas": 22,
+        "worn-white-painted-concrete": 291,
+        "woven-sign-vinyl_167569": 22,
+        "woven-sign-vinyl_294765": 32
+      },
+      "bounds_m": [
+        [
+          -6.1427,
+          -6.2015,
+          -0.0
+        ],
+        [
+          6.1427,
+          5.1427,
+          15.619
+        ]
+      ],
+      "size_studs": [
+        43.877,
+        40.515,
+        55.782
+      ],
+      "sha256": "f8968a22bce4a2959e3432572df05cb514ca183455505d197ebb9d7155f9cfb4"
+    },
+    {
+      "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD2.fbx",
+      "triangles": 570,
+      "meshes": {
+        "aged-red-brick": 134,
+        "dark-metal-cladding": 230,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 66,
+        "worn-white-painted-concrete": 136
+      },
+      "bounds_m": [
+        [
+          -6.122,
+          -5.577,
+          -0.0
+        ],
+        [
+          6.142,
+          5.122,
+          15.619
+        ]
+      ],
+      "size_studs": [
+        43.8,
+        38.211,
+        55.782
+      ],
+      "sha256": "0c442b2e4315a19e6ec6203b2b77c89c70a94ab89667ee4413d8363a0ccd2002"
+    }
+  ],
+  "linkedCopies": 23
+}

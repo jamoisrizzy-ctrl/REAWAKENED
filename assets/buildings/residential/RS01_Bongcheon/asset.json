@@ -1,0 +1,117 @@
+{
+  "id": "RS01",
+  "category": "residential",
+  "name": "Bongcheon",
+  "parcel_m": [
+    12.4,
+    11
+  ],
+  "floors": 4,
+  "source": "residential/RS01_Bongcheon/RS01_Bongcheon.blend",
+  "preview": "previews/RS01_Bongcheon.png",
+  "lods": [
+    {
+      "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD0.fbx",
+      "triangles": 2400,
+      "meshes": {
+        "aged-red-brick": 112,
+        "condenser-fan-guard": 12,
+        "dark-metal-cladding": 992,
+        "dark-metal-cladding_85868D": 4,
+        "dark-stained-concrete": 8,
+        "galvanized-steel": 90,
+        "hazard-stripe-paint": 48,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 16,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 82,
+        "rain-marked-glass_7399A9": 36,
+        "rain-marked-glass_94ADB1": 8,
+        "utility-access-panel": 6,
+        "weathered-gray-concrete": 20,
+        "weathered-stone-facade": 180,
+        "worn-white-painted-concrete": 650
+      },
+      "bounds_m": [
+        [
+          -6.364,
+          -6.515,
+          -0.0
+        ],
+        [
+          6.735,
+          5.73,
+          17.13
+        ]
+      ],
+      "size_studs": [
+        46.782,
+        43.732,
+        61.179
+      ],
+      "sha256": "df99fee0be0bcc0526947fd23573a8c36e1ca3c07f1fb18235267b47ef859259"
+    },
+    {
+      "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD1.fbx",
+      "triangles": 853,
+      "meshes": {
+        "aged-red-brick": 112,
+        "dark-metal-cladding": 294,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 70,
+        "rain-marked-glass_7399A9": 56,
+        "weathered-stone-facade": 180,
+        "worn-white-painted-concrete": 137
+      },
+      "bounds_m": [
+        [
+          -6.3427,
+          -6.515,
+          -0.0
+        ],
+        [
+          6.3427,
+          5.73,
+          14.449
+        ]
+      ],
+      "size_studs": [
+        45.305,
+        43.732,
+        51.604
+      ],
+      "sha256": "56fb2f47bca483dc5ed5dd65cb8059a89095d1bcc37e18ced012474932c11e81"
+    },
+    {
+      "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD2.fbx",
+      "triangles": 554,
+      "meshes": {
+        "aged-red-brick": 112,
+        "dark-metal-cladding": 194,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 58,
+        "weathered-stone-facade": 186
+      },
+      "bounds_m": [
+        [
+          -6.259,
+          -6.515,
+          -0.0
+        ],
+        [
+          6.259,
+          5.73,
+          14.449
+        ]
+      ],
+      "size_studs": [
+        44.707,
+        43.732,
+        51.604
+      ],
+      "sha256": "b9f3cb549d3a3188496b244ccf3946362bac292e0a2e44ab15dd62704c157a4d"
+    }
+  ],
+  "linkedCopies": 22
+}

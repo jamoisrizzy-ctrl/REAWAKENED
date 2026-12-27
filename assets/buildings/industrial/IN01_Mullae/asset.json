@@ -1,0 +1,115 @@
+{
+  "id": "IN01",
+  "category": "industrial",
+  "name": "Mullae",
+  "parcel_m": [
+    19,
+    18
+  ],
+  "floors": 1,
+  "source": "industrial/IN01_Mullae/IN01_Mullae.blend",
+  "preview": "previews/IN01_Mullae.png",
+  "lods": [
+    {
+      "file": "industrial/IN01_Mullae/IN01_Mullae_LOD0.fbx",
+      "triangles": 2775,
+      "meshes": {
+        "aged-red-brick": 88,
+        "aged-rooftop-concrete": 10,
+        "condenser-fan-guard": 20,
+        "dark-metal-cladding": 1442,
+        "dark-metal-cladding_85868D": 74,
+        "dark-stained-concrete": 44,
+        "galvanized-steel": 148,
+        "hazard-stripe-paint": 144,
+        "industrial-corrugated-metal_35768C": 72,
+        "industrial-corrugated-metal_9D4737": 102,
+        "louvered-ac-casing": 20,
+        "opal-acrylic": 323,
+        "perforated-shutter": 30,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 88,
+        "rain-marked-glass_566577": 22,
+        "rain-marked-glass_7399A9": 130,
+        "utility-access-panel": 14
+      },
+      "bounds_m": [
+        [
+          -9.7215,
+          -10.31,
+          -0.0
+        ],
+        [
+          10.9303,
+          9.71,
+          11.163
+        ]
+      ],
+      "size_studs": [
+        73.756,
+        71.5,
+        39.868
+      ],
+      "sha256": "99114aa5d36977e5668a96ba13d1c9c90eda31570298516c2039b49e1e56e60e"
+    },
+    {
+      "file": "industrial/IN01_Mullae/IN01_Mullae_LOD1.fbx",
+      "triangles": 788,
+      "meshes": {
+        "aged-red-brick": 88,
+        "dark-metal-cladding": 282,
+        "industrial-corrugated-metal_35768C": 72,
+        "industrial-corrugated-metal_9D4737": 102,
+        "rain-marked-glass_7399A9": 58,
+        "worn-white-painted-concrete": 186
+      },
+      "bounds_m": [
+        [
+          -9.7215,
+          -10.31,
+          -0.0
+        ],
+        [
+          10.9303,
+          9.21,
+          11.163
+        ]
+      ],
+      "size_studs": [
+        73.756,
+        69.714,
+        39.868
+      ],
+      "sha256": "f20037db6d5b594e042a160d76413b68b2e30e643192065c065b24e733507f69"
+    },
+    {
+      "file": "industrial/IN01_Mullae/IN01_Mullae_LOD2.fbx",
+      "triangles": 568,
+      "meshes": {
+        "aged-red-brick": 190,
+        "dark-metal-cladding": 192,
+        "industrial-corrugated-metal_35768C": 128,
+        "rain-marked-glass_7399A9": 58
+      },
+      "bounds_m": [
+        [
+          -9.7215,
+          -10.31,
+          -0.0
+        ],
+        [
+          10.9303,
+          9.21,
+          11.163
+        ]
+      ],
+      "size_studs": [
+        73.756,
+        69.714,
+        39.868
+      ],
+      "sha256": "9d9cb2845bcfd1b98283d3476f5d8a41fb3e9781b40b6b975b409c486d81b838"
+    }
+  ],
+  "linkedCopies": 14
+}

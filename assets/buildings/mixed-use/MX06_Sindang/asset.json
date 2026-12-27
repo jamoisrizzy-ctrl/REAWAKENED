@@ -1,0 +1,121 @@
+{
+  "id": "MX06",
+  "category": "mixed-use",
+  "name": "Sindang",
+  "parcel_m": [
+    10.4,
+    14
+  ],
+  "floors": 4,
+  "source": "mixed-use/MX06_Sindang/MX06_Sindang.blend",
+  "preview": "previews/MX06_Sindang.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD0.fbx",
+      "triangles": 2886,
+      "meshes": {
+        "condenser-fan-guard": 20,
+        "dark-metal-cladding": 852,
+        "dark-metal-cladding_85868D": 26,
+        "dark-stained-concrete": 10,
+        "faded-blue-exterior-paint": 64,
+        "galvanized-steel": 270,
+        "interlocking-shutter": 10,
+        "jade-polyurethane": 10,
+        "opal-acrylic": 560,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 146,
+        "rain-marked-glass_7399A9": 48,
+        "rain-marked-glass_94ADB1": 40,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "water-tank-cassette": 10,
+        "worn-white-painted-concrete": 618,
+        "woven-sign-vinyl_294765": 34,
+        "woven-sign-vinyl_C03926": 12
+      },
+      "bounds_m": [
+        [
+          -5.364,
+          -8.2015,
+          -0.0
+        ],
+        [
+          6.4015,
+          7.164,
+          18.3
+        ]
+      ],
+      "size_studs": [
+        42.02,
+        54.877,
+        65.357
+      ],
+      "sha256": "34cf5c2be981d5d6c528b4eaeb8fade0d506fcacb8e5853ed90645785bb7f901"
+    },
+    {
+      "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD1.fbx",
+      "triangles": 945,
+      "meshes": {
+        "dark-metal-cladding": 268,
+        "faded-blue-exterior-paint": 64,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_566577": 98,
+        "rain-marked-glass_7399A9": 68,
+        "striped-market-canvas": 22,
+        "worn-white-painted-concrete": 371,
+        "woven-sign-vinyl_294765": 34,
+        "woven-sign-vinyl_C03926": 10
+      },
+      "bounds_m": [
+        [
+          -5.3427,
+          -8.2015,
+          -0.0
+        ],
+        [
+          6.4015,
+          7.1427,
+          17.403
+        ]
+      ],
+      "size_studs": [
+        41.944,
+        54.801,
+        62.154
+      ],
+      "sha256": "39205937263df946257d792b76cdb7bd231381bd3cb35824a793d4e72dfe691f"
+    },
+    {
+      "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD2.fbx",
+      "triangles": 402,
+      "meshes": {
+        "dark-metal-cladding": 106,
+        "faded-blue-exterior-paint": 64,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_7399A9": 74,
+        "worn-white-painted-concrete": 148
+      },
+      "bounds_m": [
+        [
+          -5.322,
+          -7.318,
+          -0.0
+        ],
+        [
+          5.342,
+          7.122,
+          15.619
+        ]
+      ],
+      "size_studs": [
+        38.086,
+        51.571,
+        55.782
+      ],
+      "sha256": "a3525d60633e81a904bf1dcd61a43eeb9e7f268d957dd2b2a396e63fcad35f36"
+    }
+  ],
+  "linkedCopies": 32
+}

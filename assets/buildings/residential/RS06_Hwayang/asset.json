@@ -1,0 +1,114 @@
+{
+  "id": "RS06",
+  "category": "residential",
+  "name": "Hwayang",
+  "parcel_m": [
+    16,
+    9
+  ],
+  "floors": 4,
+  "source": "residential/RS06_Hwayang/RS06_Hwayang.blend",
+  "preview": "previews/RS06_Hwayang.png",
+  "lods": [
+    {
+      "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD0.fbx",
+      "triangles": 2354,
+      "meshes": {
+        "aged-red-brick": 48,
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 1646,
+        "dark-metal-cladding_85868D": 6,
+        "dirty-beige-plaster": 112,
+        "galvanized-steel": 80,
+        "jade-polyurethane": 4,
+        "oak-batten-door": 10,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 194,
+        "rain-marked-glass_566577": 100,
+        "rain-marked-glass_7399A9": 76,
+        "rain-marked-glass_94ADB1": 20,
+        "utility-access-panel": 6,
+        "worn-white-painted-concrete": 36
+      },
+      "bounds_m": [
+        [
+          -8.179,
+          -5.5,
+          -0.0
+        ],
+        [
+          8.535,
+          4.679,
+          14.84
+        ]
+      ],
+      "size_studs": [
+        59.693,
+        36.354,
+        53.0
+      ],
+      "sha256": "28342019fd8891aee2b10309654137c3bb7bb030e895409e2ce1f6042d06d17a"
+    },
+    {
+      "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD1.fbx",
+      "triangles": 717,
+      "meshes": {
+        "aged-red-brick": 48,
+        "dark-metal-cladding": 230,
+        "dirty-beige-plaster": 112,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 80,
+        "rain-marked-glass_7399A9": 100,
+        "worn-white-painted-concrete": 143
+      },
+      "bounds_m": [
+        [
+          -8.1427,
+          -5.5,
+          -0.0
+        ],
+        [
+          8.177,
+          4.6427,
+          14.84
+        ]
+      ],
+      "size_studs": [
+        58.285,
+        36.224,
+        53.0
+      ],
+      "sha256": "65ed5b75febdc3b3e6db3d88962b21e0302f021cfbc87edd3e687692395ae796"
+    },
+    {
+      "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD2.fbx",
+      "triangles": 406,
+      "meshes": {
+        "aged-red-brick": 48,
+        "dark-metal-cladding": 190,
+        "dirty-beige-plaster": 74,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 90
+      },
+      "bounds_m": [
+        [
+          -8.122,
+          -5.5,
+          -0.0
+        ],
+        [
+          8.145,
+          4.622,
+          14.84
+        ]
+      ],
+      "size_studs": [
+        58.096,
+        36.15,
+        53.0
+      ],
+      "sha256": "86d538a41f3cc89dbf0c288316999b8eeb24b0989c273fc01591adcd79191ee8"
+    }
+  ],
+  "linkedCopies": 39
+}

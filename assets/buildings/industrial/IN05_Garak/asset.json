@@ -1,0 +1,115 @@
+{
+  "id": "IN05",
+  "category": "industrial",
+  "name": "Garak",
+  "parcel_m": [
+    25,
+    17
+  ],
+  "floors": 1,
+  "source": "industrial/IN05_Garak/IN05_Garak.blend",
+  "preview": "previews/IN05_Garak.png",
+  "lods": [
+    {
+      "file": "industrial/IN05_Garak/IN05_Garak_LOD0.fbx",
+      "triangles": 3262,
+      "meshes": {
+        "aged-rooftop-concrete": 10,
+        "condenser-fan-guard": 22,
+        "dark-metal-cladding": 1102,
+        "dark-metal-cladding_85868D": 152,
+        "dark-stained-concrete": 10,
+        "galvanized-steel": 886,
+        "hazard-stripe-paint": 192,
+        "industrial-corrugated-metal_35768C": 10,
+        "louvered-ac-casing": 44,
+        "mineral-cap-sheet": 10,
+        "opal-acrylic": 348,
+        "perforated-shutter": 40,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 88,
+        "rain-marked-glass_566577": 36,
+        "rain-marked-glass_7399A9": 180,
+        "utility-access-panel": 16,
+        "worn-white-painted-concrete": 102,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -12.747,
+          -11.313,
+          -0.0
+        ],
+        [
+          13.286,
+          9.21,
+          8.994
+        ]
+      ],
+      "size_studs": [
+        92.975,
+        73.296,
+        32.121
+      ],
+      "sha256": "25ab4092e334ee52b92883e6b3c79c84f256f1ffec4ba70b071defe540bbb915"
+    },
+    {
+      "file": "industrial/IN05_Garak/IN05_Garak_LOD1.fbx",
+      "triangles": 1066,
+      "meshes": {
+        "dark-metal-cladding": 754,
+        "industrial-corrugated-metal_35768C": 10,
+        "rain-marked-glass_7399A9": 30,
+        "worn-white-painted-concrete": 262,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -12.7215,
+          -11.313,
+          -0.0
+        ],
+        [
+          13.283,
+          8.687,
+          8.994
+        ]
+      ],
+      "size_studs": [
+        92.873,
+        71.429,
+        32.121
+      ],
+      "sha256": "545ac1d87800883c4dc5cbe847ecb3c2d0dbbbc774d21e3a7b3fe6395b8ff9df"
+    },
+    {
+      "file": "industrial/IN05_Garak/IN05_Garak_LOD2.fbx",
+      "triangles": 366,
+      "meshes": {
+        "dark-metal-cladding": 282,
+        "industrial-corrugated-metal_35768C": 10,
+        "rain-marked-glass_7399A9": 30,
+        "worn-white-painted-concrete": 44
+      },
+      "bounds_m": [
+        [
+          -12.7215,
+          -11.313,
+          -0.0
+        ],
+        [
+          12.7215,
+          8.687,
+          6.663
+        ]
+      ],
+      "size_studs": [
+        90.868,
+        71.429,
+        23.796
+      ],
+      "sha256": "e35528a33214749c24bc936b79347f732d49feb072d644f7a060840f7b2cd881"
+    }
+  ],
+  "linkedCopies": 15
+}

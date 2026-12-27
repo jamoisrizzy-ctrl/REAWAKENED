@@ -1,0 +1,115 @@
+{
+  "id": "OF06",
+  "category": "office",
+  "name": "Seongsu",
+  "parcel_m": [
+    14,
+    15.6
+  ],
+  "floors": 6,
+  "source": "office/OF06_Seongsu/OF06_Seongsu.blend",
+  "preview": "previews/OF06_Seongsu.png",
+  "lods": [
+    {
+      "file": "office/OF06_Seongsu/OF06_Seongsu_LOD0.fbx",
+      "triangles": 3985,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 836,
+        "dark-metal-cladding_85868D": 1166,
+        "galvanized-steel": 306,
+        "jade-polyurethane": 8,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 291,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 158,
+        "rain-marked-glass_7399A9": 30,
+        "rain-marked-glass_94ADB1": 8,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "weathered-gray-concrete": 972,
+        "worn-white-painted-concrete": 50
+      },
+      "bounds_m": [
+        [
+          -8.536,
+          -10.29,
+          -0.0
+        ],
+        [
+          7.638,
+          8.51,
+          28.808
+        ]
+      ],
+      "size_studs": [
+        57.764,
+        67.143,
+        102.886
+      ],
+      "sha256": "975382a3d9af1c0f89714caf77aa8d5070f45ed554fabd2adb034c0fd0822a27"
+    },
+    {
+      "file": "office/OF06_Seongsu/OF06_Seongsu_LOD1.fbx",
+      "triangles": 1549,
+      "meshes": {
+        "dark-metal-cladding": 222,
+        "dark-metal-cladding_85868D": 176,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_566577": 28,
+        "rain-marked-glass_7399A9": 30,
+        "weathered-gray-concrete": 972,
+        "worn-white-painted-concrete": 113
+      },
+      "bounds_m": [
+        [
+          -8.536,
+          -10.29,
+          -0.0
+        ],
+        [
+          7.36,
+          8.312,
+          27.911
+        ]
+      ],
+      "size_studs": [
+        56.771,
+        66.436,
+        99.682
+      ],
+      "sha256": "3a635883342b9e07cfc52c15a045f1ec1a9edd7ced61e1c4130be8ae9a5f4e45"
+    },
+    {
+      "file": "office/OF06_Seongsu/OF06_Seongsu_LOD2.fbx",
+      "triangles": 256,
+      "meshes": {
+        "dark-metal-cladding": 32,
+        "dark-metal-cladding_85868D": 36,
+        "jade-polyurethane": 8,
+        "rain-marked-glass_7399A9": 56,
+        "weathered-gray-concrete": 124
+      },
+      "bounds_m": [
+        [
+          -8.536,
+          -8.16,
+          -0.0
+        ],
+        [
+          7.36,
+          8.16,
+          26.127
+        ]
+      ],
+      "size_studs": [
+        56.771,
+        58.286,
+        93.311
+      ],
+      "sha256": "a05337c07c2a26c3d29aa01e881fa73159d1d1be330beeb839eb5150684142f9"
+    }
+  ],
+  "linkedCopies": 35
+}

@@ -1,0 +1,3974 @@
+{
+  "version": 1,
+  "collection": "Seoul 01",
+  "categories": {
+    "mixed-use": 10,
+    "residential": 8,
+    "office": 6,
+    "industrial": 6
+  },
+  "metersPerStud": 0.28,
+  "pivot": "parcel center on ground",
+  "fbx": {
+    "version": 7400,
+    "unit": "meter",
+    "up": "+Y",
+    "street": "+Z"
+  },
+  "bounds_m": "Blender XYZ min then max",
+  "size_studs": "width, depth, height",
+  "materials": {
+    "aged-red-brick": {
+      "slug": "aged-red-brick",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 4.29,
+      "maps": {
+        "baseColor": "../materials/city/aged-red-brick/basecolor.png",
+        "normal": "../materials/city/aged-red-brick/normal.png",
+        "roughness": "../materials/city/roblox/aged-red-brick-roughness.png",
+        "metalness": null
+      }
+    },
+    "aged-rooftop-concrete": {
+      "slug": "aged-rooftop-concrete",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 7,
+      "maps": {
+        "baseColor": "../materials/city/aged-rooftop-concrete/basecolor.png",
+        "normal": "../materials/city/aged-rooftop-concrete/normal.png",
+        "roughness": "../materials/city/roblox/aged-rooftop-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    "condenser-fan-guard": {
+      "slug": "condenser-fan-guard",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 2.0,
+      "maps": {
+        "baseColor": "../materials/props/condenser-fan-guard/basecolor.png",
+        "normal": "../materials/props/condenser-fan-guard/normal.png",
+        "roughness": "../materials/props/roblox/condenser-fan-guard-roughness.png",
+        "metalness": "../materials/props/roblox/condenser-fan-guard-metalness.png"
+      }
+    },
+    "dark-metal-cladding": {
+      "slug": "dark-metal-cladding",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 8,
+      "maps": {
+        "baseColor": "../materials/city/dark-metal-cladding/basecolor.png",
+        "normal": "../materials/city/dark-metal-cladding/normal.png",
+        "roughness": "../materials/city/roblox/dark-metal-cladding-roughness.png",
+        "metalness": "../materials/city/roblox/dark-metal-cladding-metalness.png"
+      }
+    },
+    "dark-metal-cladding_85868D": {
+      "slug": "dark-metal-cladding",
+      "pack": "city",
+      "tint": "#85868D",
+      "studsPerTile": 8,
+      "maps": {
+        "baseColor": "../materials/city/dark-metal-cladding/basecolor.png",
+        "normal": "../materials/city/dark-metal-cladding/normal.png",
+        "roughness": "../materials/city/roblox/dark-metal-cladding-roughness.png",
+        "metalness": "../materials/city/roblox/dark-metal-cladding-metalness.png"
+      }
+    },
+    "dark-stained-concrete": {
+      "slug": "dark-stained-concrete",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6,
+      "maps": {
+        "baseColor": "../materials/city/dark-stained-concrete/basecolor.png",
+        "normal": "../materials/city/dark-stained-concrete/normal.png",
+        "roughness": "../materials/city/roblox/dark-stained-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    "dirty-beige-plaster": {
+      "slug": "dirty-beige-plaster",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6,
+      "maps": {
+        "baseColor": "../materials/city/dirty-beige-plaster/basecolor.png",
+        "normal": "../materials/city/dirty-beige-plaster/normal.png",
+        "roughness": "../materials/city/roblox/dirty-beige-plaster-roughness.png",
+        "metalness": null
+      }
+    },
+    "dirty-ceramic-wall-tiles": {
+      "slug": "dirty-ceramic-wall-tiles",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 4.29,
+      "maps": {
+        "baseColor": "../materials/city/dirty-ceramic-wall-tiles/basecolor.png",
+        "normal": "../materials/city/dirty-ceramic-wall-tiles/normal.png",
+        "roughness": "../materials/city/roblox/dirty-ceramic-wall-tiles-roughness.png",
+        "metalness": null
+      }
+    },
+    "faded-blue-exterior-paint": {
+      "slug": "faded-blue-exterior-paint",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6,
+      "maps": {
+        "baseColor": "../materials/city/faded-blue-exterior-paint/basecolor.png",
+        "normal": "../materials/city/faded-blue-exterior-paint/normal.png",
+        "roughness": "../materials/city/roblox/faded-blue-exterior-paint-roughness.png",
+        "metalness": null
+      }
+    },
+    "galvanized-steel": {
+      "slug": "galvanized-steel",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 3,
+      "maps": {
+        "baseColor": "../materials/city/galvanized-steel/basecolor.png",
+        "normal": "../materials/city/galvanized-steel/normal.png",
+        "roughness": "../materials/city/roblox/galvanized-steel-roughness.png",
+        "metalness": "../materials/city/roblox/galvanized-steel-metalness.png"
+      }
+    },
+    "galvanized-steel_9A765E": {
+      "slug": "galvanized-steel",
+      "pack": "city",
+      "tint": "#9A765E",
+      "studsPerTile": 3,
+      "maps": {
+        "baseColor": "../materials/city/galvanized-steel/basecolor.png",
+        "normal": "../materials/city/galvanized-steel/normal.png",
+        "roughness": "../materials/city/roblox/galvanized-steel-roughness.png",
+        "metalness": "../materials/city/roblox/galvanized-steel-metalness.png"
+      }
+    },
+    "hazard-stripe-paint": {
+      "slug": "hazard-stripe-paint",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.5143,
+      "maps": {
+        "baseColor": "../materials/props/hazard-stripe-paint/basecolor.png",
+        "normal": "../materials/props/hazard-stripe-paint/normal.png",
+        "roughness": "../materials/props/roblox/hazard-stripe-paint-roughness.png",
+        "metalness": null
+      }
+    },
+    "industrial-corrugated-metal": {
+      "slug": "industrial-corrugated-metal",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 4,
+      "maps": {
+        "baseColor": "../materials/city/industrial-corrugated-metal/basecolor.png",
+        "normal": "../materials/city/industrial-corrugated-metal/normal.png",
+        "roughness": "../materials/city/roblox/industrial-corrugated-metal-roughness.png",
+        "metalness": "../materials/city/roblox/industrial-corrugated-metal-metalness.png"
+      }
+    },
+    "industrial-corrugated-metal_35768C": {
+      "slug": "industrial-corrugated-metal",
+      "pack": "city",
+      "tint": "#35768C",
+      "studsPerTile": 4,
+      "maps": {
+        "baseColor": "../materials/city/industrial-corrugated-metal/basecolor.png",
+        "normal": "../materials/city/industrial-corrugated-metal/normal.png",
+        "roughness": "../materials/city/roblox/industrial-corrugated-metal-roughness.png",
+        "metalness": "../materials/city/roblox/industrial-corrugated-metal-metalness.png"
+      }
+    },
+    "industrial-corrugated-metal_9D4737": {
+      "slug": "industrial-corrugated-metal",
+      "pack": "city",
+      "tint": "#9D4737",
+      "studsPerTile": 4,
+      "maps": {
+        "baseColor": "../materials/city/industrial-corrugated-metal/basecolor.png",
+        "normal": "../materials/city/industrial-corrugated-metal/normal.png",
+        "roughness": "../materials/city/roblox/industrial-corrugated-metal-roughness.png",
+        "metalness": "../materials/city/roblox/industrial-corrugated-metal-metalness.png"
+      }
+    },
+    "interlocking-shutter": {
+      "slug": "interlocking-shutter",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.8286,
+      "maps": {
+        "baseColor": "../materials/props/interlocking-shutter/basecolor.png",
+        "normal": "../materials/props/interlocking-shutter/normal.png",
+        "roughness": "../materials/props/roblox/interlocking-shutter-roughness.png",
+        "metalness": "../materials/props/roblox/interlocking-shutter-metalness.png"
+      }
+    },
+    "jade-polyurethane": {
+      "slug": "jade-polyurethane",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 4.0,
+      "maps": {
+        "baseColor": "../materials/props/jade-polyurethane/basecolor.png",
+        "normal": "../materials/props/jade-polyurethane/normal.png",
+        "roughness": "../materials/props/roblox/jade-polyurethane-roughness.png",
+        "metalness": null
+      }
+    },
+    "louvered-ac-casing": {
+      "slug": "louvered-ac-casing",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.1429,
+      "maps": {
+        "baseColor": "../materials/props/louvered-ac-casing/basecolor.png",
+        "normal": "../materials/props/louvered-ac-casing/normal.png",
+        "roughness": "../materials/props/roblox/louvered-ac-casing-roughness.png",
+        "metalness": "../materials/props/roblox/louvered-ac-casing-metalness.png"
+      }
+    },
+    "mineral-cap-sheet": {
+      "slug": "mineral-cap-sheet",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 3.2143,
+      "maps": {
+        "baseColor": "../materials/props/mineral-cap-sheet/basecolor.png",
+        "normal": "../materials/props/mineral-cap-sheet/normal.png",
+        "roughness": "../materials/props/roblox/mineral-cap-sheet-roughness.png",
+        "metalness": null
+      }
+    },
+    "oak-batten-door": {
+      "slug": "oak-batten-door",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.7143,
+      "maps": {
+        "baseColor": "../materials/props/oak-batten-door/basecolor.png",
+        "normal": "../materials/props/oak-batten-door/normal.png",
+        "roughness": "../materials/props/roblox/oak-batten-door-roughness.png",
+        "metalness": null
+      }
+    },
+    "opal-acrylic": {
+      "slug": "opal-acrylic",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 2.5,
+      "maps": {
+        "baseColor": "../materials/props/opal-acrylic/basecolor.png",
+        "normal": "../materials/props/opal-acrylic/normal.png",
+        "roughness": "../materials/props/roblox/opal-acrylic-roughness.png",
+        "metalness": null
+      }
+    },
+    "perforated-shutter": {
+      "slug": "perforated-shutter",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.8286,
+      "maps": {
+        "baseColor": "../materials/props/perforated-shutter/basecolor.png",
+        "normal": "../materials/props/perforated-shutter/normal.png",
+        "roughness": "../materials/props/roblox/perforated-shutter-roughness.png",
+        "metalness": "../materials/props/roblox/perforated-shutter-metalness.png"
+      }
+    },
+    "pressed-steel-door": {
+      "slug": "pressed-steel-door",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 3.2143,
+      "maps": {
+        "baseColor": "../materials/props/pressed-steel-door/basecolor.png",
+        "normal": "../materials/props/pressed-steel-door/normal.png",
+        "roughness": "../materials/props/roblox/pressed-steel-door-roughness.png",
+        "metalness": "../materials/props/roblox/pressed-steel-door-metalness.png"
+      }
+    },
+    "pvc-socket-pipe": {
+      "slug": "pvc-socket-pipe",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.1429,
+      "maps": {
+        "baseColor": "../materials/props/pvc-socket-pipe/basecolor.png",
+        "normal": "../materials/props/pvc-socket-pipe/normal.png",
+        "roughness": "../materials/props/roblox/pvc-socket-pipe-roughness.png",
+        "metalness": null
+      }
+    },
+    "rain-marked-glass_566577": {
+      "slug": "rain-marked-glass",
+      "pack": "props",
+      "tint": "#566577",
+      "studsPerTile": 3.0,
+      "maps": {
+        "baseColor": "../materials/props/rain-marked-glass/basecolor.png",
+        "normal": "../materials/props/rain-marked-glass/normal.png",
+        "roughness": "../materials/props/roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      }
+    },
+    "rain-marked-glass_648389": {
+      "slug": "rain-marked-glass",
+      "pack": "props",
+      "tint": "#648389",
+      "studsPerTile": 3.0,
+      "maps": {
+        "baseColor": "../materials/props/rain-marked-glass/basecolor.png",
+        "normal": "../materials/props/rain-marked-glass/normal.png",
+        "roughness": "../materials/props/roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      }
+    },
+    "rain-marked-glass_7399A9": {
+      "slug": "rain-marked-glass",
+      "pack": "props",
+      "tint": "#7399A9",
+      "studsPerTile": 3.0,
+      "maps": {
+        "baseColor": "../materials/props/rain-marked-glass/basecolor.png",
+        "normal": "../materials/props/rain-marked-glass/normal.png",
+        "roughness": "../materials/props/roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      }
+    },
+    "rain-marked-glass_94ADB1": {
+      "slug": "rain-marked-glass",
+      "pack": "props",
+      "tint": "#94ADB1",
+      "studsPerTile": 3.0,
+      "maps": {
+        "baseColor": "../materials/props/rain-marked-glass/basecolor.png",
+        "normal": "../materials/props/rain-marked-glass/normal.png",
+        "roughness": "../materials/props/roblox/rain-marked-glass-roughness.png",
+        "metalness": null
+      }
+    },
+    "striped-market-canvas": {
+      "slug": "striped-market-canvas",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.4286,
+      "maps": {
+        "baseColor": "../materials/props/striped-market-canvas/basecolor.png",
+        "normal": "../materials/props/striped-market-canvas/normal.png",
+        "roughness": "../materials/props/roblox/striped-market-canvas-roughness.png",
+        "metalness": null
+      }
+    },
+    "utility-access-panel": {
+      "slug": "utility-access-panel",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 1.5,
+      "maps": {
+        "baseColor": "../materials/props/utility-access-panel/basecolor.png",
+        "normal": "../materials/props/utility-access-panel/normal.png",
+        "roughness": "../materials/props/roblox/utility-access-panel-roughness.png",
+        "metalness": "../materials/props/roblox/utility-access-panel-metalness.png"
+      }
+    },
+    "water-tank-cassette": {
+      "slug": "water-tank-cassette",
+      "pack": "props",
+      "tint": "#FFFFFF",
+      "studsPerTile": 3.5714,
+      "maps": {
+        "baseColor": "../materials/props/water-tank-cassette/basecolor.png",
+        "normal": "../materials/props/water-tank-cassette/normal.png",
+        "roughness": "../materials/props/roblox/water-tank-cassette-roughness.png",
+        "metalness": "../materials/props/roblox/water-tank-cassette-metalness.png"
+      }
+    },
+    "weathered-gray-concrete": {
+      "slug": "weathered-gray-concrete",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6,
+      "maps": {
+        "baseColor": "../materials/city/weathered-gray-concrete/basecolor.png",
+        "normal": "../materials/city/weathered-gray-concrete/normal.png",
+        "roughness": "../materials/city/roblox/weathered-gray-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    "weathered-stone-facade": {
+      "slug": "weathered-stone-facade",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6.43,
+      "maps": {
+        "baseColor": "../materials/city/weathered-stone-facade/basecolor.png",
+        "normal": "../materials/city/weathered-stone-facade/normal.png",
+        "roughness": "../materials/city/roblox/weathered-stone-facade-roughness.png",
+        "metalness": null
+      }
+    },
+    "worn-white-painted-concrete": {
+      "slug": "worn-white-painted-concrete",
+      "pack": "city",
+      "tint": "#FFFFFF",
+      "studsPerTile": 6,
+      "maps": {
+        "baseColor": "../materials/city/worn-white-painted-concrete/basecolor.png",
+        "normal": "../materials/city/worn-white-painted-concrete/normal.png",
+        "roughness": "../materials/city/roblox/worn-white-painted-concrete-roughness.png",
+        "metalness": null
+      }
+    },
+    "woven-sign-vinyl_167569": {
+      "slug": "woven-sign-vinyl",
+      "pack": "props",
+      "tint": "#167569",
+      "studsPerTile": 0.4571,
+      "maps": {
+        "baseColor": "../materials/props/woven-sign-vinyl/basecolor.png",
+        "normal": "../materials/props/woven-sign-vinyl/normal.png",
+        "roughness": "../materials/props/roblox/woven-sign-vinyl-roughness.png",
+        "metalness": null
+      }
+    },
+    "woven-sign-vinyl_294765": {
+      "slug": "woven-sign-vinyl",
+      "pack": "props",
+      "tint": "#294765",
+      "studsPerTile": 0.4571,
+      "maps": {
+        "baseColor": "../materials/props/woven-sign-vinyl/basecolor.png",
+        "normal": "../materials/props/woven-sign-vinyl/normal.png",
+        "roughness": "../materials/props/roblox/woven-sign-vinyl-roughness.png",
+        "metalness": null
+      }
+    },
+    "woven-sign-vinyl_C03926": {
+      "slug": "woven-sign-vinyl",
+      "pack": "props",
+      "tint": "#C03926",
+      "studsPerTile": 0.4571,
+      "maps": {
+        "baseColor": "../materials/props/woven-sign-vinyl/basecolor.png",
+        "normal": "../materials/props/woven-sign-vinyl/normal.png",
+        "roughness": "../materials/props/roblox/woven-sign-vinyl-roughness.png",
+        "metalness": null
+      }
+    },
+    "woven-sign-vinyl_FFAF31": {
+      "slug": "woven-sign-vinyl",
+      "pack": "props",
+      "tint": "#FFAF31",
+      "studsPerTile": 0.4571,
+      "maps": {
+        "baseColor": "../materials/props/woven-sign-vinyl/basecolor.png",
+        "normal": "../materials/props/woven-sign-vinyl/normal.png",
+        "roughness": "../materials/props/roblox/woven-sign-vinyl-roughness.png",
+        "metalness": null
+      }
+    }
+  },
+  "buildings": [
+    {
+      "id": "MX01",
+      "category": "mixed-use",
+      "name": "Mangwon",
+      "parcel_m": [
+        12,
+        10
+      ],
+      "floors": 4,
+      "source": "mixed-use/MX01_Mangwon/MX01_Mangwon.blend",
+      "preview": "previews/MX01_Mangwon.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD0.fbx",
+          "triangles": 3050,
+          "meshes": {
+            "aged-red-brick": 134,
+            "condenser-fan-guard": 12,
+            "dark-metal-cladding": 1004,
+            "dark-metal-cladding_85868D": 4,
+            "dark-stained-concrete": 10,
+            "galvanized-steel": 230,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 464,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 102,
+            "rain-marked-glass_7399A9": 40,
+            "rain-marked-glass_94ADB1": 8,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "worn-white-painted-concrete": 808,
+            "woven-sign-vinyl_167569": 24,
+            "woven-sign-vinyl_294765": 34
+          },
+          "bounds_m": [
+            [
+              -6.164,
+              -6.2015,
+              -0.0
+            ],
+            [
+              6.71,
+              5.164,
+              18.3
+            ]
+          ],
+          "size_studs": [
+            45.979,
+            40.591,
+            65.357
+          ],
+          "sha256": "0949d9e78a705b4f08317e6f7634a95bba09f3a88e82dc85819a3c0a3e89f875"
+        },
+        {
+          "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD1.fbx",
+          "triangles": 999,
+          "meshes": {
+            "aged-red-brick": 134,
+            "dark-metal-cladding": 344,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 90,
+            "rain-marked-glass_7399A9": 60,
+            "striped-market-canvas": 22,
+            "worn-white-painted-concrete": 291,
+            "woven-sign-vinyl_167569": 22,
+            "woven-sign-vinyl_294765": 32
+          },
+          "bounds_m": [
+            [
+              -6.1427,
+              -6.2015,
+              -0.0
+            ],
+            [
+              6.1427,
+              5.1427,
+              15.619
+            ]
+          ],
+          "size_studs": [
+            43.877,
+            40.515,
+            55.782
+          ],
+          "sha256": "f8968a22bce4a2959e3432572df05cb514ca183455505d197ebb9d7155f9cfb4"
+        },
+        {
+          "file": "mixed-use/MX01_Mangwon/MX01_Mangwon_LOD2.fbx",
+          "triangles": 570,
+          "meshes": {
+            "aged-red-brick": 134,
+            "dark-metal-cladding": 230,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 66,
+            "worn-white-painted-concrete": 136
+          },
+          "bounds_m": [
+            [
+              -6.122,
+              -5.577,
+              -0.0
+            ],
+            [
+              6.142,
+              5.122,
+              15.619
+            ]
+          ],
+          "size_studs": [
+            43.8,
+            38.211,
+            55.782
+          ],
+          "sha256": "0c442b2e4315a19e6ec6203b2b77c89c70a94ab89667ee4413d8363a0ccd2002"
+        }
+      ],
+      "linkedCopies": 23
+    },
+    {
+      "id": "MX02",
+      "category": "mixed-use",
+      "name": "Euljiro",
+      "parcel_m": [
+        9.2,
+        13
+      ],
+      "floors": 5,
+      "source": "mixed-use/MX02_Euljiro/MX02_Euljiro.blend",
+      "preview": "previews/MX02_Euljiro.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD0.fbx",
+          "triangles": 3596,
+          "meshes": {
+            "condenser-fan-guard": 20,
+            "dark-metal-cladding": 882,
+            "dark-metal-cladding_85868D": 20,
+            "dark-stained-concrete": 13,
+            "dirty-ceramic-wall-tiles": 90,
+            "faded-blue-exterior-paint": 90,
+            "galvanized-steel": 322,
+            "jade-polyurethane": 13,
+            "opal-acrylic": 886,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 186,
+            "rain-marked-glass_7399A9": 60,
+            "rain-marked-glass_94ADB1": 16,
+            "utility-access-panel": 8,
+            "worn-white-painted-concrete": 794,
+            "woven-sign-vinyl_294765": 22,
+            "woven-sign-vinyl_C03926": 48
+          },
+          "bounds_m": [
+            [
+              -4.764,
+              -7.7015,
+              -0.0
+            ],
+            [
+              5.8015,
+              6.664,
+              22.82
+            ]
+          ],
+          "size_studs": [
+            37.734,
+            51.305,
+            81.5
+          ],
+          "sha256": "3c46ae970d201b130cdea2bac7ead8b6a816fcb036fad24aa6699457a75c5c7c"
+        },
+        {
+          "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD1.fbx",
+          "triangles": 1039,
+          "meshes": {
+            "dark-metal-cladding": 285,
+            "dirty-ceramic-wall-tiles": 90,
+            "faded-blue-exterior-paint": 90,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_566577": 126,
+            "rain-marked-glass_7399A9": 100,
+            "worn-white-painted-concrete": 269,
+            "woven-sign-vinyl_294765": 22,
+            "woven-sign-vinyl_C03926": 44
+          },
+          "bounds_m": [
+            [
+              -4.7427,
+              -7.7015,
+              -0.0
+            ],
+            [
+              5.8015,
+              6.6427,
+              20.139
+            ]
+          ],
+          "size_studs": [
+            37.658,
+            51.229,
+            71.925
+          ],
+          "sha256": "fc465ca38b95800123eda772f26c0711f0d30891fabc2afdd36f2cbfb4c773b5"
+        },
+        {
+          "file": "mixed-use/MX02_Euljiro/MX02_Euljiro_LOD2.fbx",
+          "triangles": 490,
+          "meshes": {
+            "dark-metal-cladding": 99,
+            "dirty-ceramic-wall-tiles": 90,
+            "faded-blue-exterior-paint": 190,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_7399A9": 98
+          },
+          "bounds_m": [
+            [
+              -4.722,
+              -6.818,
+              -0.0
+            ],
+            [
+              4.742,
+              6.622,
+              20.139
+            ]
+          ],
+          "size_studs": [
+            33.8,
+            48.0,
+            71.925
+          ],
+          "sha256": "8d96d15f4896b257bce2f4b18f867a6cb7412812c1a4d4f74697f22f4f75d486"
+        }
+      ],
+      "linkedCopies": 35
+    },
+    {
+      "id": "MX03",
+      "category": "mixed-use",
+      "name": "Seongsu",
+      "parcel_m": [
+        15,
+        11
+      ],
+      "floors": 4,
+      "source": "mixed-use/MX03_Seongsu/MX03_Seongsu.blend",
+      "preview": "previews/MX03_Seongsu.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD0.fbx",
+          "triangles": 2989,
+          "meshes": {
+            "condenser-fan-guard": 20,
+            "dark-metal-cladding": 1586,
+            "dark-metal-cladding_85868D": 28,
+            "dark-stained-concrete": 10,
+            "galvanized-steel": 350,
+            "jade-polyurethane": 4,
+            "opal-acrylic": 471,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 108,
+            "rain-marked-glass_7399A9": 44,
+            "rain-marked-glass_94ADB1": 12,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "water-tank-cassette": 10,
+            "weathered-gray-concrete": 110,
+            "worn-white-painted-concrete": 34,
+            "woven-sign-vinyl_294765": 34,
+            "woven-sign-vinyl_C03926": 12
+          },
+          "bounds_m": [
+            [
+              -7.664,
+              -6.7015,
+              -0.0
+            ],
+            [
+              8.21,
+              5.664,
+              19.47
+            ]
+          ],
+          "size_studs": [
+            56.693,
+            44.163,
+            69.536
+          ],
+          "sha256": "6e384d4144a44f3f3161f47298523a888bb22f63304c13ae6c9bd4dfbaa052aa"
+        },
+        {
+          "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD1.fbx",
+          "triangles": 1259,
+          "meshes": {
+            "dark-metal-cladding": 674,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 94,
+            "rain-marked-glass_7399A9": 70,
+            "striped-market-canvas": 22,
+            "weathered-gray-concrete": 110,
+            "worn-white-painted-concrete": 243,
+            "woven-sign-vinyl_294765": 32,
+            "woven-sign-vinyl_C03926": 10
+          },
+          "bounds_m": [
+            [
+              -7.6427,
+              -6.7015,
+              -0.0
+            ],
+            [
+              7.6427,
+              5.6427,
+              18.573
+            ]
+          ],
+          "size_studs": [
+            54.591,
+            44.087,
+            66.332
+          ],
+          "sha256": "e406652277d2186f800626ebc281080f7c86bead863c8096f8937038dfc71f29"
+        },
+        {
+          "file": "mixed-use/MX03_Seongsu/MX03_Seongsu_LOD2.fbx",
+          "triangles": 614,
+          "meshes": {
+            "dark-metal-cladding": 426,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 74,
+            "weathered-gray-concrete": 110
+          },
+          "bounds_m": [
+            [
+              -7.622,
+              -5.867,
+              -0.0
+            ],
+            [
+              7.642,
+              5.622,
+              16.789
+            ]
+          ],
+          "size_studs": [
+            54.514,
+            41.032,
+            59.961
+          ],
+          "sha256": "4807ba436dce3d3360006d94fbea1567bb5c30b10248c7a10140647dd9b5df9f"
+        }
+      ],
+      "linkedCopies": 23
+    },
+    {
+      "id": "MX04",
+      "category": "mixed-use",
+      "name": "Yeonnam",
+      "parcel_m": [
+        8.2,
+        9.6
+      ],
+      "floors": 3,
+      "source": "mixed-use/MX04_Yeonnam/MX04_Yeonnam.blend",
+      "preview": "previews/MX04_Yeonnam.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD0.fbx",
+          "triangles": 2188,
+          "meshes": {
+            "aged-red-brick": 114,
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 1202,
+            "dark-metal-cladding_85868D": 10,
+            "dark-stained-concrete": 10,
+            "dirty-beige-plaster": 58,
+            "galvanized-steel": 214,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 8,
+            "opal-acrylic": 284,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 94,
+            "rain-marked-glass_566577": 108,
+            "rain-marked-glass_7399A9": 6,
+            "rain-marked-glass_94ADB1": 10,
+            "utility-access-panel": 8,
+            "worn-white-painted-concrete": 24,
+            "woven-sign-vinyl_294765": 24
+          },
+          "bounds_m": [
+            [
+              -4.264,
+              -6.0015,
+              -0.0
+            ],
+            [
+              4.81,
+              4.964,
+              15.34
+            ]
+          ],
+          "size_studs": [
+            32.407,
+            39.163,
+            54.786
+          ],
+          "sha256": "fe697fd9ab088d96cc96e14cb440b9cf356468159ae4efacd4eb65e85ddd5889"
+        },
+        {
+          "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD1.fbx",
+          "triangles": 725,
+          "meshes": {
+            "aged-red-brick": 114,
+            "dark-metal-cladding": 340,
+            "dirty-beige-plaster": 58,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 64,
+            "rain-marked-glass_7399A9": 16,
+            "worn-white-painted-concrete": 107,
+            "woven-sign-vinyl_294765": 22
+          },
+          "bounds_m": [
+            [
+              -4.2427,
+              -6.0015,
+              -0.0
+            ],
+            [
+              4.2427,
+              4.9427,
+              12.659
+            ]
+          ],
+          "size_studs": [
+            30.305,
+            39.087,
+            45.211
+          ],
+          "sha256": "d0f3cb28b286be2e9e600ac4bbd7f30e9eabc4b2f523ffd3c1c22b5dfe537991"
+        },
+        {
+          "file": "mixed-use/MX04_Yeonnam/MX04_Yeonnam_LOD2.fbx",
+          "triangles": 414,
+          "meshes": {
+            "aged-red-brick": 86,
+            "dark-metal-cladding": 226,
+            "dirty-beige-plaster": 58,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 40
+          },
+          "bounds_m": [
+            [
+              -4.222,
+              -5.8,
+              -0.0
+            ],
+            [
+              4.242,
+              4.922,
+              12.659
+            ]
+          ],
+          "size_studs": [
+            30.229,
+            38.293,
+            45.211
+          ],
+          "sha256": "b55516b1a2cfe11b9a9353955b4d231bf15c1eec2a903a8fe2c8bd5def4a3165"
+        }
+      ],
+      "linkedCopies": 13
+    },
+    {
+      "id": "MX05",
+      "category": "mixed-use",
+      "name": "Jongno",
+      "parcel_m": [
+        16,
+        12
+      ],
+      "floors": 6,
+      "source": "mixed-use/MX05_Jongno/MX05_Jongno.blend",
+      "preview": "previews/MX05_Jongno.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD0.fbx",
+          "triangles": 4966,
+          "meshes": {
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 2288,
+            "dark-metal-cladding_85868D": 159,
+            "dark-stained-concrete": 295,
+            "galvanized-steel": 402,
+            "jade-polyurethane": 5,
+            "opal-acrylic": 1043,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 150,
+            "rain-marked-glass_566577": 230,
+            "rain-marked-glass_7399A9": 84,
+            "rain-marked-glass_94ADB1": 24,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "weathered-stone-facade": 108,
+            "worn-white-painted-concrete": 46,
+            "woven-sign-vinyl_167569": 22,
+            "woven-sign-vinyl_294765": 12,
+            "woven-sign-vinyl_C03926": 46,
+            "woven-sign-vinyl_FFAF31": 12
+          },
+          "bounds_m": [
+            [
+              -8.164,
+              -7.2015,
+              -0.0
+            ],
+            [
+              9.2015,
+              6.164,
+              26.17
+            ]
+          ],
+          "size_studs": [
+            62.02,
+            47.734,
+            93.464
+          ],
+          "sha256": "d69dd1cd5a9450210c279e843d9e1ef70b0ab046e803b2f70c4c3cfc02717ce4"
+        },
+        {
+          "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD1.fbx",
+          "triangles": 1783,
+          "meshes": {
+            "dark-metal-cladding": 668,
+            "dark-stained-concrete": 295,
+            "jade-polyurethane": 5,
+            "rain-marked-glass_566577": 194,
+            "rain-marked-glass_7399A9": 144,
+            "striped-market-canvas": 22,
+            "weathered-stone-facade": 108,
+            "worn-white-painted-concrete": 261,
+            "woven-sign-vinyl_167569": 22,
+            "woven-sign-vinyl_294765": 10,
+            "woven-sign-vinyl_C03926": 44,
+            "woven-sign-vinyl_FFAF31": 10
+          },
+          "bounds_m": [
+            [
+              -8.1427,
+              -7.2015,
+              -0.0
+            ],
+            [
+              9.2015,
+              6.1427,
+              23.489
+            ]
+          ],
+          "size_studs": [
+            61.944,
+            47.658,
+            83.889
+          ],
+          "sha256": "ea39d145f08ccf90edfc34d8154468b15017e3698344d54e9d46706881803cee"
+        },
+        {
+          "file": "mixed-use/MX05_Jongno/MX05_Jongno_LOD2.fbx",
+          "triangles": 848,
+          "meshes": {
+            "dark-metal-cladding": 440,
+            "dark-stained-concrete": 147,
+            "jade-polyurethane": 5,
+            "rain-marked-glass_7399A9": 148,
+            "weathered-stone-facade": 108
+          },
+          "bounds_m": [
+            [
+              -8.122,
+              -6.318,
+              -0.0
+            ],
+            [
+              8.142,
+              6.122,
+              23.489
+            ]
+          ],
+          "size_studs": [
+            58.086,
+            44.429,
+            83.889
+          ],
+          "sha256": "b1869a48249a3fa9dd44a94348e03ae80211946640541cd3ab345b13237dcb77"
+        }
+      ],
+      "linkedCopies": 56
+    },
+    {
+      "id": "MX06",
+      "category": "mixed-use",
+      "name": "Sindang",
+      "parcel_m": [
+        10.4,
+        14
+      ],
+      "floors": 4,
+      "source": "mixed-use/MX06_Sindang/MX06_Sindang.blend",
+      "preview": "previews/MX06_Sindang.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD0.fbx",
+          "triangles": 2886,
+          "meshes": {
+            "condenser-fan-guard": 20,
+            "dark-metal-cladding": 852,
+            "dark-metal-cladding_85868D": 26,
+            "dark-stained-concrete": 10,
+            "faded-blue-exterior-paint": 64,
+            "galvanized-steel": 270,
+            "interlocking-shutter": 10,
+            "jade-polyurethane": 10,
+            "opal-acrylic": 560,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 146,
+            "rain-marked-glass_7399A9": 48,
+            "rain-marked-glass_94ADB1": 40,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "water-tank-cassette": 10,
+            "worn-white-painted-concrete": 618,
+            "woven-sign-vinyl_294765": 34,
+            "woven-sign-vinyl_C03926": 12
+          },
+          "bounds_m": [
+            [
+              -5.364,
+              -8.2015,
+              -0.0
+            ],
+            [
+              6.4015,
+              7.164,
+              18.3
+            ]
+          ],
+          "size_studs": [
+            42.02,
+            54.877,
+            65.357
+          ],
+          "sha256": "34cf5c2be981d5d6c528b4eaeb8fade0d506fcacb8e5853ed90645785bb7f901"
+        },
+        {
+          "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD1.fbx",
+          "triangles": 945,
+          "meshes": {
+            "dark-metal-cladding": 268,
+            "faded-blue-exterior-paint": 64,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_566577": 98,
+            "rain-marked-glass_7399A9": 68,
+            "striped-market-canvas": 22,
+            "worn-white-painted-concrete": 371,
+            "woven-sign-vinyl_294765": 34,
+            "woven-sign-vinyl_C03926": 10
+          },
+          "bounds_m": [
+            [
+              -5.3427,
+              -8.2015,
+              -0.0
+            ],
+            [
+              6.4015,
+              7.1427,
+              17.403
+            ]
+          ],
+          "size_studs": [
+            41.944,
+            54.801,
+            62.154
+          ],
+          "sha256": "39205937263df946257d792b76cdb7bd231381bd3cb35824a793d4e72dfe691f"
+        },
+        {
+          "file": "mixed-use/MX06_Sindang/MX06_Sindang_LOD2.fbx",
+          "triangles": 402,
+          "meshes": {
+            "dark-metal-cladding": 106,
+            "faded-blue-exterior-paint": 64,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_7399A9": 74,
+            "worn-white-painted-concrete": 148
+          },
+          "bounds_m": [
+            [
+              -5.322,
+              -7.318,
+              -0.0
+            ],
+            [
+              5.342,
+              7.122,
+              15.619
+            ]
+          ],
+          "size_studs": [
+            38.086,
+            51.571,
+            55.782
+          ],
+          "sha256": "a3525d60633e81a904bf1dcd61a43eeb9e7f268d957dd2b2a396e63fcad35f36"
+        }
+      ],
+      "linkedCopies": 32
+    },
+    {
+      "id": "MX07",
+      "category": "mixed-use",
+      "name": "Hapjeong",
+      "parcel_m": [
+        13,
+        10.5
+      ],
+      "floors": 5,
+      "source": "mixed-use/MX07_Hapjeong/MX07_Hapjeong.blend",
+      "preview": "previews/MX07_Hapjeong.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD0.fbx",
+          "triangles": 4052,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 2690,
+            "dark-metal-cladding_85868D": 18,
+            "dark-stained-concrete": 10,
+            "galvanized-steel": 294,
+            "jade-polyurethane": 6,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 466,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 150,
+            "rain-marked-glass_566577": 126,
+            "rain-marked-glass_7399A9": 40,
+            "rain-marked-glass_94ADB1": 6,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "weathered-gray-concrete": 10,
+            "worn-white-painted-concrete": 114,
+            "woven-sign-vinyl_167569": 24,
+            "woven-sign-vinyl_294765": 34
+          },
+          "bounds_m": [
+            [
+              -6.664,
+              -6.4515,
+              -0.0
+            ],
+            [
+              7.21,
+              5.414,
+              21.26
+            ]
+          ],
+          "size_studs": [
+            49.55,
+            42.377,
+            75.929
+          ],
+          "sha256": "bb322f40cee3c1fbcfd38e2639e914bab9537fc836980600fbf59d899688ad46"
+        },
+        {
+          "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD1.fbx",
+          "triangles": 1563,
+          "meshes": {
+            "dark-metal-cladding": 1036,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_566577": 108,
+            "rain-marked-glass_7399A9": 64,
+            "striped-market-canvas": 22,
+            "worn-white-painted-concrete": 273,
+            "woven-sign-vinyl_167569": 22,
+            "woven-sign-vinyl_294765": 32
+          },
+          "bounds_m": [
+            [
+              -6.6427,
+              -6.4515,
+              -0.0
+            ],
+            [
+              6.6427,
+              5.3927,
+              18.579
+            ]
+          ],
+          "size_studs": [
+            47.448,
+            42.301,
+            66.354
+          ],
+          "sha256": "b6d40beade344ed6262cd45f9c576230058e343f34e4063caeaa41ee9710a2f0"
+        },
+        {
+          "file": "mixed-use/MX07_Hapjeong/MX07_Hapjeong_LOD2.fbx",
+          "triangles": 892,
+          "meshes": {
+            "dark-metal-cladding": 724,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_7399A9": 88,
+            "worn-white-painted-concrete": 74
+          },
+          "bounds_m": [
+            [
+              -6.622,
+              -6.25,
+              -0.0
+            ],
+            [
+              6.642,
+              5.372,
+              18.579
+            ]
+          ],
+          "size_studs": [
+            47.371,
+            41.507,
+            66.354
+          ],
+          "sha256": "9c4affb7b4c560e3892c7d0f598b886007570382369f93034845f74eead4efaf"
+        }
+      ],
+      "linkedCopies": 35
+    },
+    {
+      "id": "MX08",
+      "category": "mixed-use",
+      "name": "Mullae",
+      "parcel_m": [
+        17,
+        9.5
+      ],
+      "floors": 3,
+      "source": "mixed-use/MX08_Mullae/MX08_Mullae.blend",
+      "preview": "previews/MX08_Mullae.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD0.fbx",
+          "triangles": 3258,
+          "meshes": {
+            "aged-red-brick": 70,
+            "condenser-fan-guard": 10,
+            "dark-metal-cladding": 842,
+            "dark-metal-cladding_85868D": 438,
+            "dark-stained-concrete": 13,
+            "galvanized-steel": 386,
+            "interlocking-shutter": 10,
+            "jade-polyurethane": 13,
+            "opal-acrylic": 452,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 94,
+            "rain-marked-glass_566577": 148,
+            "rain-marked-glass_7399A9": 24,
+            "rain-marked-glass_94ADB1": 40,
+            "striped-market-canvas": 22,
+            "utility-access-panel": 8,
+            "weathered-gray-concrete": 142,
+            "worn-white-painted-concrete": 494,
+            "woven-sign-vinyl_C03926": 14,
+            "woven-sign-vinyl_FFAF31": 34
+          },
+          "bounds_m": [
+            [
+              -8.664,
+              -5.9515,
+              -0.0
+            ],
+            [
+              9.21,
+              4.914,
+              15.34
+            ]
+          ],
+          "size_studs": [
+            63.836,
+            38.805,
+            54.786
+          ],
+          "sha256": "a82f1b90c9c3b85b20da6c9341be78de065f62726e3277a0a8e1ef04e5cbfc00"
+        },
+        {
+          "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD1.fbx",
+          "triangles": 1061,
+          "meshes": {
+            "aged-red-brick": 70,
+            "dark-metal-cladding": 353,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_566577": 96,
+            "rain-marked-glass_7399A9": 48,
+            "striped-market-canvas": 22,
+            "weathered-gray-concrete": 142,
+            "worn-white-painted-concrete": 275,
+            "woven-sign-vinyl_C03926": 10,
+            "woven-sign-vinyl_FFAF31": 32
+          },
+          "bounds_m": [
+            [
+              -8.6427,
+              -5.9515,
+              -0.0
+            ],
+            [
+              8.6722,
+              4.8927,
+              12.659
+            ]
+          ],
+          "size_studs": [
+            61.839,
+            38.729,
+            45.211
+          ],
+          "sha256": "970255291be5d7b57f93b27dab18ad1c0973f147d719176b8d27ffcfae508451"
+        },
+        {
+          "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD2.fbx",
+          "triangles": 440,
+          "meshes": {
+            "aged-red-brick": 70,
+            "dark-metal-cladding": 149,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_7399A9": 64,
+            "weathered-gray-concrete": 144
+          },
+          "bounds_m": [
+            [
+              -8.622,
+              -5.068,
+              -0.0
+            ],
+            [
+              8.642,
+              4.872,
+              12.659
+            ]
+          ],
+          "size_studs": [
+            61.657,
+            35.5,
+            45.211
+          ],
+          "sha256": "0720079aa32bf4ba754e4ffeaeb2cbcc1f5bee2c6dd603cc4a8e8bede750f1d4"
+        }
+      ],
+      "linkedCopies": 21
+    },
+    {
+      "id": "MX09",
+      "category": "mixed-use",
+      "name": "Sangsu",
+      "parcel_m": [
+        7.8,
+        12
+      ],
+      "floors": 6,
+      "source": "mixed-use/MX09_Sangsu/MX09_Sangsu.blend",
+      "preview": "previews/MX09_Sangsu.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD0.fbx",
+          "triangles": 3049,
+          "meshes": {
+            "aged-red-brick": 162,
+            "condenser-fan-guard": 30,
+            "dark-metal-cladding": 1574,
+            "dark-metal-cladding_85868D": 446,
+            "dark-stained-concrete": 10,
+            "galvanized-steel": 222,
+            "jade-polyurethane": 4,
+            "opal-acrylic": 127,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 150,
+            "rain-marked-glass_566577": 160,
+            "rain-marked-glass_7399A9": 52,
+            "rain-marked-glass_94ADB1": 8,
+            "utility-access-panel": 8,
+            "water-tank-cassette": 10,
+            "worn-white-painted-concrete": 46,
+            "woven-sign-vinyl_FFAF31": 36
+          },
+          "bounds_m": [
+            [
+              -4.064,
+              -7.2015,
+              -0.0
+            ],
+            [
+              5.1015,
+              6.164,
+              26.17
+            ]
+          ],
+          "size_studs": [
+            32.734,
+            47.734,
+            93.464
+          ],
+          "sha256": "3d837bf5d69e777c5f585fd49ba75a58b42d096bd34e3a7894eedc2b42414e3a"
+        },
+        {
+          "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD1.fbx",
+          "triangles": 1161,
+          "meshes": {
+            "aged-red-brick": 162,
+            "dark-metal-cladding": 578,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 146,
+            "rain-marked-glass_7399A9": 74,
+            "worn-white-painted-concrete": 163,
+            "woven-sign-vinyl_FFAF31": 34
+          },
+          "bounds_m": [
+            [
+              -4.0427,
+              -7.2015,
+              -0.0
+            ],
+            [
+              5.1015,
+              6.1427,
+              25.273
+            ]
+          ],
+          "size_studs": [
+            32.658,
+            47.658,
+            90.261
+          ],
+          "sha256": "27d58903f15bfb1239d58cbed5672f4b056fb784cc3fe8acfe622fd32fcac75d"
+        },
+        {
+          "file": "mixed-use/MX09_Sangsu/MX09_Sangsu_LOD2.fbx",
+          "triangles": 614,
+          "meshes": {
+            "aged-red-brick": 94,
+            "dark-metal-cladding": 416,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 100
+          },
+          "bounds_m": [
+            [
+              -4.022,
+              -6.438,
+              -0.0
+            ],
+            [
+              4.042,
+              6.122,
+              23.489
+            ]
+          ],
+          "size_studs": [
+            28.8,
+            44.857,
+            83.889
+          ],
+          "sha256": "ff14bb243d317391bbf61cc9b1c44074de586aa6330bda5004d0e85196934da4"
+        }
+      ],
+      "linkedCopies": 45
+    },
+    {
+      "id": "MX10",
+      "category": "mixed-use",
+      "name": "Guro",
+      "parcel_m": [
+        14,
+        15
+      ],
+      "floors": 5,
+      "source": "mixed-use/MX10_Guro/MX10_Guro.blend",
+      "preview": "previews/MX10_Guro.png",
+      "lods": [
+        {
+          "file": "mixed-use/MX10_Guro/MX10_Guro_LOD0.fbx",
+          "triangles": 4438,
+          "meshes": {
+            "condenser-fan-guard": 12,
+            "dark-metal-cladding": 1000,
+            "dark-metal-cladding_85868D": 90,
+            "dark-stained-concrete": 13,
+            "dirty-beige-plaster": 234,
+            "galvanized-steel": 342,
+            "jade-polyurethane": 13,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 416,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 238,
+            "rain-marked-glass_7399A9": 84,
+            "rain-marked-glass_94ADB1": 22,
+            "utility-access-panel": 8,
+            "worn-white-painted-concrete": 1754,
+            "woven-sign-vinyl_294765": 24,
+            "woven-sign-vinyl_C03926": 34,
+            "woven-sign-vinyl_FFAF31": 12
+          },
+          "bounds_m": [
+            [
+              -7.164,
+              -8.7015,
+              -0.0
+            ],
+            [
+              7.71,
+              7.664,
+              21.26
+            ]
+          ],
+          "size_studs": [
+            53.121,
+            58.448,
+            75.929
+          ],
+          "sha256": "a3ccc119459fdd1273fe611066b05e185a705bcaffa41ba137bf6d0fd0bec07f"
+        },
+        {
+          "file": "mixed-use/MX10_Guro/MX10_Guro_LOD1.fbx",
+          "triangles": 1303,
+          "meshes": {
+            "dark-metal-cladding": 243,
+            "dirty-beige-plaster": 234,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_566577": 172,
+            "rain-marked-glass_7399A9": 136,
+            "worn-white-painted-concrete": 441,
+            "woven-sign-vinyl_294765": 22,
+            "woven-sign-vinyl_C03926": 32,
+            "woven-sign-vinyl_FFAF31": 10
+          },
+          "bounds_m": [
+            [
+              -7.1427,
+              -8.7015,
+              -0.0
+            ],
+            [
+              7.1722,
+              7.6427,
+              18.579
+            ]
+          ],
+          "size_studs": [
+            51.125,
+            58.372,
+            66.354
+          ],
+          "sha256": "f392cb95757a2f3ae958654695b6912083bc4e87529a602d51bf627a1829461b"
+        },
+        {
+          "file": "mixed-use/MX10_Guro/MX10_Guro_LOD2.fbx",
+          "triangles": 720,
+          "meshes": {
+            "dark-metal-cladding": 109,
+            "dirty-beige-plaster": 234,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_7399A9": 132,
+            "worn-white-painted-concrete": 232
+          },
+          "bounds_m": [
+            [
+              -7.122,
+              -8.077,
+              -0.0
+            ],
+            [
+              7.142,
+              7.622,
+              18.579
+            ]
+          ],
+          "size_studs": [
+            50.943,
+            56.068,
+            66.354
+          ],
+          "sha256": "d2007b724ce4526d62f2a53084baaf241a629d443316d607bedb728c06ab1564"
+        }
+      ],
+      "linkedCopies": 48
+    },
+    {
+      "id": "RS01",
+      "category": "residential",
+      "name": "Bongcheon",
+      "parcel_m": [
+        12.4,
+        11
+      ],
+      "floors": 4,
+      "source": "residential/RS01_Bongcheon/RS01_Bongcheon.blend",
+      "preview": "previews/RS01_Bongcheon.png",
+      "lods": [
+        {
+          "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD0.fbx",
+          "triangles": 2400,
+          "meshes": {
+            "aged-red-brick": 112,
+            "condenser-fan-guard": 12,
+            "dark-metal-cladding": 992,
+            "dark-metal-cladding_85868D": 4,
+            "dark-stained-concrete": 8,
+            "galvanized-steel": 90,
+            "hazard-stripe-paint": 48,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 16,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 82,
+            "rain-marked-glass_7399A9": 36,
+            "rain-marked-glass_94ADB1": 8,
+            "utility-access-panel": 6,
+            "weathered-gray-concrete": 20,
+            "weathered-stone-facade": 180,
+            "worn-white-painted-concrete": 650
+          },
+          "bounds_m": [
+            [
+              -6.364,
+              -6.515,
+              -0.0
+            ],
+            [
+              6.735,
+              5.73,
+              17.13
+            ]
+          ],
+          "size_studs": [
+            46.782,
+            43.732,
+            61.179
+          ],
+          "sha256": "df99fee0be0bcc0526947fd23573a8c36e1ca3c07f1fb18235267b47ef859259"
+        },
+        {
+          "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD1.fbx",
+          "triangles": 853,
+          "meshes": {
+            "aged-red-brick": 112,
+            "dark-metal-cladding": 294,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 70,
+            "rain-marked-glass_7399A9": 56,
+            "weathered-stone-facade": 180,
+            "worn-white-painted-concrete": 137
+          },
+          "bounds_m": [
+            [
+              -6.3427,
+              -6.515,
+              -0.0
+            ],
+            [
+              6.3427,
+              5.73,
+              14.449
+            ]
+          ],
+          "size_studs": [
+            45.305,
+            43.732,
+            51.604
+          ],
+          "sha256": "56fb2f47bca483dc5ed5dd65cb8059a89095d1bcc37e18ced012474932c11e81"
+        },
+        {
+          "file": "residential/RS01_Bongcheon/RS01_Bongcheon_LOD2.fbx",
+          "triangles": 554,
+          "meshes": {
+            "aged-red-brick": 112,
+            "dark-metal-cladding": 194,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 58,
+            "weathered-stone-facade": 186
+          },
+          "bounds_m": [
+            [
+              -6.259,
+              -6.515,
+              -0.0
+            ],
+            [
+              6.259,
+              5.73,
+              14.449
+            ]
+          ],
+          "size_studs": [
+            44.707,
+            43.732,
+            51.604
+          ],
+          "sha256": "b9f3cb549d3a3188496b244ccf3946362bac292e0a2e44ab15dd62704c157a4d"
+        }
+      ],
+      "linkedCopies": 22
+    },
+    {
+      "id": "RS02",
+      "category": "residential",
+      "name": "Sillim",
+      "parcel_m": [
+        9,
+        13
+      ],
+      "floors": 5,
+      "source": "residential/RS02_Sillim/RS02_Sillim.blend",
+      "preview": "previews/RS02_Sillim.png",
+      "lods": [
+        {
+          "file": "residential/RS02_Sillim/RS02_Sillim_LOD0.fbx",
+          "triangles": 2662,
+          "meshes": {
+            "condenser-fan-guard": 8,
+            "dark-metal-cladding": 1654,
+            "dark-metal-cladding_85868D": 8,
+            "dark-stained-concrete": 188,
+            "dirty-ceramic-wall-tiles": 74,
+            "galvanized-steel": 182,
+            "hazard-stripe-paint": 48,
+            "jade-polyurethane": 4,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 178,
+            "rain-marked-glass_566577": 148,
+            "rain-marked-glass_7399A9": 40,
+            "rain-marked-glass_94ADB1": 6,
+            "utility-access-panel": 6,
+            "weathered-gray-concrete": 20,
+            "worn-white-painted-concrete": 88
+          },
+          "bounds_m": [
+            [
+              -4.664,
+              -7.5,
+              -0.0
+            ],
+            [
+              5.035,
+              6.73,
+              20.09
+            ]
+          ],
+          "size_studs": [
+            34.639,
+            50.821,
+            71.75
+          ],
+          "sha256": "1d957e8262af9bf16a7953d6db73872e15aff2e488e614a0b27507e2b249818c"
+        },
+        {
+          "file": "residential/RS02_Sillim/RS02_Sillim_LOD1.fbx",
+          "triangles": 961,
+          "meshes": {
+            "dark-metal-cladding": 414,
+            "dark-stained-concrete": 188,
+            "dirty-ceramic-wall-tiles": 74,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 94,
+            "rain-marked-glass_7399A9": 64,
+            "worn-white-painted-concrete": 123
+          },
+          "bounds_m": [
+            [
+              -4.6427,
+              -7.5,
+              -0.0
+            ],
+            [
+              4.6427,
+              6.73,
+              17.409
+            ]
+          ],
+          "size_studs": [
+            33.162,
+            50.821,
+            62.175
+          ],
+          "sha256": "51b272ad9906ec95bf6a436baee1bba3789ad0c3f35ef066c29285b2bf2d3af8"
+        },
+        {
+          "file": "residential/RS02_Sillim/RS02_Sillim_LOD2.fbx",
+          "triangles": 556,
+          "meshes": {
+            "dark-metal-cladding": 280,
+            "dark-stained-concrete": 118,
+            "dirty-ceramic-wall-tiles": 74,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 80
+          },
+          "bounds_m": [
+            [
+              -4.559,
+              -7.5,
+              -0.0
+            ],
+            [
+              4.559,
+              6.73,
+              17.409
+            ]
+          ],
+          "size_studs": [
+            32.564,
+            50.821,
+            62.175
+          ],
+          "sha256": "14ca7775dbc33a6fbb880aa68301a38e7c511c471824380c19f95512f6cd5134"
+        }
+      ],
+      "linkedCopies": 38
+    },
+    {
+      "id": "RS03",
+      "category": "residential",
+      "name": "Nowon",
+      "parcel_m": [
+        21,
+        10
+      ],
+      "floors": 8,
+      "source": "residential/RS03_Nowon/RS03_Nowon.blend",
+      "preview": "previews/RS03_Nowon.png",
+      "lods": [
+        {
+          "file": "residential/RS03_Nowon/RS03_Nowon_LOD0.fbx",
+          "triangles": 4312,
+          "meshes": {
+            "dark-metal-cladding": 854,
+            "faded-blue-exterior-paint": 178,
+            "galvanized-steel": 146,
+            "jade-polyurethane": 10,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 66,
+            "rain-marked-glass_566577": 240,
+            "rain-marked-glass_7399A9": 206,
+            "rain-marked-glass_94ADB1": 300,
+            "utility-access-panel": 6,
+            "water-tank-cassette": 10,
+            "weathered-gray-concrete": 10,
+            "worn-white-painted-concrete": 2276
+          },
+          "bounds_m": [
+            [
+              -10.664,
+              -6.553,
+              -0.0
+            ],
+            [
+              10.695,
+              6.335,
+              29.25
+            ]
+          ],
+          "size_studs": [
+            76.282,
+            46.029,
+            104.464
+          ],
+          "sha256": "82aee6fc52c0dedd46ea54e9d5d68604d2fd4bc220e1ec20de11c255846dacb9"
+        },
+        {
+          "file": "residential/RS03_Nowon/RS03_Nowon_LOD1.fbx",
+          "triangles": 1697,
+          "meshes": {
+            "dark-metal-cladding": 254,
+            "faded-blue-exterior-paint": 178,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_566577": 182,
+            "rain-marked-glass_7399A9": 324,
+            "worn-white-painted-concrete": 749
+          },
+          "bounds_m": [
+            [
+              -10.6427,
+              -6.553,
+              -0.0
+            ],
+            [
+              10.6427,
+              6.335,
+              28.353
+            ]
+          ],
+          "size_studs": [
+            76.019,
+            46.029,
+            101.261
+          ],
+          "sha256": "788c45dfa9cc2aaf6fb54930dab4266fa96edc4782040a6dd9f20c09d83d2280"
+        },
+        {
+          "file": "residential/RS03_Nowon/RS03_Nowon_LOD2.fbx",
+          "triangles": 1050,
+          "meshes": {
+            "dark-metal-cladding": 48,
+            "faded-blue-exterior-paint": 178,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_7399A9": 176,
+            "worn-white-painted-concrete": 638
+          },
+          "bounds_m": [
+            [
+              -10.622,
+              -6.553,
+              -0.0
+            ],
+            [
+              10.622,
+              6.335,
+              26.569
+            ]
+          ],
+          "size_studs": [
+            75.871,
+            46.029,
+            94.889
+          ],
+          "sha256": "7c498536ca93e100dd9c90291b3294891b4221a5c820a4f8b09488f16f6039aa"
+        }
+      ],
+      "linkedCopies": 92
+    },
+    {
+      "id": "RS04",
+      "category": "residential",
+      "name": "Ihwa",
+      "parcel_m": [
+        10,
+        8.3
+      ],
+      "floors": 3,
+      "source": "residential/RS04_Ihwa/RS04_Ihwa.blend",
+      "preview": "previews/RS04_Ihwa.png",
+      "lods": [
+        {
+          "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD0.fbx",
+          "triangles": 1640,
+          "meshes": {
+            "aged-red-brick": 82,
+            "condenser-fan-guard": 4,
+            "dark-metal-cladding": 1094,
+            "dark-metal-cladding_85868D": 4,
+            "dirty-beige-plaster": 30,
+            "galvanized-steel": 80,
+            "jade-polyurethane": 10,
+            "oak-batten-door": 10,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 166,
+            "rain-marked-glass_566577": 68,
+            "rain-marked-glass_7399A9": 32,
+            "rain-marked-glass_94ADB1": 20,
+            "utility-access-panel": 6,
+            "worn-white-painted-concrete": 24
+          },
+          "bounds_m": [
+            [
+              -5.179,
+              -5.15,
+              -0.0
+            ],
+            [
+              5.535,
+              4.4171,
+              11.88
+            ]
+          ],
+          "size_studs": [
+            38.264,
+            34.168,
+            42.429
+          ],
+          "sha256": "6a10ef2cbc9280730537a390aa1bf24a8c523733046c06e546167a9360b82097"
+        },
+        {
+          "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD1.fbx",
+          "triangles": 541,
+          "meshes": {
+            "aged-red-brick": 82,
+            "dark-metal-cladding": 172,
+            "dirty-beige-plaster": 30,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_566577": 56,
+            "rain-marked-glass_7399A9": 48,
+            "worn-white-painted-concrete": 143
+          },
+          "bounds_m": [
+            [
+              -5.177,
+              -5.15,
+              -0.0
+            ],
+            [
+              5.177,
+              4.2927,
+              11.88
+            ]
+          ],
+          "size_studs": [
+            36.979,
+            33.724,
+            42.429
+          ],
+          "sha256": "201e5ddabc39e5d56e7d5b033269f3cd8327544b78a7cfeadd23e1eec8ccb98a"
+        },
+        {
+          "file": "residential/RS04_Ihwa/RS04_Ihwa_LOD2.fbx",
+          "triangles": 298,
+          "meshes": {
+            "aged-red-brick": 64,
+            "dark-metal-cladding": 142,
+            "dirty-beige-plaster": 30,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_7399A9": 52
+          },
+          "bounds_m": [
+            [
+              -5.145,
+              -5.15,
+              -0.0
+            ],
+            [
+              5.145,
+              4.272,
+              11.88
+            ]
+          ],
+          "size_studs": [
+            36.75,
+            33.65,
+            42.429
+          ],
+          "sha256": "ba455c6cb572471ddb414e6ea7c9db45d7f479346e635b9653de25e6ad843c56"
+        }
+      ],
+      "linkedCopies": 23
+    },
+    {
+      "id": "RS05",
+      "category": "residential",
+      "name": "Seogyo",
+      "parcel_m": [
+        14,
+        12
+      ],
+      "floors": 5,
+      "source": "residential/RS05_Seogyo/RS05_Seogyo.blend",
+      "preview": "previews/RS05_Seogyo.png",
+      "lods": [
+        {
+          "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD0.fbx",
+          "triangles": 2785,
+          "meshes": {
+            "condenser-fan-guard": 8,
+            "dark-metal-cladding": 1788,
+            "dark-metal-cladding_85868D": 8,
+            "dark-stained-concrete": 8,
+            "galvanized-steel": 134,
+            "hazard-stripe-paint": 48,
+            "jade-polyurethane": 8,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 178,
+            "rain-marked-glass_566577": 132,
+            "rain-marked-glass_7399A9": 46,
+            "rain-marked-glass_94ADB1": 8,
+            "utility-access-panel": 6,
+            "weathered-gray-concrete": 121,
+            "worn-white-painted-concrete": 282
+          },
+          "bounds_m": [
+            [
+              -7.164,
+              -7.0,
+              -0.0
+            ],
+            [
+              7.535,
+              6.23,
+              20.09
+            ]
+          ],
+          "size_studs": [
+            52.496,
+            47.25,
+            71.75
+          ],
+          "sha256": "2d5e0ad7ebc7162eea34c1eceb6e36721bbb3d9856dde5a995906f43b9f18f2d"
+        },
+        {
+          "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD1.fbx",
+          "triangles": 1062,
+          "meshes": {
+            "dark-metal-cladding": 440,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_566577": 106,
+            "rain-marked-glass_7399A9": 80,
+            "weathered-gray-concrete": 121,
+            "worn-white-painted-concrete": 307
+          },
+          "bounds_m": [
+            [
+              -7.1427,
+              -7.0,
+              -0.0
+            ],
+            [
+              7.1427,
+              6.23,
+              17.409
+            ]
+          ],
+          "size_studs": [
+            51.019,
+            47.25,
+            62.175
+          ],
+          "sha256": "f53b037c49811b7b29a052b914e591d81fd8cb89541f1e7f5b607df76788c25b"
+        },
+        {
+          "file": "residential/RS05_Seogyo/RS05_Seogyo_LOD2.fbx",
+          "triangles": 643,
+          "meshes": {
+            "dark-metal-cladding": 306,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_7399A9": 94,
+            "weathered-gray-concrete": 121,
+            "worn-white-painted-concrete": 114
+          },
+          "bounds_m": [
+            [
+              -7.059,
+              -7.0,
+              -0.0
+            ],
+            [
+              7.059,
+              6.23,
+              17.409
+            ]
+          ],
+          "size_studs": [
+            50.421,
+            47.25,
+            62.175
+          ],
+          "sha256": "a249d5d38e1b67987adc1279361c85aa7ab5e0f7312b8a261ba8c70cd795975a"
+        }
+      ],
+      "linkedCopies": 35
+    },
+    {
+      "id": "RS06",
+      "category": "residential",
+      "name": "Hwayang",
+      "parcel_m": [
+        16,
+        9
+      ],
+      "floors": 4,
+      "source": "residential/RS06_Hwayang/RS06_Hwayang.blend",
+      "preview": "previews/RS06_Hwayang.png",
+      "lods": [
+        {
+          "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD0.fbx",
+          "triangles": 2354,
+          "meshes": {
+            "aged-red-brick": 48,
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 1646,
+            "dark-metal-cladding_85868D": 6,
+            "dirty-beige-plaster": 112,
+            "galvanized-steel": 80,
+            "jade-polyurethane": 4,
+            "oak-batten-door": 10,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 194,
+            "rain-marked-glass_566577": 100,
+            "rain-marked-glass_7399A9": 76,
+            "rain-marked-glass_94ADB1": 20,
+            "utility-access-panel": 6,
+            "worn-white-painted-concrete": 36
+          },
+          "bounds_m": [
+            [
+              -8.179,
+              -5.5,
+              -0.0
+            ],
+            [
+              8.535,
+              4.679,
+              14.84
+            ]
+          ],
+          "size_studs": [
+            59.693,
+            36.354,
+            53.0
+          ],
+          "sha256": "28342019fd8891aee2b10309654137c3bb7bb030e895409e2ce1f6042d06d17a"
+        },
+        {
+          "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD1.fbx",
+          "triangles": 717,
+          "meshes": {
+            "aged-red-brick": 48,
+            "dark-metal-cladding": 230,
+            "dirty-beige-plaster": 112,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 80,
+            "rain-marked-glass_7399A9": 100,
+            "worn-white-painted-concrete": 143
+          },
+          "bounds_m": [
+            [
+              -8.1427,
+              -5.5,
+              -0.0
+            ],
+            [
+              8.177,
+              4.6427,
+              14.84
+            ]
+          ],
+          "size_studs": [
+            58.285,
+            36.224,
+            53.0
+          ],
+          "sha256": "65ed5b75febdc3b3e6db3d88962b21e0302f021cfbc87edd3e687692395ae796"
+        },
+        {
+          "file": "residential/RS06_Hwayang/RS06_Hwayang_LOD2.fbx",
+          "triangles": 406,
+          "meshes": {
+            "aged-red-brick": 48,
+            "dark-metal-cladding": 190,
+            "dirty-beige-plaster": 74,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 90
+          },
+          "bounds_m": [
+            [
+              -8.122,
+              -5.5,
+              -0.0
+            ],
+            [
+              8.145,
+              4.622,
+              14.84
+            ]
+          ],
+          "size_studs": [
+            58.096,
+            36.15,
+            53.0
+          ],
+          "sha256": "86d538a41f3cc89dbf0c288316999b8eeb24b0989c273fc01591adcd79191ee8"
+        }
+      ],
+      "linkedCopies": 39
+    },
+    {
+      "id": "RS07",
+      "category": "residential",
+      "name": "Dunchon",
+      "parcel_m": [
+        15,
+        13
+      ],
+      "floors": 9,
+      "source": "residential/RS07_Dunchon/RS07_Dunchon.blend",
+      "preview": "previews/RS07_Dunchon.png",
+      "lods": [
+        {
+          "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD0.fbx",
+          "triangles": 3810,
+          "meshes": {
+            "condenser-fan-guard": 40,
+            "dark-metal-cladding": 852,
+            "galvanized-steel": 90,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 16,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 66,
+            "rain-marked-glass_566577": 194,
+            "rain-marked-glass_7399A9": 168,
+            "rain-marked-glass_94ADB1": 240,
+            "utility-access-panel": 6,
+            "weathered-gray-concrete": 10,
+            "weathered-stone-facade": 190,
+            "worn-white-painted-concrete": 1924
+          },
+          "bounds_m": [
+            [
+              -7.664,
+              -8.053,
+              -0.0
+            ],
+            [
+              7.695,
+              7.835,
+              32.21
+            ]
+          ],
+          "size_studs": [
+            54.854,
+            56.743,
+            115.036
+          ],
+          "sha256": "778256570c50504b2e0d1d6663795555263bca965289f6a91635e667ed9c3deb"
+        },
+        {
+          "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD1.fbx",
+          "triangles": 1389,
+          "meshes": {
+            "dark-metal-cladding": 186,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 146,
+            "rain-marked-glass_7399A9": 264,
+            "weathered-stone-facade": 190,
+            "worn-white-painted-concrete": 599
+          },
+          "bounds_m": [
+            [
+              -7.6427,
+              -8.053,
+              -0.0
+            ],
+            [
+              7.6427,
+              7.835,
+              29.529
+            ]
+          ],
+          "size_studs": [
+            54.591,
+            56.743,
+            105.461
+          ],
+          "sha256": "6102df3c853ac4f5f3096833696cb0723b94b3891d16920b8b32bded80299a05"
+        },
+        {
+          "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD2.fbx",
+          "triangles": 918,
+          "meshes": {
+            "dark-metal-cladding": 50,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 140,
+            "weathered-stone-facade": 190,
+            "worn-white-painted-concrete": 534
+          },
+          "bounds_m": [
+            [
+              -7.622,
+              -8.053,
+              -0.0
+            ],
+            [
+              7.622,
+              7.835,
+              29.529
+            ]
+          ],
+          "size_studs": [
+            54.443,
+            56.743,
+            105.461
+          ],
+          "sha256": "c600ea211c2fb5f86e05d03a8592b707ec464718657e50827b2d57c05978e99d"
+        }
+      ],
+      "linkedCopies": 67
+    },
+    {
+      "id": "RS08",
+      "category": "residential",
+      "name": "Huam",
+      "parcel_m": [
+        11.8,
+        11
+      ],
+      "floors": 4,
+      "source": "residential/RS08_Huam/RS08_Huam.blend",
+      "preview": "previews/RS08_Huam.png",
+      "lods": [
+        {
+          "file": "residential/RS08_Huam/RS08_Huam_LOD0.fbx",
+          "triangles": 2638,
+          "meshes": {
+            "condenser-fan-guard": 20,
+            "dark-metal-cladding": 1280,
+            "dark-metal-cladding_85868D": 20,
+            "dark-stained-concrete": 8,
+            "galvanized-steel": 182,
+            "hazard-stripe-paint": 48,
+            "jade-polyurethane": 6,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 122,
+            "rain-marked-glass_566577": 118,
+            "rain-marked-glass_7399A9": 36,
+            "rain-marked-glass_94ADB1": 8,
+            "utility-access-panel": 6,
+            "weathered-gray-concrete": 30,
+            "worn-white-painted-concrete": 744
+          },
+          "bounds_m": [
+            [
+              -6.064,
+              -6.515,
+              -0.0
+            ],
+            [
+              6.435,
+              5.73,
+              17.13
+            ]
+          ],
+          "size_studs": [
+            44.639,
+            43.732,
+            61.179
+          ],
+          "sha256": "ae56c46814f60e5ca558736b7aabb46f3d1a59f18016f2cecab50a44bf561bb7"
+        },
+        {
+          "file": "residential/RS08_Huam/RS08_Huam_LOD1.fbx",
+          "triangles": 1047,
+          "meshes": {
+            "dark-metal-cladding": 652,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_566577": 70,
+            "rain-marked-glass_7399A9": 56,
+            "worn-white-painted-concrete": 263
+          },
+          "bounds_m": [
+            [
+              -6.0427,
+              -6.515,
+              -0.0
+            ],
+            [
+              6.0427,
+              5.73,
+              14.449
+            ]
+          ],
+          "size_studs": [
+            43.162,
+            43.732,
+            51.604
+          ],
+          "sha256": "189a7e3ec31ec1dbc152f5da133770e19cfb16c9b0b22bde9179e5d032767961"
+        },
+        {
+          "file": "residential/RS08_Huam/RS08_Huam_LOD2.fbx",
+          "triangles": 700,
+          "meshes": {
+            "dark-metal-cladding": 468,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_7399A9": 58,
+            "worn-white-painted-concrete": 168
+          },
+          "bounds_m": [
+            [
+              -5.959,
+              -6.515,
+              -0.0
+            ],
+            [
+              5.959,
+              5.73,
+              14.449
+            ]
+          ],
+          "size_studs": [
+            42.564,
+            43.732,
+            51.604
+          ],
+          "sha256": "2d6e780f47852d00f70f8a052e66432b58c5956a40703ca64d7a5d982e8b8456"
+        }
+      ],
+      "linkedCopies": 20
+    },
+    {
+      "id": "OF01",
+      "category": "office",
+      "name": "Yeouido",
+      "parcel_m": [
+        22,
+        17
+      ],
+      "floors": 11,
+      "source": "office/OF01_Yeouido/OF01_Yeouido.blend",
+      "preview": "previews/OF01_Yeouido.png",
+      "lods": [
+        {
+          "file": "office/OF01_Yeouido/OF01_Yeouido_LOD0.fbx",
+          "triangles": 4444,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 1689,
+            "dark-metal-cladding_85868D": 50,
+            "galvanized-steel": 1762,
+            "jade-polyurethane": 31,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 366,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 254,
+            "rain-marked-glass_7399A9": 22,
+            "rain-marked-glass_94ADB1": 60,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "worn-white-painted-concrete": 50
+          },
+          "bounds_m": [
+            [
+              -11.25,
+              -10.99,
+              -0.0
+            ],
+            [
+              11.492,
+              9.21,
+              47.408
+            ]
+          ],
+          "size_studs": [
+            81.222,
+            72.143,
+            169.314
+          ],
+          "sha256": "9c10388961dcfdbb28de410ddaffe57e0e16b7e09e228b7bc82d9bf9cb1c969b"
+        },
+        {
+          "file": "office/OF01_Yeouido/OF01_Yeouido_LOD1.fbx",
+          "triangles": 1687,
+          "meshes": {
+            "dark-metal-cladding": 1011,
+            "galvanized-steel": 486,
+            "jade-polyurethane": 31,
+            "rain-marked-glass_566577": 44,
+            "rain-marked-glass_7399A9": 22,
+            "worn-white-painted-concrete": 93
+          },
+          "bounds_m": [
+            [
+              -11.25,
+              -10.99,
+              -0.0
+            ],
+            [
+              11.25,
+              9.012,
+              46.511
+            ]
+          ],
+          "size_studs": [
+            80.357,
+            71.436,
+            166.111
+          ],
+          "sha256": "7c6f5f58029d163f1b85c04e3f8bbe1f09d65e188f2b21a7b52b7e1e6a74eccc"
+        },
+        {
+          "file": "office/OF01_Yeouido/OF01_Yeouido_LOD2.fbx",
+          "triangles": 581,
+          "meshes": {
+            "dark-metal-cladding": 474,
+            "galvanized-steel": 12,
+            "jade-polyurethane": 31,
+            "rain-marked-glass_7399A9": 64
+          },
+          "bounds_m": [
+            [
+              -11.157,
+              -8.77,
+              -0.0
+            ],
+            [
+              11.157,
+              8.657,
+              44.727
+            ]
+          ],
+          "size_studs": [
+            79.693,
+            62.239,
+            159.739
+          ],
+          "sha256": "7ca8107db887cfee6ae9411b602fa57d823bac5fe99b0fc084727bf198a61341"
+        }
+      ],
+      "linkedCopies": 49
+    },
+    {
+      "id": "OF02",
+      "category": "office",
+      "name": "Teheran",
+      "parcel_m": [
+        16,
+        19
+      ],
+      "floors": 13,
+      "source": "office/OF02_Teheran/OF02_Teheran.blend",
+      "preview": "previews/OF02_Teheran.png",
+      "lods": [
+        {
+          "file": "office/OF02_Teheran/OF02_Teheran_LOD0.fbx",
+          "triangles": 3897,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 1854,
+            "dark-metal-cladding_85868D": 50,
+            "galvanized-steel": 306,
+            "jade-polyurethane": 6,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 261,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 352,
+            "rain-marked-glass_94ADB1": 68,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "weathered-stone-facade": 790,
+            "worn-white-painted-concrete": 50
+          },
+          "bounds_m": [
+            [
+              -8.386,
+              -11.99,
+              -0.0
+            ],
+            [
+              9.385,
+              10.21,
+              54.848
+            ]
+          ],
+          "size_studs": [
+            63.468,
+            79.286,
+            195.886
+          ],
+          "sha256": "80ea845e3fa41625edff0b284bde4b603ce1337a6c062bf5941459ec245b0aae"
+        },
+        {
+          "file": "office/OF02_Teheran/OF02_Teheran_LOD1.fbx",
+          "triangles": 1379,
+          "meshes": {
+            "dark-metal-cladding": 312,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_566577": 58,
+            "weathered-stone-facade": 890,
+            "worn-white-painted-concrete": 113
+          },
+          "bounds_m": [
+            [
+              -8.321,
+              -11.99,
+              -0.0
+            ],
+            [
+              9.385,
+              10.012,
+              53.951
+            ]
+          ],
+          "size_studs": [
+            63.236,
+            78.579,
+            192.682
+          ],
+          "sha256": "ee588c1e03b5794c370663d75c9bd718993ffa038c177d58c8442a3a23d70c36"
+        },
+        {
+          "file": "office/OF02_Teheran/OF02_Teheran_LOD2.fbx",
+          "triangles": 342,
+          "meshes": {
+            "dark-metal-cladding": 82,
+            "jade-polyurethane": 6,
+            "rain-marked-glass_7399A9": 56,
+            "weathered-stone-facade": 198
+          },
+          "bounds_m": [
+            [
+              -8.24,
+              -9.77,
+              -0.0
+            ],
+            [
+              9.385,
+              9.74,
+              52.167
+            ]
+          ],
+          "size_studs": [
+            62.946,
+            69.679,
+            186.311
+          ],
+          "sha256": "975d25add52c34f309ae021ef97142bdd633e651b37a3c4e26a26ac074433da6"
+        }
+      ],
+      "linkedCopies": 43
+    },
+    {
+      "id": "OF03",
+      "category": "office",
+      "name": "Seocho",
+      "parcel_m": [
+        18,
+        13
+      ],
+      "floors": 7,
+      "source": "office/OF03_Seocho/OF03_Seocho.blend",
+      "preview": "previews/OF03_Seocho.png",
+      "lods": [
+        {
+          "file": "office/OF03_Seocho/OF03_Seocho_LOD0.fbx",
+          "triangles": 2425,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 792,
+            "dark-metal-cladding_85868D": 50,
+            "dirty-beige-plaster": 593,
+            "galvanized-steel": 288,
+            "galvanized-steel_9A765E": 12,
+            "jade-polyurethane": 13,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 355,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 98,
+            "rain-marked-glass_94ADB1": 14,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "worn-white-painted-concrete": 50
+          },
+          "bounds_m": [
+            [
+              -9.386,
+              -8.99,
+              -0.0
+            ],
+            [
+              9.386,
+              7.21,
+              32.528
+            ]
+          ],
+          "size_studs": [
+            67.043,
+            57.857,
+            116.171
+          ],
+          "sha256": "0ff3cb9ba07d1c932797ac73a566fb37f716db8ea29e2a992d65c0539075fb92"
+        },
+        {
+          "file": "office/OF03_Seocho/OF03_Seocho_LOD1.fbx",
+          "triangles": 857,
+          "meshes": {
+            "dark-metal-cladding": 154,
+            "dirty-beige-plaster": 483,
+            "galvanized-steel_9A765E": 34,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_566577": 30,
+            "worn-white-painted-concrete": 143
+          },
+          "bounds_m": [
+            [
+              -9.321,
+              -8.99,
+              -0.0
+            ],
+            [
+              9.321,
+              7.012,
+              31.631
+            ]
+          ],
+          "size_studs": [
+            66.579,
+            57.15,
+            112.968
+          ],
+          "sha256": "e449cbf75451e4b576d24137336bd09a0d47407fc4d0a1954e3172706a85e798"
+        },
+        {
+          "file": "office/OF03_Seocho/OF03_Seocho_LOD2.fbx",
+          "triangles": 223,
+          "meshes": {
+            "dark-metal-cladding": 32,
+            "dirty-beige-plaster": 138,
+            "galvanized-steel_9A765E": 12,
+            "jade-polyurethane": 13,
+            "rain-marked-glass_7399A9": 28
+          },
+          "bounds_m": [
+            [
+              -9.314,
+              -6.814,
+              -0.0
+            ],
+            [
+              9.314,
+              6.814,
+              29.847
+            ]
+          ],
+          "size_studs": [
+            66.529,
+            48.671,
+            106.596
+          ],
+          "sha256": "e8380462d8efd4e005566c7b4d77ed0af0331a34f050c050cf2ca5ecb376c18d"
+        }
+      ],
+      "linkedCopies": 22
+    },
+    {
+      "id": "OF04",
+      "category": "office",
+      "name": "Gasan",
+      "parcel_m": [
+        28,
+        16
+      ],
+      "floors": 8,
+      "source": "office/OF04_Gasan/OF04_Gasan.blend",
+      "preview": "previews/OF04_Gasan.png",
+      "lods": [
+        {
+          "file": "office/OF04_Gasan/OF04_Gasan_LOD0.fbx",
+          "triangles": 4312,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 2646,
+            "dark-metal-cladding_85868D": 50,
+            "galvanized-steel": 306,
+            "jade-polyurethane": 8,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 244,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 260,
+            "rain-marked-glass_7399A9": 24,
+            "rain-marked-glass_94ADB1": 56,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "weathered-gray-concrete": 10,
+            "worn-white-painted-concrete": 548
+          },
+          "bounds_m": [
+            [
+              -15.605,
+              -10.49,
+              -0.0
+            ],
+            [
+              14.463,
+              8.71,
+              36.248
+            ]
+          ],
+          "size_studs": [
+            107.386,
+            68.571,
+            129.457
+          ],
+          "sha256": "658eb329e30ab7907a2bcbc3128b7e3dcfba46cca79d17f954c7262ac813c0d1"
+        },
+        {
+          "file": "office/OF04_Gasan/OF04_Gasan_LOD1.fbx",
+          "triangles": 1395,
+          "meshes": {
+            "dark-metal-cladding": 720,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_566577": 32,
+            "rain-marked-glass_7399A9": 24,
+            "worn-white-painted-concrete": 611
+          },
+          "bounds_m": [
+            [
+              -15.605,
+              -10.49,
+              -0.0
+            ],
+            [
+              14.424,
+              8.512,
+              35.351
+            ]
+          ],
+          "size_studs": [
+            107.246,
+            67.864,
+            126.254
+          ],
+          "sha256": "c41944381aae79d1ad3aa53135e1348d9a08043e7b4607ddb66e81650146ae35"
+        },
+        {
+          "file": "office/OF04_Gasan/OF04_Gasan_LOD2.fbx",
+          "triangles": 278,
+          "meshes": {
+            "dark-metal-cladding": 72,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_7399A9": 54,
+            "worn-white-painted-concrete": 144
+          },
+          "bounds_m": [
+            [
+              -15.605,
+              -8.424,
+              -0.0
+            ],
+            [
+              14.424,
+              8.424,
+              33.567
+            ]
+          ],
+          "size_studs": [
+            107.246,
+            60.171,
+            119.882
+          ],
+          "sha256": "9d7f04f55ede299b7b6260c066586ec990a518eb569d36c73f2923d2aab86781"
+        }
+      ],
+      "linkedCopies": 48
+    },
+    {
+      "id": "OF05",
+      "category": "office",
+      "name": "Jamsil",
+      "parcel_m": [
+        20,
+        20
+      ],
+      "floors": 15,
+      "source": "office/OF05_Jamsil/OF05_Jamsil.blend",
+      "preview": "previews/OF05_Jamsil.png",
+      "lods": [
+        {
+          "file": "office/OF05_Jamsil/OF05_Jamsil_LOD0.fbx",
+          "triangles": 4580,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 1264,
+            "dark-metal-cladding_85868D": 50,
+            "dark-stained-concrete": 376,
+            "galvanized-steel": 288,
+            "galvanized-steel_9A765E": 1522,
+            "jade-polyurethane": 8,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 378,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 66,
+            "rain-marked-glass_648389": 24,
+            "rain-marked-glass_7399A9": 302,
+            "rain-marked-glass_94ADB1": 92,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "worn-white-painted-concrete": 50
+          },
+          "bounds_m": [
+            [
+              -10.349,
+              -12.49,
+              -0.0
+            ],
+            [
+              10.349,
+              10.71,
+              62.288
+            ]
+          ],
+          "size_studs": [
+            73.921,
+            82.857,
+            222.457
+          ],
+          "sha256": "ff05d4289ad9f6e76d8a89271590d77616527e8e38f91c831e1e6bd0a632b39b"
+        },
+        {
+          "file": "office/OF05_Jamsil/OF05_Jamsil_LOD1.fbx",
+          "triangles": 1775,
+          "meshes": {
+            "dark-metal-cladding": 536,
+            "dark-stained-concrete": 376,
+            "galvanized-steel_9A765E": 664,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_566577": 24,
+            "rain-marked-glass_7399A9": 24,
+            "worn-white-painted-concrete": 143
+          },
+          "bounds_m": [
+            [
+              -10.321,
+              -12.49,
+              -0.0
+            ],
+            [
+              10.321,
+              10.512,
+              61.391
+            ]
+          ],
+          "size_studs": [
+            73.721,
+            82.15,
+            219.254
+          ],
+          "sha256": "200b2c328c75c71f92d9796e83625236ab986c3974f4787b5b6c2d27712cf6cb"
+        },
+        {
+          "file": "office/OF05_Jamsil/OF05_Jamsil_LOD2.fbx",
+          "triangles": 502,
+          "meshes": {
+            "dark-metal-cladding": 280,
+            "dark-stained-concrete": 60,
+            "galvanized-steel_9A765E": 108,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_7399A9": 46
+          },
+          "bounds_m": [
+            [
+              -10.149,
+              -10.27,
+              -0.0
+            ],
+            [
+              10.149,
+              10.149,
+              59.607
+            ]
+          ],
+          "size_studs": [
+            72.493,
+            72.925,
+            212.882
+          ],
+          "sha256": "7de266a2f8a2e4356a7355bb30b66dbaac619de50cb83f1fd7310dbd258d8187"
+        }
+      ],
+      "linkedCopies": 40
+    },
+    {
+      "id": "OF06",
+      "category": "office",
+      "name": "Seongsu",
+      "parcel_m": [
+        14,
+        15.6
+      ],
+      "floors": 6,
+      "source": "office/OF06_Seongsu/OF06_Seongsu.blend",
+      "preview": "previews/OF06_Seongsu.png",
+      "lods": [
+        {
+          "file": "office/OF06_Seongsu/OF06_Seongsu_LOD0.fbx",
+          "triangles": 3985,
+          "meshes": {
+            "condenser-fan-guard": 14,
+            "dark-metal-cladding": 836,
+            "dark-metal-cladding_85868D": 1166,
+            "galvanized-steel": 306,
+            "jade-polyurethane": 8,
+            "louvered-ac-casing": 16,
+            "opal-acrylic": 291,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 106,
+            "rain-marked-glass_566577": 158,
+            "rain-marked-glass_7399A9": 30,
+            "rain-marked-glass_94ADB1": 8,
+            "utility-access-panel": 10,
+            "water-tank-cassette": 10,
+            "weathered-gray-concrete": 972,
+            "worn-white-painted-concrete": 50
+          },
+          "bounds_m": [
+            [
+              -8.536,
+              -10.29,
+              -0.0
+            ],
+            [
+              7.638,
+              8.51,
+              28.808
+            ]
+          ],
+          "size_studs": [
+            57.764,
+            67.143,
+            102.886
+          ],
+          "sha256": "975382a3d9af1c0f89714caf77aa8d5070f45ed554fabd2adb034c0fd0822a27"
+        },
+        {
+          "file": "office/OF06_Seongsu/OF06_Seongsu_LOD1.fbx",
+          "triangles": 1549,
+          "meshes": {
+            "dark-metal-cladding": 222,
+            "dark-metal-cladding_85868D": 176,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_566577": 28,
+            "rain-marked-glass_7399A9": 30,
+            "weathered-gray-concrete": 972,
+            "worn-white-painted-concrete": 113
+          },
+          "bounds_m": [
+            [
+              -8.536,
+              -10.29,
+              -0.0
+            ],
+            [
+              7.36,
+              8.312,
+              27.911
+            ]
+          ],
+          "size_studs": [
+            56.771,
+            66.436,
+            99.682
+          ],
+          "sha256": "3a635883342b9e07cfc52c15a045f1ec1a9edd7ced61e1c4130be8ae9a5f4e45"
+        },
+        {
+          "file": "office/OF06_Seongsu/OF06_Seongsu_LOD2.fbx",
+          "triangles": 256,
+          "meshes": {
+            "dark-metal-cladding": 32,
+            "dark-metal-cladding_85868D": 36,
+            "jade-polyurethane": 8,
+            "rain-marked-glass_7399A9": 56,
+            "weathered-gray-concrete": 124
+          },
+          "bounds_m": [
+            [
+              -8.536,
+              -8.16,
+              -0.0
+            ],
+            [
+              7.36,
+              8.16,
+              26.127
+            ]
+          ],
+          "size_studs": [
+            56.771,
+            58.286,
+            93.311
+          ],
+          "sha256": "a05337c07c2a26c3d29aa01e881fa73159d1d1be330beeb839eb5150684142f9"
+        }
+      ],
+      "linkedCopies": 35
+    },
+    {
+      "id": "IN01",
+      "category": "industrial",
+      "name": "Mullae",
+      "parcel_m": [
+        19,
+        18
+      ],
+      "floors": 1,
+      "source": "industrial/IN01_Mullae/IN01_Mullae.blend",
+      "preview": "previews/IN01_Mullae.png",
+      "lods": [
+        {
+          "file": "industrial/IN01_Mullae/IN01_Mullae_LOD0.fbx",
+          "triangles": 2775,
+          "meshes": {
+            "aged-red-brick": 88,
+            "aged-rooftop-concrete": 10,
+            "condenser-fan-guard": 20,
+            "dark-metal-cladding": 1442,
+            "dark-metal-cladding_85868D": 74,
+            "dark-stained-concrete": 44,
+            "galvanized-steel": 148,
+            "hazard-stripe-paint": 144,
+            "industrial-corrugated-metal_35768C": 72,
+            "industrial-corrugated-metal_9D4737": 102,
+            "louvered-ac-casing": 20,
+            "opal-acrylic": 323,
+            "perforated-shutter": 30,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 88,
+            "rain-marked-glass_566577": 22,
+            "rain-marked-glass_7399A9": 130,
+            "utility-access-panel": 14
+          },
+          "bounds_m": [
+            [
+              -9.7215,
+              -10.31,
+              -0.0
+            ],
+            [
+              10.9303,
+              9.71,
+              11.163
+            ]
+          ],
+          "size_studs": [
+            73.756,
+            71.5,
+            39.868
+          ],
+          "sha256": "99114aa5d36977e5668a96ba13d1c9c90eda31570298516c2039b49e1e56e60e"
+        },
+        {
+          "file": "industrial/IN01_Mullae/IN01_Mullae_LOD1.fbx",
+          "triangles": 788,
+          "meshes": {
+            "aged-red-brick": 88,
+            "dark-metal-cladding": 282,
+            "industrial-corrugated-metal_35768C": 72,
+            "industrial-corrugated-metal_9D4737": 102,
+            "rain-marked-glass_7399A9": 58,
+            "worn-white-painted-concrete": 186
+          },
+          "bounds_m": [
+            [
+              -9.7215,
+              -10.31,
+              -0.0
+            ],
+            [
+              10.9303,
+              9.21,
+              11.163
+            ]
+          ],
+          "size_studs": [
+            73.756,
+            69.714,
+            39.868
+          ],
+          "sha256": "f20037db6d5b594e042a160d76413b68b2e30e643192065c065b24e733507f69"
+        },
+        {
+          "file": "industrial/IN01_Mullae/IN01_Mullae_LOD2.fbx",
+          "triangles": 568,
+          "meshes": {
+            "aged-red-brick": 190,
+            "dark-metal-cladding": 192,
+            "industrial-corrugated-metal_35768C": 128,
+            "rain-marked-glass_7399A9": 58
+          },
+          "bounds_m": [
+            [
+              -9.7215,
+              -10.31,
+              -0.0
+            ],
+            [
+              10.9303,
+              9.21,
+              11.163
+            ]
+          ],
+          "size_studs": [
+            73.756,
+            69.714,
+            39.868
+          ],
+          "sha256": "9d9cb2845bcfd1b98283d3476f5d8a41fb3e9781b40b6b975b409c486d81b838"
+        }
+      ],
+      "linkedCopies": 14
+    },
+    {
+      "id": "IN02",
+      "category": "industrial",
+      "name": "Guro",
+      "parcel_m": [
+        27,
+        21
+      ],
+      "floors": 2,
+      "source": "industrial/IN02_Guro/IN02_Guro.blend",
+      "preview": "previews/IN02_Guro.png",
+      "lods": [
+        {
+          "file": "industrial/IN02_Guro/IN02_Guro_LOD0.fbx",
+          "triangles": 2932,
+          "meshes": {
+            "aged-rooftop-concrete": 10,
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 1142,
+            "dark-metal-cladding_85868D": 34,
+            "dark-stained-concrete": 10,
+            "faded-blue-exterior-paint": 36,
+            "galvanized-steel": 592,
+            "hazard-stripe-paint": 96,
+            "industrial-corrugated-metal": 18,
+            "industrial-corrugated-metal_35768C": 48,
+            "interlocking-shutter": 20,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 224,
+            "opal-acrylic": 324,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 94,
+            "rain-marked-glass_566577": 52,
+            "rain-marked-glass_7399A9": 170,
+            "utility-access-panel": 10,
+            "worn-white-painted-concrete": 22,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -14.035,
+              -12.03,
+              -0.0
+            ],
+            [
+              14.286,
+              11.21,
+              10.488
+            ]
+          ],
+          "size_studs": [
+            101.146,
+            83.0,
+            37.457
+          ],
+          "sha256": "f76e3c91fa35dfe1290387d0c56e821ace13052e82ef2f0e3d1a3d3c53727427"
+        },
+        {
+          "file": "industrial/IN02_Guro/IN02_Guro_LOD1.fbx",
+          "triangles": 1251,
+          "meshes": {
+            "dark-metal-cladding": 408,
+            "faded-blue-exterior-paint": 36,
+            "industrial-corrugated-metal": 18,
+            "industrial-corrugated-metal_35768C": 48,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 10,
+            "rain-marked-glass_7399A9": 34,
+            "worn-white-painted-concrete": 683,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -14.012,
+              -11.81,
+              -0.0
+            ],
+            [
+              14.283,
+              10.675,
+              10.41
+            ]
+          ],
+          "size_studs": [
+            101.054,
+            80.304,
+            37.179
+          ],
+          "sha256": "4fb99384c0af2517c1384cbf65d814dfc18731a3222e2a98f52d490859cb976f"
+        },
+        {
+          "file": "industrial/IN02_Guro/IN02_Guro_LOD2.fbx",
+          "triangles": 320,
+          "meshes": {
+            "dark-metal-cladding": 162,
+            "faded-blue-exterior-paint": 52,
+            "industrial-corrugated-metal": 66,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 36
+          },
+          "bounds_m": [
+            [
+              -13.623,
+              -11.81,
+              -0.0
+            ],
+            [
+              13.7215,
+              10.675,
+              9.426
+            ]
+          ],
+          "size_studs": [
+            97.659,
+            80.304,
+            33.664
+          ],
+          "sha256": "066ca46b4b2a37ad5638bf207a28814df62524424ba1cff6f4023acee516ed34"
+        }
+      ],
+      "linkedCopies": 19
+    },
+    {
+      "id": "IN03",
+      "category": "industrial",
+      "name": "Seongsu",
+      "parcel_m": [
+        16,
+        23
+      ],
+      "floors": 2,
+      "source": "industrial/IN03_Seongsu/IN03_Seongsu.blend",
+      "preview": "previews/IN03_Seongsu.png",
+      "lods": [
+        {
+          "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD0.fbx",
+          "triangles": 2919,
+          "meshes": {
+            "aged-red-brick": 14,
+            "aged-rooftop-concrete": 10,
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 1326,
+            "dark-metal-cladding_85868D": 66,
+            "dark-stained-concrete": 44,
+            "galvanized-steel": 412,
+            "hazard-stripe-paint": 48,
+            "industrial-corrugated-metal_9D4737": 102,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 140,
+            "opal-acrylic": 345,
+            "perforated-shutter": 10,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 94,
+            "rain-marked-glass_566577": 52,
+            "rain-marked-glass_7399A9": 206,
+            "utility-access-panel": 8,
+            "weathered-gray-concrete": 10,
+            "worn-white-painted-concrete": 12
+          },
+          "bounds_m": [
+            [
+              -8.535,
+              -13.03,
+              -0.0
+            ],
+            [
+              9.4303,
+              12.21,
+              11.063
+            ]
+          ],
+          "size_studs": [
+            64.162,
+            90.143,
+            39.511
+          ],
+          "sha256": "7a9033c0020654eff4a7d50f915cd029def6e08f31657df4284c49af0f8d9d3c"
+        },
+        {
+          "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD1.fbx",
+          "triangles": 1113,
+          "meshes": {
+            "aged-red-brick": 14,
+            "dark-metal-cladding": 460,
+            "industrial-corrugated-metal_9D4737": 102,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 10,
+            "rain-marked-glass_7399A9": 50,
+            "worn-white-painted-concrete": 473
+          },
+          "bounds_m": [
+            [
+              -8.512,
+              -12.81,
+              -0.0
+            ],
+            [
+              9.4303,
+              11.675,
+              11.063
+            ]
+          ],
+          "size_studs": [
+            64.08,
+            87.446,
+            39.511
+          ],
+          "sha256": "20b8f63e249249e1bb23ba7ea19ed56d7bddf9d9ade57030754a612d89146e8c"
+        },
+        {
+          "file": "industrial/IN03_Seongsu/IN03_Seongsu_LOD2.fbx",
+          "triangles": 540,
+          "meshes": {
+            "aged-red-brick": 116,
+            "dark-metal-cladding": 368,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 52
+          },
+          "bounds_m": [
+            [
+              -8.123,
+              -12.81,
+              -0.0
+            ],
+            [
+              9.4303,
+              11.675,
+              11.063
+            ]
+          ],
+          "size_studs": [
+            62.69,
+            87.446,
+            39.511
+          ],
+          "sha256": "21a1c7263450a8bd0e109fde349839050a54a8cc96fc08dfd2a51977a0e2a820"
+        }
+      ],
+      "linkedCopies": 22
+    },
+    {
+      "id": "IN04",
+      "category": "industrial",
+      "name": "Doksan",
+      "parcel_m": [
+        22,
+        14
+      ],
+      "floors": 3,
+      "source": "industrial/IN04_Doksan/IN04_Doksan.blend",
+      "preview": "previews/IN04_Doksan.png",
+      "lods": [
+        {
+          "file": "industrial/IN04_Doksan/IN04_Doksan_LOD0.fbx",
+          "triangles": 4254,
+          "meshes": {
+            "condenser-fan-guard": 12,
+            "dark-metal-cladding": 2342,
+            "dark-metal-cladding_85868D": 98,
+            "dark-stained-concrete": 78,
+            "galvanized-steel": 294,
+            "hazard-stripe-paint": 144,
+            "industrial-corrugated-metal_35768C": 60,
+            "industrial-corrugated-metal_9D4737": 204,
+            "interlocking-shutter": 30,
+            "jade-polyurethane": 10,
+            "louvered-ac-casing": 36,
+            "opal-acrylic": 372,
+            "pressed-steel-door": 6,
+            "pvc-socket-pipe": 88,
+            "rain-marked-glass_566577": 98,
+            "rain-marked-glass_7399A9": 292,
+            "utility-access-panel": 16,
+            "weathered-gray-concrete": 50,
+            "worn-white-painted-concrete": 14,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -11.2215,
+              -8.31,
+              -0.0
+            ],
+            [
+              12.4303,
+              7.71,
+              16.1
+            ]
+          ],
+          "size_studs": [
+            84.471,
+            57.214,
+            57.5
+          ],
+          "sha256": "ba6fe8d19b473092928e856f2fc40ba46a1b5963e1c1354930aaf956068ae494"
+        },
+        {
+          "file": "industrial/IN04_Doksan/IN04_Doksan_LOD1.fbx",
+          "triangles": 1168,
+          "meshes": {
+            "dark-metal-cladding": 508,
+            "industrial-corrugated-metal_35768C": 60,
+            "industrial-corrugated-metal_9D4737": 204,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_7399A9": 62,
+            "weathered-gray-concrete": 50,
+            "worn-white-painted-concrete": 264,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -11.2215,
+              -8.31,
+              -0.0
+            ],
+            [
+              12.4303,
+              7.17,
+              15.663
+            ]
+          ],
+          "size_studs": [
+            84.471,
+            55.286,
+            55.939
+          ],
+          "sha256": "6ab921e27fd485238cdc5c5e0a3e70d85952d0682cc039a08b016701f2bcc058"
+        },
+        {
+          "file": "industrial/IN04_Doksan/IN04_Doksan_LOD2.fbx",
+          "triangles": 856,
+          "meshes": {
+            "dark-metal-cladding": 358,
+            "industrial-corrugated-metal_35768C": 172,
+            "jade-polyurethane": 10,
+            "rain-marked-glass_7399A9": 62,
+            "weathered-gray-concrete": 254
+          },
+          "bounds_m": [
+            [
+              -11.2215,
+              -8.31,
+              -0.0
+            ],
+            [
+              12.4303,
+              7.17,
+              15.663
+            ]
+          ],
+          "size_studs": [
+            84.471,
+            55.286,
+            55.939
+          ],
+          "sha256": "5293470028c14c4cd16264e2e7afc7645d6586fdcadb2510ed4c283c3e703feb"
+        }
+      ],
+      "linkedCopies": 35
+    },
+    {
+      "id": "IN05",
+      "category": "industrial",
+      "name": "Garak",
+      "parcel_m": [
+        25,
+        17
+      ],
+      "floors": 1,
+      "source": "industrial/IN05_Garak/IN05_Garak.blend",
+      "preview": "previews/IN05_Garak.png",
+      "lods": [
+        {
+          "file": "industrial/IN05_Garak/IN05_Garak_LOD0.fbx",
+          "triangles": 3262,
+          "meshes": {
+            "aged-rooftop-concrete": 10,
+            "condenser-fan-guard": 22,
+            "dark-metal-cladding": 1102,
+            "dark-metal-cladding_85868D": 152,
+            "dark-stained-concrete": 10,
+            "galvanized-steel": 886,
+            "hazard-stripe-paint": 192,
+            "industrial-corrugated-metal_35768C": 10,
+            "louvered-ac-casing": 44,
+            "mineral-cap-sheet": 10,
+            "opal-acrylic": 348,
+            "perforated-shutter": 40,
+            "pressed-steel-door": 4,
+            "pvc-socket-pipe": 88,
+            "rain-marked-glass_566577": 36,
+            "rain-marked-glass_7399A9": 180,
+            "utility-access-panel": 16,
+            "worn-white-painted-concrete": 102,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -12.747,
+              -11.313,
+              -0.0
+            ],
+            [
+              13.286,
+              9.21,
+              8.994
+            ]
+          ],
+          "size_studs": [
+            92.975,
+            73.296,
+            32.121
+          ],
+          "sha256": "25ab4092e334ee52b92883e6b3c79c84f256f1ffec4ba70b071defe540bbb915"
+        },
+        {
+          "file": "industrial/IN05_Garak/IN05_Garak_LOD1.fbx",
+          "triangles": 1066,
+          "meshes": {
+            "dark-metal-cladding": 754,
+            "industrial-corrugated-metal_35768C": 10,
+            "rain-marked-glass_7399A9": 30,
+            "worn-white-painted-concrete": 262,
+            "woven-sign-vinyl_294765": 10
+          },
+          "bounds_m": [
+            [
+              -12.7215,
+              -11.313,
+              -0.0
+            ],
+            [
+              13.283,
+              8.687,
+              8.994
+            ]
+          ],
+          "size_studs": [
+            92.873,
+            71.429,
+            32.121
+          ],
+          "sha256": "545ac1d87800883c4dc5cbe847ecb3c2d0dbbbc774d21e3a7b3fe6395b8ff9df"
+        },
+        {
+          "file": "industrial/IN05_Garak/IN05_Garak_LOD2.fbx",
+          "triangles": 366,
+          "meshes": {
+            "dark-metal-cladding": 282,
+            "industrial-corrugated-metal_35768C": 10,
+            "rain-marked-glass_7399A9": 30,
+            "worn-white-painted-concrete": 44
+          },
+          "bounds_m": [
+            [
+              -12.7215,
+              -11.313,
+              -0.0
+            ],
+            [
+              12.7215,
+              8.687,
+              6.663
+            ]
+          ],
+          "size_studs": [
+            90.868,
+            71.429,
+            23.796
+          ],
+          "sha256": "e35528a33214749c24bc936b79347f732d49feb072d644f7a060840f7b2cd881"
+        }
+      ],
+      "linkedCopies": 15
+    },
+    {
+      "id": "IN06",
+      "category": "industrial",
+      "name": "Changsin",
+      "parcel_m": [
+        13,
+        16
+      ],
+      "floors": 2,
+      "source": "industrial/IN06_Changsin/IN06_Changsin.blend",
+      "preview": "previews/IN06_Changsin.png",
+      "lods": [
+        {
+          "file": "industrial/IN06_Changsin/IN06_Changsin_LOD0.fbx",
+          "triangles": 2553,
+          "meshes": {
+            "aged-red-brick": 10,
+            "aged-rooftop-concrete": 10,
+            "condenser-fan-guard": 6,
+            "dark-metal-cladding": 1002,
+            "dark-metal-cladding_85868D": 56,
+            "dark-stained-concrete": 44,
+            "dirty-beige-plaster": 14,
+            "galvanized-steel": 412,
+            "hazard-stripe-paint": 48,
+            "industrial-corrugated-metal_9D4737": 150,
+            "interlocking-shutter": 10,
+            "jade-polyurethane": 4,
+            "louvered-ac-casing": 140,
+            "opal-acrylic": 393,
+            "pressed-steel-door": 10,
+            "pvc-socket-pipe": 94,
+            "rain-marked-glass_566577": 30,
+            "rain-marked-glass_7399A9": 100,
+            "utility-access-panel": 8,
+            "worn-white-painted-concrete": 12
+          },
+          "bounds_m": [
+            [
+              -7.035,
+              -9.53,
+              -0.0
+            ],
+            [
+              7.9303,
+              8.71,
+              10.363
+            ]
+          ],
+          "size_studs": [
+            53.447,
+            65.143,
+            37.011
+          ],
+          "sha256": "eb7aae47f8a7a1421a5af4a5d437ffb1df7cd2e755673dc9b5ad08359b31da66"
+        },
+        {
+          "file": "industrial/IN06_Changsin/IN06_Changsin_LOD1.fbx",
+          "triangles": 1027,
+          "meshes": {
+            "aged-red-brick": 10,
+            "dark-metal-cladding": 336,
+            "dirty-beige-plaster": 14,
+            "industrial-corrugated-metal_9D4737": 150,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_566577": 10,
+            "rain-marked-glass_7399A9": 30,
+            "worn-white-painted-concrete": 473
+          },
+          "bounds_m": [
+            [
+              -7.012,
+              -9.31,
+              -0.0
+            ],
+            [
+              7.9303,
+              8.175,
+              10.363
+            ]
+          ],
+          "size_studs": [
+            53.365,
+            62.446,
+            37.011
+          ],
+          "sha256": "41ce8e0cd81a0bbc6ba920ef4f41c1619f8717562584a3ea0e3aef15ee975061"
+        },
+        {
+          "file": "industrial/IN06_Changsin/IN06_Changsin_LOD2.fbx",
+          "triangles": 454,
+          "meshes": {
+            "dark-metal-cladding": 194,
+            "dirty-beige-plaster": 24,
+            "industrial-corrugated-metal_9D4737": 200,
+            "jade-polyurethane": 4,
+            "rain-marked-glass_7399A9": 32
+          },
+          "bounds_m": [
+            [
+              -6.623,
+              -9.31,
+              -0.0
+            ],
+            [
+              7.9303,
+              8.175,
+              10.363
+            ]
+          ],
+          "size_studs": [
+            51.976,
+            62.446,
+            37.011
+          ],
+          "sha256": "3b4e9402b9251edf9940c9537de28a52b745fc36e84be4cee454342345af5fd0"
+        }
+      ],
+      "linkedCopies": 13
+    }
+  ]
+}

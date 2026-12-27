@@ -1,0 +1,122 @@
+{
+  "id": "MX08",
+  "category": "mixed-use",
+  "name": "Mullae",
+  "parcel_m": [
+    17,
+    9.5
+  ],
+  "floors": 3,
+  "source": "mixed-use/MX08_Mullae/MX08_Mullae.blend",
+  "preview": "previews/MX08_Mullae.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD0.fbx",
+      "triangles": 3258,
+      "meshes": {
+        "aged-red-brick": 70,
+        "condenser-fan-guard": 10,
+        "dark-metal-cladding": 842,
+        "dark-metal-cladding_85868D": 438,
+        "dark-stained-concrete": 13,
+        "galvanized-steel": 386,
+        "interlocking-shutter": 10,
+        "jade-polyurethane": 13,
+        "opal-acrylic": 452,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 94,
+        "rain-marked-glass_566577": 148,
+        "rain-marked-glass_7399A9": 24,
+        "rain-marked-glass_94ADB1": 40,
+        "striped-market-canvas": 22,
+        "utility-access-panel": 8,
+        "weathered-gray-concrete": 142,
+        "worn-white-painted-concrete": 494,
+        "woven-sign-vinyl_C03926": 14,
+        "woven-sign-vinyl_FFAF31": 34
+      },
+      "bounds_m": [
+        [
+          -8.664,
+          -5.9515,
+          -0.0
+        ],
+        [
+          9.21,
+          4.914,
+          15.34
+        ]
+      ],
+      "size_studs": [
+        63.836,
+        38.805,
+        54.786
+      ],
+      "sha256": "a82f1b90c9c3b85b20da6c9341be78de065f62726e3277a0a8e1ef04e5cbfc00"
+    },
+    {
+      "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD1.fbx",
+      "triangles": 1061,
+      "meshes": {
+        "aged-red-brick": 70,
+        "dark-metal-cladding": 353,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_566577": 96,
+        "rain-marked-glass_7399A9": 48,
+        "striped-market-canvas": 22,
+        "weathered-gray-concrete": 142,
+        "worn-white-painted-concrete": 275,
+        "woven-sign-vinyl_C03926": 10,
+        "woven-sign-vinyl_FFAF31": 32
+      },
+      "bounds_m": [
+        [
+          -8.6427,
+          -5.9515,
+          -0.0
+        ],
+        [
+          8.6722,
+          4.8927,
+          12.659
+        ]
+      ],
+      "size_studs": [
+        61.839,
+        38.729,
+        45.211
+      ],
+      "sha256": "970255291be5d7b57f93b27dab18ad1c0973f147d719176b8d27ffcfae508451"
+    },
+    {
+      "file": "mixed-use/MX08_Mullae/MX08_Mullae_LOD2.fbx",
+      "triangles": 440,
+      "meshes": {
+        "aged-red-brick": 70,
+        "dark-metal-cladding": 149,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_7399A9": 64,
+        "weathered-gray-concrete": 144
+      },
+      "bounds_m": [
+        [
+          -8.622,
+          -5.068,
+          -0.0
+        ],
+        [
+          8.642,
+          4.872,
+          12.659
+        ]
+      ],
+      "size_studs": [
+        61.657,
+        35.5,
+        45.211
+      ],
+      "sha256": "0720079aa32bf4ba754e4ffeaeb2cbcc1f5bee2c6dd603cc4a8e8bede750f1d4"
+    }
+  ],
+  "linkedCopies": 21
+}

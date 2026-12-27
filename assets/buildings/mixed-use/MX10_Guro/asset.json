@@ -1,0 +1,120 @@
+{
+  "id": "MX10",
+  "category": "mixed-use",
+  "name": "Guro",
+  "parcel_m": [
+    14,
+    15
+  ],
+  "floors": 5,
+  "source": "mixed-use/MX10_Guro/MX10_Guro.blend",
+  "preview": "previews/MX10_Guro.png",
+  "lods": [
+    {
+      "file": "mixed-use/MX10_Guro/MX10_Guro_LOD0.fbx",
+      "triangles": 4438,
+      "meshes": {
+        "condenser-fan-guard": 12,
+        "dark-metal-cladding": 1000,
+        "dark-metal-cladding_85868D": 90,
+        "dark-stained-concrete": 13,
+        "dirty-beige-plaster": 234,
+        "galvanized-steel": 342,
+        "jade-polyurethane": 13,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 416,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 122,
+        "rain-marked-glass_566577": 238,
+        "rain-marked-glass_7399A9": 84,
+        "rain-marked-glass_94ADB1": 22,
+        "utility-access-panel": 8,
+        "worn-white-painted-concrete": 1754,
+        "woven-sign-vinyl_294765": 24,
+        "woven-sign-vinyl_C03926": 34,
+        "woven-sign-vinyl_FFAF31": 12
+      },
+      "bounds_m": [
+        [
+          -7.164,
+          -8.7015,
+          -0.0
+        ],
+        [
+          7.71,
+          7.664,
+          21.26
+        ]
+      ],
+      "size_studs": [
+        53.121,
+        58.448,
+        75.929
+      ],
+      "sha256": "a3ccc119459fdd1273fe611066b05e185a705bcaffa41ba137bf6d0fd0bec07f"
+    },
+    {
+      "file": "mixed-use/MX10_Guro/MX10_Guro_LOD1.fbx",
+      "triangles": 1303,
+      "meshes": {
+        "dark-metal-cladding": 243,
+        "dirty-beige-plaster": 234,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_566577": 172,
+        "rain-marked-glass_7399A9": 136,
+        "worn-white-painted-concrete": 441,
+        "woven-sign-vinyl_294765": 22,
+        "woven-sign-vinyl_C03926": 32,
+        "woven-sign-vinyl_FFAF31": 10
+      },
+      "bounds_m": [
+        [
+          -7.1427,
+          -8.7015,
+          -0.0
+        ],
+        [
+          7.1722,
+          7.6427,
+          18.579
+        ]
+      ],
+      "size_studs": [
+        51.125,
+        58.372,
+        66.354
+      ],
+      "sha256": "f392cb95757a2f3ae958654695b6912083bc4e87529a602d51bf627a1829461b"
+    },
+    {
+      "file": "mixed-use/MX10_Guro/MX10_Guro_LOD2.fbx",
+      "triangles": 720,
+      "meshes": {
+        "dark-metal-cladding": 109,
+        "dirty-beige-plaster": 234,
+        "jade-polyurethane": 13,
+        "rain-marked-glass_7399A9": 132,
+        "worn-white-painted-concrete": 232
+      },
+      "bounds_m": [
+        [
+          -7.122,
+          -8.077,
+          -0.0
+        ],
+        [
+          7.142,
+          7.622,
+          18.579
+        ]
+      ],
+      "size_studs": [
+        50.943,
+        56.068,
+        66.354
+      ],
+      "sha256": "d2007b724ce4526d62f2a53084baaf241a629d443316d607bedb728c06ab1564"
+    }
+  ],
+  "linkedCopies": 48
+}

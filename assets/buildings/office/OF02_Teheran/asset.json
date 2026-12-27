@@ -1,0 +1,111 @@
+{
+  "id": "OF02",
+  "category": "office",
+  "name": "Teheran",
+  "parcel_m": [
+    16,
+    19
+  ],
+  "floors": 13,
+  "source": "office/OF02_Teheran/OF02_Teheran.blend",
+  "preview": "previews/OF02_Teheran.png",
+  "lods": [
+    {
+      "file": "office/OF02_Teheran/OF02_Teheran_LOD0.fbx",
+      "triangles": 3897,
+      "meshes": {
+        "condenser-fan-guard": 14,
+        "dark-metal-cladding": 1854,
+        "dark-metal-cladding_85868D": 50,
+        "galvanized-steel": 306,
+        "jade-polyurethane": 6,
+        "louvered-ac-casing": 16,
+        "opal-acrylic": 261,
+        "pressed-steel-door": 4,
+        "pvc-socket-pipe": 106,
+        "rain-marked-glass_566577": 352,
+        "rain-marked-glass_94ADB1": 68,
+        "utility-access-panel": 10,
+        "water-tank-cassette": 10,
+        "weathered-stone-facade": 790,
+        "worn-white-painted-concrete": 50
+      },
+      "bounds_m": [
+        [
+          -8.386,
+          -11.99,
+          -0.0
+        ],
+        [
+          9.385,
+          10.21,
+          54.848
+        ]
+      ],
+      "size_studs": [
+        63.468,
+        79.286,
+        195.886
+      ],
+      "sha256": "80ea845e3fa41625edff0b284bde4b603ce1337a6c062bf5941459ec245b0aae"
+    },
+    {
+      "file": "office/OF02_Teheran/OF02_Teheran_LOD1.fbx",
+      "triangles": 1379,
+      "meshes": {
+        "dark-metal-cladding": 312,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_566577": 58,
+        "weathered-stone-facade": 890,
+        "worn-white-painted-concrete": 113
+      },
+      "bounds_m": [
+        [
+          -8.321,
+          -11.99,
+          -0.0
+        ],
+        [
+          9.385,
+          10.012,
+          53.951
+        ]
+      ],
+      "size_studs": [
+        63.236,
+        78.579,
+        192.682
+      ],
+      "sha256": "ee588c1e03b5794c370663d75c9bd718993ffa038c177d58c8442a3a23d70c36"
+    },
+    {
+      "file": "office/OF02_Teheran/OF02_Teheran_LOD2.fbx",
+      "triangles": 342,
+      "meshes": {
+        "dark-metal-cladding": 82,
+        "jade-polyurethane": 6,
+        "rain-marked-glass_7399A9": 56,
+        "weathered-stone-facade": 198
+      },
+      "bounds_m": [
+        [
+          -8.24,
+          -9.77,
+          -0.0
+        ],
+        [
+          9.385,
+          9.74,
+          52.167
+        ]
+      ],
+      "size_studs": [
+        62.946,
+        69.679,
+        186.311
+      ],
+      "sha256": "975d25add52c34f309ae021ef97142bdd633e651b37a3c4e26a26ac074433da6"
+    }
+  ],
+  "linkedCopies": 43
+}

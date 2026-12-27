@@ -1,0 +1,112 @@
+{
+  "id": "RS07",
+  "category": "residential",
+  "name": "Dunchon",
+  "parcel_m": [
+    15,
+    13
+  ],
+  "floors": 9,
+  "source": "residential/RS07_Dunchon/RS07_Dunchon.blend",
+  "preview": "previews/RS07_Dunchon.png",
+  "lods": [
+    {
+      "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD0.fbx",
+      "triangles": 3810,
+      "meshes": {
+        "condenser-fan-guard": 40,
+        "dark-metal-cladding": 852,
+        "galvanized-steel": 90,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 16,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 66,
+        "rain-marked-glass_566577": 194,
+        "rain-marked-glass_7399A9": 168,
+        "rain-marked-glass_94ADB1": 240,
+        "utility-access-panel": 6,
+        "weathered-gray-concrete": 10,
+        "weathered-stone-facade": 190,
+        "worn-white-painted-concrete": 1924
+      },
+      "bounds_m": [
+        [
+          -7.664,
+          -8.053,
+          -0.0
+        ],
+        [
+          7.695,
+          7.835,
+          32.21
+        ]
+      ],
+      "size_studs": [
+        54.854,
+        56.743,
+        115.036
+      ],
+      "sha256": "778256570c50504b2e0d1d6663795555263bca965289f6a91635e667ed9c3deb"
+    },
+    {
+      "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD1.fbx",
+      "triangles": 1389,
+      "meshes": {
+        "dark-metal-cladding": 186,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 146,
+        "rain-marked-glass_7399A9": 264,
+        "weathered-stone-facade": 190,
+        "worn-white-painted-concrete": 599
+      },
+      "bounds_m": [
+        [
+          -7.6427,
+          -8.053,
+          -0.0
+        ],
+        [
+          7.6427,
+          7.835,
+          29.529
+        ]
+      ],
+      "size_studs": [
+        54.591,
+        56.743,
+        105.461
+      ],
+      "sha256": "6102df3c853ac4f5f3096833696cb0723b94b3891d16920b8b32bded80299a05"
+    },
+    {
+      "file": "residential/RS07_Dunchon/RS07_Dunchon_LOD2.fbx",
+      "triangles": 918,
+      "meshes": {
+        "dark-metal-cladding": 50,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 140,
+        "weathered-stone-facade": 190,
+        "worn-white-painted-concrete": 534
+      },
+      "bounds_m": [
+        [
+          -7.622,
+          -8.053,
+          -0.0
+        ],
+        [
+          7.622,
+          7.835,
+          29.529
+        ]
+      ],
+      "size_studs": [
+        54.443,
+        56.743,
+        105.461
+      ],
+      "sha256": "c600ea211c2fb5f86e05d03a8592b707ec464718657e50827b2d57c05978e99d"
+    }
+  ],
+  "linkedCopies": 67
+}

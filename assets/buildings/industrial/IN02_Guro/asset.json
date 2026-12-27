@@ -1,0 +1,122 @@
+{
+  "id": "IN02",
+  "category": "industrial",
+  "name": "Guro",
+  "parcel_m": [
+    27,
+    21
+  ],
+  "floors": 2,
+  "source": "industrial/IN02_Guro/IN02_Guro.blend",
+  "preview": "previews/IN02_Guro.png",
+  "lods": [
+    {
+      "file": "industrial/IN02_Guro/IN02_Guro_LOD0.fbx",
+      "triangles": 2932,
+      "meshes": {
+        "aged-rooftop-concrete": 10,
+        "condenser-fan-guard": 6,
+        "dark-metal-cladding": 1142,
+        "dark-metal-cladding_85868D": 34,
+        "dark-stained-concrete": 10,
+        "faded-blue-exterior-paint": 36,
+        "galvanized-steel": 592,
+        "hazard-stripe-paint": 96,
+        "industrial-corrugated-metal": 18,
+        "industrial-corrugated-metal_35768C": 48,
+        "interlocking-shutter": 20,
+        "jade-polyurethane": 4,
+        "louvered-ac-casing": 224,
+        "opal-acrylic": 324,
+        "pressed-steel-door": 10,
+        "pvc-socket-pipe": 94,
+        "rain-marked-glass_566577": 52,
+        "rain-marked-glass_7399A9": 170,
+        "utility-access-panel": 10,
+        "worn-white-painted-concrete": 22,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -14.035,
+          -12.03,
+          -0.0
+        ],
+        [
+          14.286,
+          11.21,
+          10.488
+        ]
+      ],
+      "size_studs": [
+        101.146,
+        83.0,
+        37.457
+      ],
+      "sha256": "f76e3c91fa35dfe1290387d0c56e821ace13052e82ef2f0e3d1a3d3c53727427"
+    },
+    {
+      "file": "industrial/IN02_Guro/IN02_Guro_LOD1.fbx",
+      "triangles": 1251,
+      "meshes": {
+        "dark-metal-cladding": 408,
+        "faded-blue-exterior-paint": 36,
+        "industrial-corrugated-metal": 18,
+        "industrial-corrugated-metal_35768C": 48,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_566577": 10,
+        "rain-marked-glass_7399A9": 34,
+        "worn-white-painted-concrete": 683,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -14.012,
+          -11.81,
+          -0.0
+        ],
+        [
+          14.283,
+          10.675,
+          10.41
+        ]
+      ],
+      "size_studs": [
+        101.054,
+        80.304,
+        37.179
+      ],
+      "sha256": "4fb99384c0af2517c1384cbf65d814dfc18731a3222e2a98f52d490859cb976f"
+    },
+    {
+      "file": "industrial/IN02_Guro/IN02_Guro_LOD2.fbx",
+      "triangles": 320,
+      "meshes": {
+        "dark-metal-cladding": 162,
+        "faded-blue-exterior-paint": 52,
+        "industrial-corrugated-metal": 66,
+        "jade-polyurethane": 4,
+        "rain-marked-glass_7399A9": 36
+      },
+      "bounds_m": [
+        [
+          -13.623,
+          -11.81,
+          -0.0
+        ],
+        [
+          13.7215,
+          10.675,
+          9.426
+        ]
+      ],
+      "size_studs": [
+        97.659,
+        80.304,
+        33.664
+      ],
+      "sha256": "066ca46b4b2a37ad5638bf207a28814df62524424ba1cff6f4023acee516ed34"
+    }
+  ],
+  "linkedCopies": 19
+}

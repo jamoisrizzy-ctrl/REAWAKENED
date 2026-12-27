@@ -1,0 +1,120 @@
+{
+  "id": "IN04",
+  "category": "industrial",
+  "name": "Doksan",
+  "parcel_m": [
+    22,
+    14
+  ],
+  "floors": 3,
+  "source": "industrial/IN04_Doksan/IN04_Doksan.blend",
+  "preview": "previews/IN04_Doksan.png",
+  "lods": [
+    {
+      "file": "industrial/IN04_Doksan/IN04_Doksan_LOD0.fbx",
+      "triangles": 4254,
+      "meshes": {
+        "condenser-fan-guard": 12,
+        "dark-metal-cladding": 2342,
+        "dark-metal-cladding_85868D": 98,
+        "dark-stained-concrete": 78,
+        "galvanized-steel": 294,
+        "hazard-stripe-paint": 144,
+        "industrial-corrugated-metal_35768C": 60,
+        "industrial-corrugated-metal_9D4737": 204,
+        "interlocking-shutter": 30,
+        "jade-polyurethane": 10,
+        "louvered-ac-casing": 36,
+        "opal-acrylic": 372,
+        "pressed-steel-door": 6,
+        "pvc-socket-pipe": 88,
+        "rain-marked-glass_566577": 98,
+        "rain-marked-glass_7399A9": 292,
+        "utility-access-panel": 16,
+        "weathered-gray-concrete": 50,
+        "worn-white-painted-concrete": 14,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -11.2215,
+          -8.31,
+          -0.0
+        ],
+        [
+          12.4303,
+          7.71,
+          16.1
+        ]
+      ],
+      "size_studs": [
+        84.471,
+        57.214,
+        57.5
+      ],
+      "sha256": "ba6fe8d19b473092928e856f2fc40ba46a1b5963e1c1354930aaf956068ae494"
+    },
+    {
+      "file": "industrial/IN04_Doksan/IN04_Doksan_LOD1.fbx",
+      "triangles": 1168,
+      "meshes": {
+        "dark-metal-cladding": 508,
+        "industrial-corrugated-metal_35768C": 60,
+        "industrial-corrugated-metal_9D4737": 204,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_7399A9": 62,
+        "weathered-gray-concrete": 50,
+        "worn-white-painted-concrete": 264,
+        "woven-sign-vinyl_294765": 10
+      },
+      "bounds_m": [
+        [
+          -11.2215,
+          -8.31,
+          -0.0
+        ],
+        [
+          12.4303,
+          7.17,
+          15.663
+        ]
+      ],
+      "size_studs": [
+        84.471,
+        55.286,
+        55.939
+      ],
+      "sha256": "6ab921e27fd485238cdc5c5e0a3e70d85952d0682cc039a08b016701f2bcc058"
+    },
+    {
+      "file": "industrial/IN04_Doksan/IN04_Doksan_LOD2.fbx",
+      "triangles": 856,
+      "meshes": {
+        "dark-metal-cladding": 358,
+        "industrial-corrugated-metal_35768C": 172,
+        "jade-polyurethane": 10,
+        "rain-marked-glass_7399A9": 62,
+        "weathered-gray-concrete": 254
+      },
+      "bounds_m": [
+        [
+          -11.2215,
+          -8.31,
+          -0.0
+        ],
+        [
+          12.4303,
+          7.17,
+          15.663
+        ]
+      ],
+      "size_studs": [
+        84.471,
+        55.286,
+        55.939
+      ],
+      "sha256": "5293470028c14c4cd16264e2e7afc7645d6586fdcadb2510ed4c283c3e703feb"
+    }
+  ],
+  "linkedCopies": 35
+}
