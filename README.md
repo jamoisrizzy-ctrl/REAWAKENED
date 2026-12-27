@@ -1,1 +1,21 @@
 # REAWAKENED
+
+Performance-first Roblox action RPG inspired by hunter-and-dungeon fantasy.
+
+## Art direction
+- Realistic, weathered modern Seoul-inspired city environments and cinematic lighting
+- R6 player characters; custom creature bosses and select R6 humanoid bosses
+- Reusable modular architecture, efficient materials and scalable effects
+- Mobile-first performance profiling without sacrificing PC visuals
+
+## Asset library
+- `assets/materials/city/` — 256×256 shared urban PBR materials
+- `assets/models/city/` — modular buildings and props
+- `assets/models/dungeons/` — dungeon and gate meshes
+- `assets/models/bosses/` — creature and humanoid bosses
+- `assets/models/equipment/` — weapons and hunter gear
+- `assets/animations/` — R6 and boss animation sources
+- `assets/vfx/` — combat and environmental effects
+- `docs/` — standards and asset manifests
+
+See [city material specification](docs/city-materials.md). Use original or properly licensed assets.
