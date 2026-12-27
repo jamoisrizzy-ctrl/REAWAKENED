@@ -1,0 +1,180 @@
+{
+  "parcel_m": [
+    15,
+    11
+  ],
+  "materials": {
+    "dark-metal-cladding": {
+      "files": [
+        "../../assets/materials/city/dark-metal-cladding/basecolor.png",
+        "../../assets/materials/city/dark-metal-cladding/normal.png",
+        "../../assets/materials/city/dark-metal-cladding/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "rain-marked-glass_566577": {
+      "files": [
+        "../../assets/materials/props/rain-marked-glass/basecolor.png",
+        "../../assets/materials/props/rain-marked-glass/normal.png",
+        "../../assets/materials/props/rain-marked-glass/orm.png"
+      ],
+      "tint": "566577"
+    },
+    "galvanized-steel": {
+      "files": [
+        "../../assets/materials/city/galvanized-steel/basecolor.png",
+        "../../assets/materials/city/galvanized-steel/normal.png",
+        "../../assets/materials/city/galvanized-steel/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "utility-access-panel": {
+      "files": [
+        "../../assets/materials/props/utility-access-panel/basecolor.png",
+        "../../assets/materials/props/utility-access-panel/normal.png",
+        "../../assets/materials/props/utility-access-panel/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "Merchandise": {
+      "files": [
+        "Textures/Merchandise.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "OpalLight": {
+      "files": [
+        "../../assets/materials/props/opal-acrylic/basecolor.png",
+        "../../assets/materials/props/opal-acrylic/normal.png",
+        "../../assets/materials/props/opal-acrylic/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "dark-stained-concrete": {
+      "files": [
+        "../../assets/materials/city/dark-stained-concrete/basecolor.png",
+        "../../assets/materials/city/dark-stained-concrete/normal.png",
+        "../../assets/materials/city/dark-stained-concrete/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "ShopGlass": {
+      "files": [
+        "../../assets/materials/props/rain-marked-glass/basecolor.png",
+        "../../assets/materials/props/rain-marked-glass/normal.png",
+        "../../assets/materials/props/rain-marked-glass/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "StoreGraphics": {
+      "files": [
+        "Textures/StoreGraphics.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "pressed-steel-door": {
+      "files": [
+        "../../assets/materials/props/pressed-steel-door/basecolor.png",
+        "../../assets/materials/props/pressed-steel-door/normal.png",
+        "../../assets/materials/props/pressed-steel-door/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "worn-white-painted-concrete": {
+      "files": [
+        "../../assets/materials/city/worn-white-painted-concrete/basecolor.png",
+        "../../assets/materials/city/worn-white-painted-concrete/normal.png",
+        "../../assets/materials/city/worn-white-painted-concrete/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "condenser-fan-guard": {
+      "files": [
+        "../../assets/materials/props/condenser-fan-guard/basecolor.png",
+        "../../assets/materials/props/condenser-fan-guard/normal.png",
+        "../../assets/materials/props/condenser-fan-guard/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "dark-metal-cladding_85868D": {
+      "files": [
+        "../../assets/materials/city/dark-metal-cladding/basecolor.png",
+        "../../assets/materials/city/dark-metal-cladding/normal.png",
+        "../../assets/materials/city/dark-metal-cladding/orm.png"
+      ],
+      "tint": "85868D"
+    },
+    "pvc-socket-pipe": {
+      "files": [
+        "../../assets/materials/props/pvc-socket-pipe/basecolor.png",
+        "../../assets/materials/props/pvc-socket-pipe/normal.png",
+        "../../assets/materials/props/pvc-socket-pipe/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "weathered-stone-facade": {
+      "files": [
+        "../../assets/materials/city/weathered-stone-facade/basecolor.png",
+        "../../assets/materials/city/weathered-stone-facade/normal.png",
+        "../../assets/materials/city/weathered-stone-facade/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "weathered-gray-concrete": {
+      "files": [
+        "../../assets/materials/city/weathered-gray-concrete/basecolor.png",
+        "../../assets/materials/city/weathered-gray-concrete/normal.png",
+        "../../assets/materials/city/weathered-gray-concrete/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "dirty-ceramic-wall-tiles": {
+      "files": [
+        "../../assets/materials/city/dirty-ceramic-wall-tiles/basecolor.png",
+        "../../assets/materials/city/dirty-ceramic-wall-tiles/normal.png",
+        "../../assets/materials/city/dirty-ceramic-wall-tiles/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "brushed-stainless": {
+      "files": [
+        "../../assets/materials/props/brushed-stainless/basecolor.png",
+        "../../assets/materials/props/brushed-stainless/normal.png",
+        "../../assets/materials/props/brushed-stainless/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "jade-polyurethane": {
+      "files": [
+        "../../assets/materials/props/jade-polyurethane/basecolor.png",
+        "../../assets/materials/props/jade-polyurethane/normal.png",
+        "../../assets/materials/props/jade-polyurethane/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "water-tank-cassette": {
+      "files": [
+        "../../assets/materials/props/water-tank-cassette/basecolor.png",
+        "../../assets/materials/props/water-tank-cassette/normal.png",
+        "../../assets/materials/props/water-tank-cassette/orm.png"
+      ],
+      "tint": "FFFFFF"
+    },
+    "rain-marked-glass_94ADB1": {
+      "files": [
+        "../../assets/materials/props/rain-marked-glass/basecolor.png",
+        "../../assets/materials/props/rain-marked-glass/normal.png",
+        "../../assets/materials/props/rain-marked-glass/orm.png"
+      ],
+      "tint": "94ADB1"
+    },
+    "rain-marked-glass_7399A9": {
+      "files": [
+        "../../assets/materials/props/rain-marked-glass/basecolor.png",
+        "../../assets/materials/props/rain-marked-glass/normal.png",
+        "../../assets/materials/props/rain-marked-glass/orm.png"
+      ],
+      "tint": "7399A9"
+    }
+  }
+}
