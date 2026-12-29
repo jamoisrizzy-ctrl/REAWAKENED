@@ -1,0 +1,1620 @@
+{
+  "metersPerStud": 0.28,
+  "axes": "X right, Y up. GLB display face +Z. R6 looks toward -Z.",
+  "surfaceAppearance": {
+    "Forge256": {
+      "ColorMap": "Textures/Forge256_Color.png",
+      "NormalMap": "Textures/Forge256_Normal.png",
+      "RoughnessMap": "Textures/Forge256_Roughness.png",
+      "MetalnessMap": "Textures/Forge256_Metalness.png"
+    }
+  },
+  "sets": {
+    "F1": {
+      "file": "F1_Longsword.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "F1_Right": {
+          "triangles": 1132,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -1.60527503490448,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.8100000023841858,
+            4.4305500984191895,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.082
+        }
+      },
+      "triangles": 1132,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.81,
+        4.43055,
+        0.23648
+      ]
+    },
+    "F2": {
+      "file": "F2_Battle_axe.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "F2_Right": {
+          "triangles": 1490,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -1.1085000038146973,
+            -0.013350999914109707
+          ],
+          "sizeStuds": [
+            1.559999942779541,
+            4.0970001220703125,
+            0.3120180070400238
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0799
+        }
+      },
+      "triangles": 1490,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.56,
+        4.097,
+        0.312018
+      ]
+    },
+    "F3": {
+      "file": "F3_Gauntlets.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "F3_Left": {
+          "triangles": 1000,
+          "pivotStuds": [
+            1.79,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            0.07625000178813934,
+            0.4449999928474426,
+            -0.021460000425577164
+          ],
+          "sizeStuds": [
+            1.402500033378601,
+            1.8300000429153442,
+            1.2929199934005737
+          ],
+          "mount": {
+            "limb": "Left Arm",
+            "localStuds": [
+              0,
+              -0.535,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "poseArmXZ": [
+              14,
+              -12
+            ]
+          },
+          "cornerClearanceStuds": 0.0212
+        },
+        "F3_Right": {
+          "triangles": 1000,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.07625000178813934,
+            0.4449999928474426,
+            -0.021460000425577164
+          ],
+          "sizeStuds": [
+            1.402500033378601,
+            1.8300000429153442,
+            1.2929199934005737
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -0.535,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "poseArmXZ": [
+              14,
+              12
+            ]
+          },
+          "cornerClearanceStuds": 0.0212
+        }
+      },
+      "triangles": 2000,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        3.04,
+        1.83,
+        1.29292
+      ]
+    },
+    "A1": {
+      "file": "A1_Straight_dagger.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "A1_Right": {
+          "triangles": 856,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.6202250123023987,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.4699999988079071,
+            2.220449924468994,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0667
+        }
+      },
+      "triangles": 856,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.47,
+        2.22045,
+        0.23648
+      ]
+    },
+    "A2": {
+      "file": "A2_Twin_daggers.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "A2_Left": {
+          "triangles": 856,
+          "pivotStuds": [
+            -0.82,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.6202250123023987,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.4699999988079071,
+            2.220449924468994,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Left Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0667
+        },
+        "A2_Right": {
+          "triangles": 856,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.6202250123023987,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.4699999988079071,
+            2.220449924468994,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0667
+        }
+      },
+      "triangles": 1712,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.29,
+        2.22045,
+        0.23648
+      ]
+    },
+    "A3": {
+      "file": "A3_Curved_dagger.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "A3_Right": {
+          "triangles": 912,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.14121100306510925,
+            -0.5765569806098938,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.7524229884147644,
+            2.1331140995025635,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0667
+        }
+      },
+      "triangles": 912,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.752423,
+        2.133114,
+        0.23648
+      ]
+    },
+    "T1": {
+      "file": "T1_Sword_shield.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "T1_Right": {
+          "triangles": 1132,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -1.202299952507019,
+            -0.009239999577403069
+          ],
+          "sizeStuds": [
+            0.8100000023841858,
+            3.6245999336242676,
+            0.2364799976348877
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.082
+        },
+        "T1_Shield": {
+          "triangles": 1300,
+          "pivotStuds": [
+            -1.479,
+            1.043,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.0,
+            -0.40950000286102295
+          ],
+          "sizeStuds": [
+            2.049999952316284,
+            2.049999952316284,
+            0.9769999980926514
+          ],
+          "mount": {
+            "limb": "Left Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.309017,
+                -0.951057
+              ],
+              [
+                -0.0,
+                -0.951057,
+                -0.309017
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.079
+        }
+      },
+      "triangles": 2432,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        2.909,
+        3.6246,
+        1.007
+      ]
+    },
+    "T2": {
+      "file": "T2_Mace_shield.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "T2_Right": {
+          "triangles": 1446,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.9070000052452087,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.9160000085830688,
+            3.1540000438690186,
+            0.9160000085830688
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0799
+        },
+        "T2_Shield": {
+          "triangles": 849,
+          "pivotStuds": [
+            -1.479,
+            1.043,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            0.013000000268220901,
+            -0.35308000445365906
+          ],
+          "sizeStuds": [
+            1.7879999876022339,
+            2.5460000038146973,
+            0.8641600012779236
+          ],
+          "mount": {
+            "limb": "Left Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.309017,
+                -0.951057
+              ],
+              [
+                -0.0,
+                -0.951057,
+                -0.309017
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.079
+        }
+      },
+      "triangles": 2295,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        2.831,
+        3.154,
+        1.24316
+      ]
+    },
+    "T3": {
+      "file": "T3_Warhammer.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "T3_Right": {
+          "triangles": 1769,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -1.122249960899353,
+            -0.0
+          ],
+          "sizeStuds": [
+            1.3819999694824219,
+            4.124499797821045,
+            0.5968260169029236
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0799
+        }
+      },
+      "triangles": 1769,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.382,
+        4.1245,
+        0.596826
+      ]
+    },
+    "M1": {
+      "file": "M1_Mana_ring.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "M1_Band": {
+          "triangles": 682,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.0,
+            -0.010459999553859234
+          ],
+          "sizeStuds": [
+            0.0949999988079071,
+            0.04565099999308586,
+            0.11591999977827072
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -0.842,
+              -0.48
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "poseArmXZ": [
+              12,
+              0
+            ]
+          }
+        }
+      },
+      "triangles": 682,
+      "tiles": [
+        "blue",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.095,
+        0.045651,
+        0.11592
+      ]
+    },
+    "M2": {
+      "file": "M2_Mana_lantern.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "M2_Core": {
+          "triangles": 66,
+          "pivotStuds": [
+            0.0,
+            -1.018,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.008863000199198723,
+            -0.0005000000237487257,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.34027299284935,
+            0.6790000200271606,
+            0.3490239977836609
+          ]
+        },
+        "M2_Right": {
+          "triangles": 944,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            0.6759999990463257,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.8517600297927856,
+            1.9320000410079956,
+            0.8517600297927856
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1.035,
+              0.219
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.309017,
+                -0.951057
+              ],
+              [
+                -0.0,
+                -0.951057,
+                -0.309017
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          }
+        }
+      },
+      "triangles": 1010,
+      "tiles": [
+        "black",
+        "blue",
+        "brass",
+        "edge",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.85176,
+        1.932,
+        0.85176
+      ]
+    },
+    "M3": {
+      "file": "M3_Grimoire.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "M3_Cover": {
+          "triangles": 608,
+          "pivotStuds": [
+            0.074,
+            0.0,
+            0.146
+          ],
+          "centerToPivotStuds": [
+            -0.4975000023841858,
+            -0.0,
+            -0.060019999742507935
+          ],
+          "sizeStuds": [
+            1.0750000476837158,
+            1.5460000038146973,
+            0.20404000580310822
+          ]
+        },
+        "M3_Right": {
+          "triangles": 544,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.46549999713897705,
+            0.05925000086426735,
+            -0.0
+          ],
+          "sizeStuds": [
+            1.2610000371932983,
+            1.6614999771118164,
+            0.464495986700058
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.309017,
+                -0.951057
+              ],
+              [
+                -0.0,
+                -0.951057,
+                -0.309017
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0717
+        }
+      },
+      "triangles": 1152,
+      "tiles": [
+        "black",
+        "blue",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "linen",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.274,
+        1.663,
+        0.540288
+      ]
+    },
+    "R1": {
+      "file": "R1_Recurve_bow.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "R1_Right": {
+          "triangles": 1280,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            0.15025000274181366,
+            -0.0,
+            -0.009359999559819698
+          ],
+          "sizeStuds": [
+            0.6044999957084656,
+            4.894000053405762,
+            0.20634999871253967
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              -0.126,
+              -1.032,
+              0
+            ],
+            "rotationRows": [
+              [
+                0.961262,
+                0.0,
+                0.275637
+              ],
+              [
+                -0.274966,
+                0.069756,
+                0.95892
+              ],
+              [
+                -0.019227,
+                -0.997564,
+                0.067054
+              ]
+            ],
+            "poseArmXZ": [
+              86,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.084
+        },
+        "R1_String": {
+          "triangles": 88,
+          "pivotStuds": [
+            -0.437,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.03225800022482872,
+            0.00029299999005161226,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.09851600229740143,
+            4.731557846069336,
+            0.029444999992847443
+          ]
+        }
+      },
+      "triangles": 1368,
+      "tiles": [
+        "black",
+        "brass",
+        "hide",
+        "iron",
+        "linen",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.606,
+        4.894,
+        0.20635
+      ]
+    },
+    "R2": {
+      "file": "R2_Compound_bow.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "R2_CamBottom": {
+          "triangles": 264,
+          "pivotStuds": [
+            -0.499,
+            -1.835,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.6620000004768372,
+            0.651943027973175,
+            0.1860000044107437
+          ]
+        },
+        "R2_CamTop": {
+          "triangles": 264,
+          "pivotStuds": [
+            -0.499,
+            1.835,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.6620000004768372,
+            0.651943027973175,
+            0.1860000044107437
+          ]
+        },
+        "R2_Right": {
+          "triangles": 1136,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            0.1172500029206276,
+            -0.0,
+            -0.009359999559819698
+          ],
+          "sizeStuds": [
+            0.8544999957084656,
+            3.6700000762939453,
+            0.20586000382900238
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              -0.126,
+              -1.032,
+              0
+            ],
+            "rotationRows": [
+              [
+                0.961262,
+                0.0,
+                0.275637
+              ],
+              [
+                -0.274966,
+                0.069756,
+                0.95892
+              ],
+              [
+                -0.019227,
+                -0.997564,
+                0.067054
+              ]
+            ],
+            "poseArmXZ": [
+              86,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.084
+        },
+        "R2_String": {
+          "triangles": 88,
+          "pivotStuds": [
+            -0.826,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.2464829981327057,
+            -0.0,
+            0.025918999686837196
+          ],
+          "sizeStuds": [
+            0.5269659757614136,
+            3.6700000762939453,
+            0.08128199726343155
+          ]
+        }
+      },
+      "triangles": 1752,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "linen",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.153,
+        4.321943,
+        0.20586
+      ]
+    },
+    "R3": {
+      "file": "R3_Crossbow.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "R3_Bolt": {
+          "triangles": 60,
+          "pivotStuds": [
+            0.0,
+            0.768,
+            0.579
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.597000002861023,
+            -0.006000000052154064
+          ],
+          "sizeStuds": [
+            0.1593649983406067,
+            1.218000054359436,
+            0.12200000137090683
+          ]
+        },
+        "R3_Right": {
+          "triangles": 1404,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.46799999475479126,
+            -0.1599999964237213
+          ],
+          "sizeStuds": [
+            2.885999917984009,
+            3.0380001068115234,
+            1.0080000162124634
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1.06,
+              -0.16
+            ],
+            "rotationRows": [
+              [
+                0.87462,
+                0.0,
+                0.48481
+              ],
+              [
+                0.100798,
+                -0.978148,
+                -0.181844
+              ],
+              [
+                0.474215,
+                0.207912,
+                -0.855507
+              ]
+            ],
+            "poseArmXZ": [
+              102,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.0846
+        },
+        "R3_String": {
+          "triangles": 20,
+          "pivotStuds": [
+            0.0,
+            0.748,
+            0.544
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            0.004999999888241291,
+            0.006000000052154064
+          ],
+          "sizeStuds": [
+            2.7260000705718994,
+            0.02800000086426735,
+            0.0242490004748106
+          ]
+        },
+        "R3_Trigger": {
+          "triangles": 20,
+          "pivotStuds": [
+            0.0,
+            0.179,
+            0.276
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            0.03200000151991844,
+            0.08699999749660492
+          ],
+          "sizeStuds": [
+            0.06400000303983688,
+            0.11601799726486206,
+            0.19313299655914307
+          ]
+        }
+      },
+      "triangles": 1504,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "hide",
+        "iron",
+        "linen",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        2.886,
+        3.038,
+        1.008
+      ]
+    },
+    "H1": {
+      "file": "H1_Healing_bracelet.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "H1_Band": {
+          "triangles": 502,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.0,
+            -0.0793600007891655
+          ],
+          "sizeStuds": [
+            1.218400001525879,
+            0.3540000021457672,
+            1.362720012664795
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -0.71,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "poseArmXZ": [
+              18,
+              12
+            ]
+          },
+          "cornerClearanceStuds": 0.0127
+        }
+      },
+      "triangles": 502,
+      "tiles": [
+        "brass",
+        "edge",
+        "green",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        1.2184,
+        0.354,
+        1.36272
+      ]
+    },
+    "H2": {
+      "file": "H2_Restoration_pendant.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "H2_Chest": {
+          "triangles": 208,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.13410300016403198,
+            -0.026000000536441803
+          ],
+          "sizeStuds": [
+            0.9450719952583313,
+            0.3385559916496277,
+            0.04503300040960312
+          ],
+          "mount": {
+            "limb": "Torso",
+            "localStuds": [
+              0,
+              0.6,
+              -0.5
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "poseArmXZ": [
+              0,
+              0
+            ]
+          }
+        },
+        "H2_Drop": {
+          "triangles": 344,
+          "pivotStuds": [
+            0.0,
+            -0.018,
+            0.026
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            0.256632000207901,
+            -0.01686999946832657
+          ],
+          "sizeStuds": [
+            0.35199999809265137,
+            0.5756850242614746,
+            0.16769999265670776
+          ]
+        }
+      },
+      "triangles": 552,
+      "tiles": [
+        "brass",
+        "edge",
+        "green",
+        "hide",
+        "iron",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.945072,
+        0.865856,
+        0.1677
+      ]
+    },
+    "H3": {
+      "file": "H3_Healing_staff.glb",
+      "surfaceAppearance": "Forge256",
+      "nodes": {
+        "H3_Right": {
+          "triangles": 1815,
+          "pivotStuds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "centerToPivotStuds": [
+            -0.0,
+            -0.531499981880188,
+            -0.0
+          ],
+          "sizeStuds": [
+            0.6159999966621399,
+            6.114999771118164,
+            0.6159999966621399
+          ],
+          "mount": {
+            "limb": "Right Arm",
+            "localStuds": [
+              0,
+              -1,
+              0
+            ],
+            "rotationRows": [
+              [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.052336,
+                -0.99863
+              ],
+              [
+                -0.0,
+                -0.99863,
+                -0.052336
+              ]
+            ],
+            "poseArmXZ": [
+              72,
+              0
+            ]
+          },
+          "gripRadiusStuds": 0.087
+        }
+      },
+      "triangles": 1815,
+      "tiles": [
+        "black",
+        "brass",
+        "edge",
+        "green",
+        "hide",
+        "iron",
+        "oak",
+        "steel"
+      ],
+      "sizeStuds": [
+        0.616,
+        6.115,
+        0.616
+      ]
+    }
+  }
+}
