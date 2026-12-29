@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REAWAKENED · Essence stone comparison</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;background:#050e1e;color:#d6e6fb;font:15px/1.5 system-ui,sans-serif}
+  main {max-width:1480px;margin:auto;padding:1rem}
+  nav {display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
+  label,button {font:inherit;color:inherit;background:#152c48;border:1px solid #32506b;
+    border-radius:5px;padding:.5rem .8rem;cursor:pointer}
+  button:disabled {opacity:.4;cursor:default}
+  label {color:#101f35;background:#a8def0}
+  input[type=file] {position:absolute;width:1px;opacity:0}
+  label:focus-within,button:focus-visible {outline:3px solid white}
+  output {color:#9cbbd5;flex:1 1 300px}
+  canvas {display:block;width:100%;margin:1rem auto 0}
+  @media print {nav {display:none} main {padding:0} canvas {margin:0}}
+  @page {size:landscape;margin:6mm}
+</style>
+<main>
+  <nav>
+    <label>Load original image<input type="file" accept="image/png,image/jpeg,image/webp"></label>
+    <button id="reset" disabled>Show trace</button>
+    <button id="print">Print comparison</button>
+    <output aria-live="polite">Drop or paste the full 998 × 686 reference here. The file stays on this device.</output>
+  </nav>
+  <canvas width="2000" height="1300" aria-label="Reference traces or image crops on the left, matching FBX renders on the right"></canvas>
+</main>
+<script>
+  const canvas = document.querySelector("canvas")
+  const ctx = canvas.getContext("2d")
+  const statusLine = document.querySelector("output")
+  const prompt = statusLine.textContent
+  const reset = document.getElementById("reset")
+  const picker = document.querySelector("input")
+  const base = new Image()
+  base.src = "Comparison.png"
+  function showTrace() {
+    ctx.drawImage(base, 0, 0)
+    reset.disabled = true
+    picker.value = ""
+    statusLine.textContent = prompt
+  }
+  base.decode().then(showTrace).catch(() => {
+    statusLine.textContent = "Keep Comparison.png in the same folder as this file."
+  })
+  async function compare(file) {
+    if (!file) return
+    try {
+      await base.decode()
+      const img = await createImageBitmap(file)
+      if (Math.abs(img.width / img.height - 998/686) > .02) {
+        img.close()
+        statusLine.textContent = "Use the complete 998 × 686 reference or a proportional copy. Cropped images will misalign."
+        return
+      }
+      showTrace()
+      // Each display pixel corresponds to 0.75 pixels of the reference.
+      const centers = [[277.3,170.4],[747.5,171],[274.5,506.8],[749.5,506.2]]
+      centers.forEach(([u,v], i) => {
+        const x = 306 + 940*(i%2)
+        const y = 435 + 555*Math.floor(i/2)
+        const sx = img.width/998, sy = img.height/686
+        ctx.drawImage(img, (u-150)*sx,(v-150)*sy,300*sx,300*sy,x-200,y-200,400,400)
+        ctx.fillStyle = "#0a1b32"
+        ctx.fillRect(x-113,y+206,226,40)
+        ctx.textAlign = "center"
+        ctx.textBaseline = "middle"
+        ctx.font = "22px system-ui"
+        ctx.fillStyle = "#9cbbd5"
+        ctx.fillText("Original image",x,y+226)
+      })
+      img.close()
+      reset.disabled = false
+      statusLine.textContent = "Original crops on the left and FBX renders on the right, shown at the same scale."
+    } catch {
+      statusLine.textContent = "Could not load the comparison. Check the image and the local Comparison.png file."
+    }
+  }
+  reset.onclick = showTrace
+  document.getElementById("print").onclick = () => window.print()
+  picker.onchange = () => compare(picker.files[0])
+  document.ondragover = e => e.preventDefault()
+  document.ondrop = e => {e.preventDefault(); compare(e.dataTransfer.files[0])}
+  document.onpaste = e => compare(e.clipboardData.files[0])
+</script>
+</html>
