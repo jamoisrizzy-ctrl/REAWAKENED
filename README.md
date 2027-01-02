@@ -21,4 +21,7 @@ Performance-first Roblox action RPG inspired by hunter-and-dungeon fantasy.
 - `assets/vfx/` — combat and environmental effects
 - `docs/` — standards and asset manifests
 
+## Code
+- [Camera framework](src/ReplicatedStorage/CameraFramework/) — third-person, combat, lock-on and cinematic camera, synced with Rojo (`default.project.json`)
+
 See [city material specification](docs/city-materials.md). Use original or properly licensed assets.

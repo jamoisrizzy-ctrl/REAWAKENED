@@ -1,0 +1,17 @@
+{
+  "name": "REAWAKENED",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "CameraFramework": { "$path": "src/ReplicatedStorage/CameraFramework" }
+    },
+    "StarterPlayer": {
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": true,
+        "CameraClient": { "$path": "src/StarterPlayer/StarterPlayerScripts/CameraClient.client.luau" }
+      }
+    }
+  }
+}
